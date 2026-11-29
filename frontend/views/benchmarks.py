@@ -60,6 +60,7 @@ def _selected_circuit_name() -> str:
 
 
 def render_benchmarks_tab() -> None:
+    st.caption("CSV benchmark views show archived per-circuit runs. The corrected 200-circuit aggregate is documented in the project README.")
     theme = get_current_theme()
     is_dark = st.session_state.get("qubroute_theme", "dark") == "dark"
     selected_arch = st.session_state.get("architecture", "junction_grid")

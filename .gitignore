@@ -11,5 +11,15 @@ __pycache__/
 
 screenshots/
 take_screenshots.py
+docs/plan.pdf
+docs/SELECTIVE_QUBO_RESEARCH_PLAN.pdf
+experiments/results/implementation_validation/
+experiments/results/research_audit/
+experiments/results/experiment_history.json
+experiments/external/
+experiments/results/paper_runs/
+experiments/results/paper_ablations/
+experiments/results/paper_*_2026*/
+experiments/results/final_runs/
 screenshots/
 take_screenshots.py
