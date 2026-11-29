@@ -1,0 +1,9 @@
+windows: 455 sampled QUBOs from 252 routing runs
+  variables: median 128, p90 871, max 2951; exhaustive (<=16): 0
+  chosen sample differs from warm start: 67/455; strictly lower energy: 44
+  exact attempted (<=400 vars): 355, proven optimal: 189
+  proven windows: warm start already optimal 186/189, chosen sample optimal 186/189
+  plan cost (ops), proven windows with decodable optimum: n=189; chosen == optimal-energy plan: 186; chosen worse: 3 (total 3 ops); chosen better: 0
+  warm (greedy) plan vs optimal-energy plan: equal 186/189, optimum cheaper 3, total ops saved 3
+  proven optima that do not decode to a schedulable plan: 0
+  windows > 400 vars (no proof attempted): 100; of these chosen != warm: 51

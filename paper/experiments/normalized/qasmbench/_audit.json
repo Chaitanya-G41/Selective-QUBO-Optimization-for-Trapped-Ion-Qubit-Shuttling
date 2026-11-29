@@ -1,0 +1,530 @@
+[
+ {
+  "file": "medium/bigadder_n18.qasm",
+  "sha256_16": "097ac44672d0bb96",
+  "status": "excluded",
+  "reason": "parse error: Gate acts on 1 qubits, got 8 qubit variables."
+ },
+ {
+  "file": "medium/bv_n14.qasm",
+  "sha256_16": "c98cf8b70ed55423",
+  "status": "supported",
+  "name": "bv_n14",
+  "qubits": 14,
+  "ops": 41,
+  "two_qubit": 13
+ },
+ {
+  "file": "medium/bv_n19.qasm",
+  "sha256_16": "e80db1204270dc9f",
+  "status": "supported",
+  "name": "bv_n19",
+  "qubits": 19,
+  "ops": 56,
+  "two_qubit": 18
+ },
+ {
+  "file": "medium/bwt_n21.qasm",
+  "sha256_16": "d53499b597f9f1f3",
+  "status": "excluded",
+  "reason": "mid-circuit reset (dynamic circuit)"
+ },
+ {
+  "file": "medium/cat_state_n22.qasm",
+  "sha256_16": "a7b6a6a5c8339728",
+  "status": "supported",
+  "name": "cat_state_n22",
+  "qubits": 22,
+  "ops": 22,
+  "two_qubit": 21
+ },
+ {
+  "file": "medium/cc_n12.qasm",
+  "sha256_16": "67cd81d8392049d2",
+  "status": "supported",
+  "name": "cc_n12",
+  "qubits": 12,
+  "ops": 47,
+  "two_qubit": 12
+ },
+ {
+  "file": "medium/dnn_n16.qasm",
+  "sha256_16": "c194be8740c380fc",
+  "status": "supported",
+  "name": "dnn_n16",
+  "qubits": 16,
+  "ops": 2016,
+  "two_qubit": 384
+ },
+ {
+  "file": "medium/factor247_n15.qasm",
+  "sha256_16": "eb18ab2af0cb5c41",
+  "status": "excluded",
+  "reason": "file larger than 2000000 bytes"
+ },
+ {
+  "file": "medium/ghz_state_n23.qasm",
+  "sha256_16": "27e77c753e2993b3",
+  "status": "supported",
+  "name": "ghz_state_n23",
+  "qubits": 23,
+  "ops": 23,
+  "two_qubit": 22
+ },
+ {
+  "file": "medium/hhl_n14.qasm",
+  "sha256_16": "db9a67316219936e",
+  "status": "excluded",
+  "reason": "file larger than 2000000 bytes"
+ },
+ {
+  "file": "medium/ising_n26.qasm",
+  "sha256_16": "ac0dc5f6af55575a",
+  "status": "supported",
+  "name": "ising_n26",
+  "qubits": 26,
+  "ops": 280,
+  "two_qubit": 50
+ },
+ {
+  "file": "medium/knn_n25.qasm",
+  "sha256_16": "44d66b3aaca34692",
+  "status": "supported",
+  "name": "knn_n25",
+  "qubits": 25,
+  "ops": 230,
+  "two_qubit": 96
+ },
+ {
+  "file": "medium/multiplier_n15.qasm",
+  "sha256_16": "e8ad585e5be09f96",
+  "status": "supported",
+  "name": "multiplier_n15",
+  "qubits": 15,
+  "ops": 574,
+  "two_qubit": 246
+ },
+ {
+  "file": "medium/multiply_n13.qasm",
+  "sha256_16": "6d00a50a97f2224d",
+  "status": "supported",
+  "name": "multiply_n13",
+  "qubits": 13,
+  "ops": 98,
+  "two_qubit": 40
+ },
+ {
+  "file": "medium/qec9xz_n17.qasm",
+  "sha256_16": "27399092d22b1605",
+  "status": "supported",
+  "name": "qec9xz_n17",
+  "qubits": 17,
+  "ops": 53,
+  "two_qubit": 32
+ },
+ {
+  "file": "medium/qf21_n15.qasm",
+  "sha256_16": "46a3b2997c7aa44c",
+  "status": "supported",
+  "name": "qf21_n15",
+  "qubits": 15,
+  "ops": 129,
+  "two_qubit": 70
+ },
+ {
+  "file": "medium/qft_n18.qasm",
+  "sha256_16": "5ed6ee804a706716",
+  "status": "supported",
+  "name": "qft_n18",
+  "qubits": 18,
+  "ops": 783,
+  "two_qubit": 306
+ },
+ {
+  "file": "medium/qram_n20.qasm",
+  "sha256_16": "2b22f2a0a013cb91",
+  "status": "supported",
+  "name": "qram_n20",
+  "qubits": 20,
+  "ops": 321,
+  "two_qubit": 136
+ },
+ {
+  "file": "medium/sat_n11.qasm",
+  "sha256_16": "a876bce6261e0c6b",
+  "status": "excluded",
+  "reason": "parse error: Unexpected token Token('INCLUDE', 'include') at line 3, column 1."
+ },
+ {
+  "file": "medium/seca_n11.qasm",
+  "sha256_16": "42ed28a2fe7ef6e8",
+  "status": "supported",
+  "name": "seca_n11",
+  "qubits": 11,
+  "ops": 182,
+  "two_qubit": 84
+ },
+ {
+  "file": "medium/square_root_n18.qasm",
+  "sha256_16": "601bbadb96700150",
+  "status": "excluded",
+  "reason": "mid-circuit reset (dynamic circuit)"
+ },
+ {
+  "file": "medium/swap_test_n25.qasm",
+  "sha256_16": "45649f6f4af12870",
+  "status": "supported",
+  "name": "swap_test_n25",
+  "qubits": 25,
+  "ops": 230,
+  "two_qubit": 96
+ },
+ {
+  "file": "medium/vqe_n24.qasm",
+  "sha256_16": "810251e4416db8df",
+  "status": "excluded",
+  "reason": "file larger than 2000000 bytes"
+ },
+ {
+  "file": "medium/wstate_n27.qasm",
+  "sha256_16": "ecd71063a3bf7e3a",
+  "status": "supported",
+  "name": "wstate_n27",
+  "qubits": 27,
+  "ops": 105,
+  "two_qubit": 52
+ },
+ {
+  "file": "small/adder_n10.qasm",
+  "sha256_16": "89af975627593648",
+  "status": "excluded",
+  "reason": "parse error: Gate acts on 1 qubits, got 4 qubit variables."
+ },
+ {
+  "file": "small/adder_n4.qasm",
+  "sha256_16": "30f0be9eb50d37ab",
+  "status": "supported",
+  "name": "adder_n4",
+  "qubits": 4,
+  "ops": 23,
+  "two_qubit": 10
+ },
+ {
+  "file": "small/basis_change_n3.qasm",
+  "sha256_16": "2d998840327e516c",
+  "status": "supported",
+  "name": "basis_change_n3",
+  "qubits": 3,
+  "ops": 33,
+  "two_qubit": 10
+ },
+ {
+  "file": "small/basis_trotter_n4.qasm",
+  "sha256_16": "9ead0e7d5f41cb66",
+  "status": "supported",
+  "name": "basis_trotter_n4",
+  "qubits": 4,
+  "ops": 1506,
+  "two_qubit": 462
+ },
+ {
+  "file": "small/bb84_n8.qasm",
+  "sha256_16": "32cb8b0b9a82ab79",
+  "status": "excluded",
+  "reason": "no two-qubit gates"
+ },
+ {
+  "file": "small/bell_n4.qasm",
+  "sha256_16": "1f3a1115385d87f6",
+  "status": "supported",
+  "name": "bell_n4",
+  "qubits": 4,
+  "ops": 33,
+  "two_qubit": 7
+ },
+ {
+  "file": "small/cat_state_n4.qasm",
+  "sha256_16": "caa882935bb73087",
+  "status": "supported",
+  "name": "cat_state_n4",
+  "qubits": 4,
+  "ops": 4,
+  "two_qubit": 3
+ },
+ {
+  "file": "small/deutsch_n2.qasm",
+  "sha256_16": "56a7b3389495fb49",
+  "status": "excluded",
+  "reason": "fewer than 3 qubits"
+ },
+ {
+  "file": "small/dnn_n2.qasm",
+  "sha256_16": "ce0359edb654e5dd",
+  "status": "excluded",
+  "reason": "fewer than 3 qubits"
+ },
+ {
+  "file": "small/dnn_n8.qasm",
+  "sha256_16": "7f1f342a59a7a915",
+  "status": "supported",
+  "name": "dnn_n8",
+  "qubits": 8,
+  "ops": 1008,
+  "two_qubit": 192
+ },
+ {
+  "file": "small/error_correctiond3_n5.qasm",
+  "sha256_16": "c33b5a03491bceb2",
+  "status": "supported",
+  "name": "error_correctiond3_n5",
+  "qubits": 5,
+  "ops": 113,
+  "two_qubit": 49
+ },
+ {
+  "file": "small/fredkin_n3.qasm",
+  "sha256_16": "5ede0e9d4cdc723a",
+  "status": "supported",
+  "name": "fredkin_n3",
+  "qubits": 3,
+  "ops": 19,
+  "two_qubit": 8
+ },
+ {
+  "file": "small/grover_n2.qasm",
+  "sha256_16": "afd134759fa0eefb",
+  "status": "excluded",
+  "reason": "fewer than 3 qubits"
+ },
+ {
+  "file": "small/hhl_n10.qasm",
+  "sha256_16": "07f6ec77d01a41db",
+  "status": "excluded",
+  "reason": "file larger than 2000000 bytes"
+ },
+ {
+  "file": "small/hhl_n7.qasm",
+  "sha256_16": "8d7754418a92a0f8",
+  "status": "supported",
+  "name": "hhl_n7",
+  "qubits": 7,
+  "ops": 689,
+  "two_qubit": 196
+ },
+ {
+  "file": "small/hs4_n4.qasm",
+  "sha256_16": "f362ca9ffd7f045f",
+  "status": "supported",
+  "name": "hs4_n4",
+  "qubits": 4,
+  "ops": 28,
+  "two_qubit": 4
+ },
+ {
+  "file": "small/inverseqft_n4.qasm",
+  "sha256_16": "2b950bb566ea5479",
+  "status": "excluded",
+  "reason": "parse error: Gate acts on 1 qubits, got 4 qubit variables."
+ },
+ {
+  "file": "small/ipea_n2.qasm",
+  "sha256_16": "78a11d6fadec00a0",
+  "status": "excluded",
+  "reason": "mid-circuit reset (dynamic circuit)"
+ },
+ {
+  "file": "small/ising_n10.qasm",
+  "sha256_16": "c10edc4a40eadf4d",
+  "status": "supported",
+  "name": "ising_n10",
+  "qubits": 10,
+  "ops": 480,
+  "two_qubit": 90
+ },
+ {
+  "file": "small/iswap_n2.qasm",
+  "sha256_16": "0c6d4dffaeb32c57",
+  "status": "excluded",
+  "reason": "fewer than 3 qubits"
+ },
+ {
+  "file": "small/linearsolver_n3.qasm",
+  "sha256_16": "ad98aaab04fdd11e",
+  "status": "supported",
+  "name": "linearsolver_n3",
+  "qubits": 3,
+  "ops": 19,
+  "two_qubit": 4
+ },
+ {
+  "file": "small/lpn_n5.qasm",
+  "sha256_16": "4216e9b4fdf9f22e",
+  "status": "supported",
+  "name": "lpn_n5",
+  "qubits": 5,
+  "ops": 11,
+  "two_qubit": 2
+ },
+ {
+  "file": "small/pea_n5.qasm",
+  "sha256_16": "0ab8129a30be0350",
+  "status": "supported",
+  "name": "pea_n5",
+  "qubits": 5,
+  "ops": 74,
+  "two_qubit": 36
+ },
+ {
+  "file": "small/qaoa_n3.qasm",
+  "sha256_16": "4dc17a12b187cc3c",
+  "status": "supported",
+  "name": "qaoa_n3",
+  "qubits": 3,
+  "ops": 15,
+  "two_qubit": 6
+ },
+ {
+  "file": "small/qaoa_n6.qasm",
+  "sha256_16": "fde5eff21c334ef0",
+  "status": "supported",
+  "name": "qaoa_n6",
+  "qubits": 6,
+  "ops": 270,
+  "two_qubit": 54
+ },
+ {
+  "file": "small/qec_en_n5.qasm",
+  "sha256_16": "d7b95967326b6505",
+  "status": "supported",
+  "name": "qec_en_n5",
+  "qubits": 5,
+  "ops": 25,
+  "two_qubit": 10
+ },
+ {
+  "file": "small/qec_sm_n5.qasm",
+  "sha256_16": "dcf8d069188a5cf9",
+  "status": "supported",
+  "name": "qec_sm_n5",
+  "qubits": 5,
+  "ops": 8,
+  "two_qubit": 4
+ },
+ {
+  "file": "small/qft_n4.qasm",
+  "sha256_16": "62c6c8c7ddd95ac2",
+  "status": "supported",
+  "name": "qft_n4",
+  "qubits": 4,
+  "ops": 12,
+  "two_qubit": 6
+ },
+ {
+  "file": "small/qpe_n9.qasm",
+  "sha256_16": "b341d904913f8a41",
+  "status": "supported",
+  "name": "qpe_n9",
+  "qubits": 9,
+  "ops": 61,
+  "two_qubit": 28
+ },
+ {
+  "file": "small/qrng_n4.qasm",
+  "sha256_16": "627d604f685cebe7",
+  "status": "excluded",
+  "reason": "no two-qubit gates"
+ },
+ {
+  "file": "small/quantumwalks_n2.qasm",
+  "sha256_16": "dea93828107b2b17",
+  "status": "excluded",
+  "reason": "fewer than 3 qubits"
+ },
+ {
+  "file": "small/sat_n7.qasm",
+  "sha256_16": "8b1f5b293141114e",
+  "status": "supported",
+  "name": "sat_n7",
+  "qubits": 7,
+  "ops": 180,
+  "two_qubit": 60
+ },
+ {
+  "file": "small/shor_n5.qasm",
+  "sha256_16": "e4dace5c3769f934",
+  "status": "excluded",
+  "reason": "mid-circuit reset (dynamic circuit)"
+ },
+ {
+  "file": "small/simon_n6.qasm",
+  "sha256_16": "756eee6bf939d1b5",
+  "status": "supported",
+  "name": "simon_n6",
+  "qubits": 6,
+  "ops": 44,
+  "two_qubit": 14
+ },
+ {
+  "file": "small/teleportation_n3.qasm",
+  "sha256_16": "71891c017af93f74",
+  "status": "supported",
+  "name": "teleportation_n3",
+  "qubits": 3,
+  "ops": 8,
+  "two_qubit": 2
+ },
+ {
+  "file": "small/toffoli_n3.qasm",
+  "sha256_16": "3cd72f83491b25a3",
+  "status": "supported",
+  "name": "toffoli_n3",
+  "qubits": 3,
+  "ops": 18,
+  "two_qubit": 6
+ },
+ {
+  "file": "small/variational_n4.qasm",
+  "sha256_16": "df4ced794da7fd4c",
+  "status": "supported",
+  "name": "variational_n4",
+  "qubits": 4,
+  "ops": 54,
+  "two_qubit": 16
+ },
+ {
+  "file": "small/vqe_n4.qasm",
+  "sha256_16": "f6777e4fdd8eadcb",
+  "status": "supported",
+  "name": "vqe_n4",
+  "qubits": 4,
+  "ops": 89,
+  "two_qubit": 9
+ },
+ {
+  "file": "small/vqe_uccsd_n4.qasm",
+  "sha256_16": "be59c8aa33b7cc3b",
+  "status": "excluded",
+  "reason": "parse error: Unable to find qubit register id: q."
+ },
+ {
+  "file": "small/vqe_uccsd_n6.qasm",
+  "sha256_16": "f80361ccbdb3c333",
+  "status": "excluded",
+  "reason": "parse error: Unable to find qubit register id: q."
+ },
+ {
+  "file": "small/vqe_uccsd_n8.qasm",
+  "sha256_16": "5bf2dd10d4767825",
+  "status": "excluded",
+  "reason": "parse error: Unable to find qubit register id: q."
+ },
+ {
+  "file": "small/wstate_n3.qasm",
+  "sha256_16": "9077432a88fea0f3",
+  "status": "supported",
+  "name": "wstate_n3",
+  "qubits": 3,
+  "ops": 30,
+  "two_qubit": 9
+ }
+]

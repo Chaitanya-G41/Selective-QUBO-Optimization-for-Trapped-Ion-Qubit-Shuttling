@@ -1,0 +1,14 @@
+ablation: 3264 records, 0 failures
+  default          n=144 H=38376 M=38278 save=+0.26% [-4.76,+6.98] seeds +0.26±0.02 dur=+4.87% W/T/L=75/45/24 cpu 16.6s->105.7s (6.35x) p=0.068 meanpaired=+2.61%
+  effort_16000     n=144 H=38376 M=38278 save=+0.26% [-4.82,+7.13] seeds +0.26±0.02 dur=+4.87% W/T/L=75/45/24 cpu 16.6s->201.6s (12.11x) p=0.068 meanpaired=+2.61%
+  effort_200       n=144 H=38376 M=38281 save=+0.25% [-4.83,+6.94] seeds +0.25±0.02 dur=+4.86% W/T/L=75/45/24 cpu 16.6s->75.4s (4.53x) p=0.07 meanpaired=+2.61%
+  guard            n=144 H=38376 M=36343 save=+5.30% [+2.64,+9.45] seeds +5.30±0.01 dur=+8.36% W/T/L=75/69/0 cpu 16.6s->127.4s (7.66x) p=1.2e-05 meanpaired=+5.70%
+  incumbent        n=144 H=38376 M=38055 save=+0.84% [-4.36,+7.62] seeds +0.84±0.00 dur=+5.45% W/T/L=75/45/24 cpu 16.6s->18.2s (1.10x) p=0.064 meanpaired=+3.05%
+  incumbent_guard  n=144 H=38376 M=36120 save=+5.88% [+3.21,+9.86] seeds +5.88±0.00 dur=+8.90% W/T/L=75/69/0 cpu 16.6s->46.0s (2.77x) p=1.2e-05 meanpaired=+6.14%
+  learned_trigger  n=144 H=38376 M=38574 save=-0.52% [-6.47,+6.51] seeds -0.52±0.02 dur=+3.79% W/T/L=72/45/27 cpu 16.6s->74.2s (4.46x) p=0.089 meanpaired=+1.68%
+  lookahead_0      n=144 H=38376 M=38281 save=+0.25% [-4.75,+7.09] seeds +0.25±0.02 dur=+4.86% W/T/L=75/45/24 cpu 16.6s->109.6s (6.59x) p=0.07 meanpaired=+2.61%
+  lookahead_1      n=144 H=38376 M=38278 save=+0.26% [-4.75,+7.34] seeds +0.26±0.02 dur=+4.87% W/T/L=75/45/24 cpu 16.6s->101.7s (6.11x) p=0.068 meanpaired=+2.61%
+  no_search        n=144 H=38376 M=38289 save=+0.23% [-4.75,+7.00] seeds +0.23±0.00 dur=+4.83% W/T/L=75/45/24 cpu 16.6s->25.8s (1.55x) p=0.071 meanpaired=+2.60%
+  objective_time   n=144 H=38376 M=38331 save=+0.12% [-4.91,+7.03] seeds +0.12±0.00 dur=+4.93% W/T/L=72/45/27 cpu 16.6s->113.3s (6.81x) p=0.081 meanpaired=+2.39%
+  window_24        n=144 H=38376 M=38641 save=-0.69% [-6.82,+6.89] seeds -0.69±0.02 dur=+3.95% W/T/L=75/45/24 cpu 16.6s->73.2s (4.40x) p=0.074 meanpaired=+2.41%
+  window_8         n=144 H=38376 M=38147 save=+0.60% [-4.54,+7.61] seeds +0.60±0.02 dur=+5.19% W/T/L=72/45/27 cpu 16.6s->54.5s (3.27x) p=0.09 meanpaired=+2.78%
