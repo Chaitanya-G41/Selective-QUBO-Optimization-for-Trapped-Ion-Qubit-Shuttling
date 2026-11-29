@@ -1,0 +1,4920 @@
+{
+ "passed": 819,
+ "total": 819,
+ "rows": [
+  {
+   "corpus": "qasmbench",
+   "circuit": "adder_n4",
+   "check": "normalization",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "adder_n4",
+   "check": "route:linear:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "adder_n4",
+   "check": "route:linear:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "adder_n4",
+   "check": "route:linear:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "adder_n4",
+   "check": "route:linear:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "adder_n4",
+   "check": "route:linear:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "adder_n4",
+   "check": "route:junction_grid:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "adder_n4",
+   "check": "route:junction_grid:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "adder_n4",
+   "check": "route:junction_grid:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "adder_n4",
+   "check": "route:junction_grid:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "adder_n4",
+   "check": "route:junction_grid:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "adder_n4",
+   "check": "route:grid:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "adder_n4",
+   "check": "route:grid:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "adder_n4",
+   "check": "route:grid:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "adder_n4",
+   "check": "route:grid:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "adder_n4",
+   "check": "route:grid:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "adder_n4",
+   "check": "route:grid_dense:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "adder_n4",
+   "check": "route:grid_dense:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "adder_n4",
+   "check": "route:grid_dense:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "adder_n4",
+   "check": "route:grid_dense:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "adder_n4",
+   "check": "route:grid_dense:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "basis_change_n3",
+   "check": "normalization",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "basis_change_n3",
+   "check": "route:linear:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "basis_change_n3",
+   "check": "route:linear:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "basis_change_n3",
+   "check": "route:linear:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "basis_change_n3",
+   "check": "route:linear:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "basis_change_n3",
+   "check": "route:linear:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "basis_change_n3",
+   "check": "route:junction_grid:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "basis_change_n3",
+   "check": "route:junction_grid:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "basis_change_n3",
+   "check": "route:junction_grid:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "basis_change_n3",
+   "check": "route:junction_grid:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "basis_change_n3",
+   "check": "route:junction_grid:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "basis_change_n3",
+   "check": "route:grid:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "basis_change_n3",
+   "check": "route:grid:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "basis_change_n3",
+   "check": "route:grid:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "basis_change_n3",
+   "check": "route:grid:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "basis_change_n3",
+   "check": "route:grid:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "basis_change_n3",
+   "check": "route:grid_dense:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "basis_change_n3",
+   "check": "route:grid_dense:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "basis_change_n3",
+   "check": "route:grid_dense:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "basis_change_n3",
+   "check": "route:grid_dense:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "basis_change_n3",
+   "check": "route:grid_dense:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "basis_trotter_n4",
+   "check": "normalization",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "basis_trotter_n4",
+   "check": "route:linear:H",
+   "error": 2.830524433501838e-15
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "basis_trotter_n4",
+   "check": "route:linear:SQ",
+   "error": 2.802076229740705e-15
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "basis_trotter_n4",
+   "check": "route:linear:SQG",
+   "error": 2.802076229740705e-15
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "basis_trotter_n4",
+   "check": "route:linear:LI",
+   "error": 2.802076229740705e-15
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "basis_trotter_n4",
+   "check": "route:linear:LIG",
+   "error": 2.802076229740705e-15
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "basis_trotter_n4",
+   "check": "route:junction_grid:H",
+   "error": 3.781283367737843e-15
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "basis_trotter_n4",
+   "check": "route:junction_grid:SQ",
+   "error": 3.242535543737154e-15
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "basis_trotter_n4",
+   "check": "route:junction_grid:SQG",
+   "error": 3.781283367737843e-15
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "basis_trotter_n4",
+   "check": "route:junction_grid:LI",
+   "error": 3.242535543737154e-15
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "basis_trotter_n4",
+   "check": "route:junction_grid:LIG",
+   "error": 3.781283367737843e-15
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "basis_trotter_n4",
+   "check": "route:grid:H",
+   "error": 2.3420180361420893e-15
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "basis_trotter_n4",
+   "check": "route:grid:SQ",
+   "error": 2.3420180361420893e-15
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "basis_trotter_n4",
+   "check": "route:grid:SQG",
+   "error": 2.3420180361420893e-15
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "basis_trotter_n4",
+   "check": "route:grid:LI",
+   "error": 2.3420180361420893e-15
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "basis_trotter_n4",
+   "check": "route:grid:LIG",
+   "error": 2.3420180361420893e-15
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "basis_trotter_n4",
+   "check": "route:grid_dense:H",
+   "error": 3.0867394805640034e-15
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "basis_trotter_n4",
+   "check": "route:grid_dense:SQ",
+   "error": 3.0867394805640034e-15
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "basis_trotter_n4",
+   "check": "route:grid_dense:SQG",
+   "error": 3.0867394805640034e-15
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "basis_trotter_n4",
+   "check": "route:grid_dense:LI",
+   "error": 3.0867394805640034e-15
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "basis_trotter_n4",
+   "check": "route:grid_dense:LIG",
+   "error": 3.0867394805640034e-15
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "bell_n4",
+   "check": "normalization",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "bell_n4",
+   "check": "route:linear:H",
+   "error": 2.49137161844112e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "bell_n4",
+   "check": "route:linear:SQ",
+   "error": 2.2459979785678027e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "bell_n4",
+   "check": "route:linear:SQG",
+   "error": 2.2459979785678027e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "bell_n4",
+   "check": "route:linear:LI",
+   "error": 2.2459979785678027e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "bell_n4",
+   "check": "route:linear:LIG",
+   "error": 2.2459979785678027e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "bell_n4",
+   "check": "route:junction_grid:H",
+   "error": 2.31666162244928e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "bell_n4",
+   "check": "route:junction_grid:SQ",
+   "error": 2.31666162244928e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "bell_n4",
+   "check": "route:junction_grid:SQG",
+   "error": 2.31666162244928e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "bell_n4",
+   "check": "route:junction_grid:LI",
+   "error": 2.31666162244928e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "bell_n4",
+   "check": "route:junction_grid:LIG",
+   "error": 2.31666162244928e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "bell_n4",
+   "check": "route:grid:H",
+   "error": 2.399857140744106e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "bell_n4",
+   "check": "route:grid:SQ",
+   "error": 2.399857140744106e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "bell_n4",
+   "check": "route:grid:SQG",
+   "error": 2.399857140744106e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "bell_n4",
+   "check": "route:grid:LI",
+   "error": 2.399857140744106e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "bell_n4",
+   "check": "route:grid:LIG",
+   "error": 2.399857140744106e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "bell_n4",
+   "check": "route:grid_dense:H",
+   "error": 3.0149034490556786e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "bell_n4",
+   "check": "route:grid_dense:SQ",
+   "error": 3.0149034490556786e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "bell_n4",
+   "check": "route:grid_dense:SQG",
+   "error": 3.0149034490556786e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "bell_n4",
+   "check": "route:grid_dense:LI",
+   "error": 3.0149034490556786e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "bell_n4",
+   "check": "route:grid_dense:LIG",
+   "error": 3.0149034490556786e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "cat_state_n4",
+   "check": "normalization",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "cat_state_n4",
+   "check": "route:linear:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "cat_state_n4",
+   "check": "route:linear:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "cat_state_n4",
+   "check": "route:linear:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "cat_state_n4",
+   "check": "route:linear:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "cat_state_n4",
+   "check": "route:linear:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "cat_state_n4",
+   "check": "route:junction_grid:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "cat_state_n4",
+   "check": "route:junction_grid:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "cat_state_n4",
+   "check": "route:junction_grid:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "cat_state_n4",
+   "check": "route:junction_grid:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "cat_state_n4",
+   "check": "route:junction_grid:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "cat_state_n4",
+   "check": "route:grid:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "cat_state_n4",
+   "check": "route:grid:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "cat_state_n4",
+   "check": "route:grid:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "cat_state_n4",
+   "check": "route:grid:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "cat_state_n4",
+   "check": "route:grid:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "cat_state_n4",
+   "check": "route:grid_dense:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "cat_state_n4",
+   "check": "route:grid_dense:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "cat_state_n4",
+   "check": "route:grid_dense:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "cat_state_n4",
+   "check": "route:grid_dense:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "cat_state_n4",
+   "check": "route:grid_dense:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "error_correctiond3_n5",
+   "check": "normalization",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "error_correctiond3_n5",
+   "check": "route:linear:H",
+   "error": 2.225892296843366e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "error_correctiond3_n5",
+   "check": "route:linear:SQ",
+   "error": 2.225892296843366e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "error_correctiond3_n5",
+   "check": "route:linear:SQG",
+   "error": 2.225892296843366e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "error_correctiond3_n5",
+   "check": "route:linear:LI",
+   "error": 2.225892296843366e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "error_correctiond3_n5",
+   "check": "route:linear:LIG",
+   "error": 2.225892296843366e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "error_correctiond3_n5",
+   "check": "route:junction_grid:H",
+   "error": 2.225892296843366e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "error_correctiond3_n5",
+   "check": "route:junction_grid:SQ",
+   "error": 2.225892296843366e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "error_correctiond3_n5",
+   "check": "route:junction_grid:SQG",
+   "error": 2.225892296843366e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "error_correctiond3_n5",
+   "check": "route:junction_grid:LI",
+   "error": 2.225892296843366e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "error_correctiond3_n5",
+   "check": "route:junction_grid:LIG",
+   "error": 2.225892296843366e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "error_correctiond3_n5",
+   "check": "route:grid:H",
+   "error": 2.225892296843366e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "error_correctiond3_n5",
+   "check": "route:grid:SQ",
+   "error": 2.225892296843366e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "error_correctiond3_n5",
+   "check": "route:grid:SQG",
+   "error": 2.225892296843366e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "error_correctiond3_n5",
+   "check": "route:grid:LI",
+   "error": 2.225892296843366e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "error_correctiond3_n5",
+   "check": "route:grid:LIG",
+   "error": 2.225892296843366e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "error_correctiond3_n5",
+   "check": "route:grid_dense:H",
+   "error": 2.2330486714965397e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "error_correctiond3_n5",
+   "check": "route:grid_dense:SQ",
+   "error": 2.2330486714965397e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "error_correctiond3_n5",
+   "check": "route:grid_dense:SQG",
+   "error": 2.2330486714965397e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "error_correctiond3_n5",
+   "check": "route:grid_dense:LI",
+   "error": 2.2330486714965397e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "error_correctiond3_n5",
+   "check": "route:grid_dense:LIG",
+   "error": 2.2330486714965397e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "fredkin_n3",
+   "check": "normalization",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "fredkin_n3",
+   "check": "route:linear:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "fredkin_n3",
+   "check": "route:linear:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "fredkin_n3",
+   "check": "route:linear:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "fredkin_n3",
+   "check": "route:linear:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "fredkin_n3",
+   "check": "route:linear:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "fredkin_n3",
+   "check": "route:junction_grid:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "fredkin_n3",
+   "check": "route:junction_grid:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "fredkin_n3",
+   "check": "route:junction_grid:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "fredkin_n3",
+   "check": "route:junction_grid:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "fredkin_n3",
+   "check": "route:junction_grid:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "fredkin_n3",
+   "check": "route:grid:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "fredkin_n3",
+   "check": "route:grid:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "fredkin_n3",
+   "check": "route:grid:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "fredkin_n3",
+   "check": "route:grid:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "fredkin_n3",
+   "check": "route:grid:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "fredkin_n3",
+   "check": "route:grid_dense:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "fredkin_n3",
+   "check": "route:grid_dense:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "fredkin_n3",
+   "check": "route:grid_dense:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "fredkin_n3",
+   "check": "route:grid_dense:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "fredkin_n3",
+   "check": "route:grid_dense:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "hhl_n7",
+   "check": "normalization",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "hhl_n7",
+   "check": "route:linear:H",
+   "error": 8.970588026295578e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "hhl_n7",
+   "check": "route:linear:SQ",
+   "error": 8.371264829460653e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "hhl_n7",
+   "check": "route:linear:SQG",
+   "error": 8.371264829460653e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "hhl_n7",
+   "check": "route:linear:LI",
+   "error": 8.371264829460653e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "hhl_n7",
+   "check": "route:linear:LIG",
+   "error": 8.371264829460653e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "hhl_n7",
+   "check": "route:junction_grid:H",
+   "error": 8.884647943453807e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "hhl_n7",
+   "check": "route:junction_grid:SQ",
+   "error": 9.871972263278955e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "hhl_n7",
+   "check": "route:junction_grid:SQG",
+   "error": 9.871972263278955e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "hhl_n7",
+   "check": "route:junction_grid:LI",
+   "error": 9.871972263278955e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "hhl_n7",
+   "check": "route:junction_grid:LIG",
+   "error": 9.871972263278955e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "hhl_n7",
+   "check": "route:grid:H",
+   "error": 7.791305927817327e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "hhl_n7",
+   "check": "route:grid:SQ",
+   "error": 8.188002757205197e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "hhl_n7",
+   "check": "route:grid:SQG",
+   "error": 8.188002757205197e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "hhl_n7",
+   "check": "route:grid:LI",
+   "error": 8.188002757205197e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "hhl_n7",
+   "check": "route:grid:LIG",
+   "error": 8.188002757205197e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "hhl_n7",
+   "check": "route:grid_dense:H",
+   "error": 8.694438745305121e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "hhl_n7",
+   "check": "route:grid_dense:SQ",
+   "error": 8.694438745305121e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "hhl_n7",
+   "check": "route:grid_dense:SQG",
+   "error": 8.694438745305121e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "hhl_n7",
+   "check": "route:grid_dense:LI",
+   "error": 8.694438745305121e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "hhl_n7",
+   "check": "route:grid_dense:LIG",
+   "error": 8.694438745305121e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "hs4_n4",
+   "check": "normalization",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "hs4_n4",
+   "check": "route:linear:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "hs4_n4",
+   "check": "route:linear:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "hs4_n4",
+   "check": "route:linear:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "hs4_n4",
+   "check": "route:linear:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "hs4_n4",
+   "check": "route:linear:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "hs4_n4",
+   "check": "route:junction_grid:H",
+   "error": 2.220446049250313e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "hs4_n4",
+   "check": "route:junction_grid:SQ",
+   "error": 2.220446049250313e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "hs4_n4",
+   "check": "route:junction_grid:SQG",
+   "error": 2.220446049250313e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "hs4_n4",
+   "check": "route:junction_grid:LI",
+   "error": 2.220446049250313e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "hs4_n4",
+   "check": "route:junction_grid:LIG",
+   "error": 2.220446049250313e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "hs4_n4",
+   "check": "route:grid:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "hs4_n4",
+   "check": "route:grid:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "hs4_n4",
+   "check": "route:grid:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "hs4_n4",
+   "check": "route:grid:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "hs4_n4",
+   "check": "route:grid:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "hs4_n4",
+   "check": "route:grid_dense:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "hs4_n4",
+   "check": "route:grid_dense:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "hs4_n4",
+   "check": "route:grid_dense:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "hs4_n4",
+   "check": "route:grid_dense:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "hs4_n4",
+   "check": "route:grid_dense:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "linearsolver_n3",
+   "check": "normalization",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "linearsolver_n3",
+   "check": "route:linear:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "linearsolver_n3",
+   "check": "route:linear:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "linearsolver_n3",
+   "check": "route:linear:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "linearsolver_n3",
+   "check": "route:linear:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "linearsolver_n3",
+   "check": "route:linear:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "linearsolver_n3",
+   "check": "route:junction_grid:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "linearsolver_n3",
+   "check": "route:junction_grid:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "linearsolver_n3",
+   "check": "route:junction_grid:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "linearsolver_n3",
+   "check": "route:junction_grid:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "linearsolver_n3",
+   "check": "route:junction_grid:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "linearsolver_n3",
+   "check": "route:grid:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "linearsolver_n3",
+   "check": "route:grid:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "linearsolver_n3",
+   "check": "route:grid:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "linearsolver_n3",
+   "check": "route:grid:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "linearsolver_n3",
+   "check": "route:grid:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "linearsolver_n3",
+   "check": "route:grid_dense:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "linearsolver_n3",
+   "check": "route:grid_dense:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "linearsolver_n3",
+   "check": "route:grid_dense:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "linearsolver_n3",
+   "check": "route:grid_dense:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "linearsolver_n3",
+   "check": "route:grid_dense:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "lpn_n5",
+   "check": "normalization",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "lpn_n5",
+   "check": "route:linear:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "lpn_n5",
+   "check": "route:linear:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "lpn_n5",
+   "check": "route:linear:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "lpn_n5",
+   "check": "route:linear:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "lpn_n5",
+   "check": "route:linear:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "lpn_n5",
+   "check": "route:junction_grid:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "lpn_n5",
+   "check": "route:junction_grid:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "lpn_n5",
+   "check": "route:junction_grid:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "lpn_n5",
+   "check": "route:junction_grid:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "lpn_n5",
+   "check": "route:junction_grid:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "lpn_n5",
+   "check": "route:grid:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "lpn_n5",
+   "check": "route:grid:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "lpn_n5",
+   "check": "route:grid:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "lpn_n5",
+   "check": "route:grid:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "lpn_n5",
+   "check": "route:grid:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "lpn_n5",
+   "check": "route:grid_dense:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "lpn_n5",
+   "check": "route:grid_dense:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "lpn_n5",
+   "check": "route:grid_dense:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "lpn_n5",
+   "check": "route:grid_dense:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "lpn_n5",
+   "check": "route:grid_dense:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "pea_n5",
+   "check": "normalization",
+   "error": 2.7755575615628914e-17
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "pea_n5",
+   "check": "route:linear:H",
+   "error": 1.5700924586837752e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "pea_n5",
+   "check": "route:linear:SQ",
+   "error": 1.5700924586837752e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "pea_n5",
+   "check": "route:linear:SQG",
+   "error": 1.5700924586837752e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "pea_n5",
+   "check": "route:linear:LI",
+   "error": 1.5700924586837752e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "pea_n5",
+   "check": "route:linear:LIG",
+   "error": 1.5700924586837752e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "pea_n5",
+   "check": "route:junction_grid:H",
+   "error": 1.5700924586837752e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "pea_n5",
+   "check": "route:junction_grid:SQ",
+   "error": 1.5700924586837752e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "pea_n5",
+   "check": "route:junction_grid:SQG",
+   "error": 1.5700924586837752e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "pea_n5",
+   "check": "route:junction_grid:LI",
+   "error": 1.5700924586837752e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "pea_n5",
+   "check": "route:junction_grid:LIG",
+   "error": 1.5700924586837752e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "pea_n5",
+   "check": "route:grid:H",
+   "error": 1.5700924586837752e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "pea_n5",
+   "check": "route:grid:SQ",
+   "error": 1.5700924586837752e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "pea_n5",
+   "check": "route:grid:SQG",
+   "error": 1.5700924586837752e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "pea_n5",
+   "check": "route:grid:LI",
+   "error": 1.5700924586837752e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "pea_n5",
+   "check": "route:grid:LIG",
+   "error": 1.5700924586837752e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "pea_n5",
+   "check": "route:grid_dense:H",
+   "error": 1.5700924586837752e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "pea_n5",
+   "check": "route:grid_dense:SQ",
+   "error": 1.5700924586837752e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "pea_n5",
+   "check": "route:grid_dense:SQG",
+   "error": 1.5700924586837752e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "pea_n5",
+   "check": "route:grid_dense:LI",
+   "error": 1.5700924586837752e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "pea_n5",
+   "check": "route:grid_dense:LIG",
+   "error": 1.5700924586837752e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qaoa_n3",
+   "check": "normalization",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qaoa_n3",
+   "check": "route:linear:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qaoa_n3",
+   "check": "route:linear:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qaoa_n3",
+   "check": "route:linear:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qaoa_n3",
+   "check": "route:linear:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qaoa_n3",
+   "check": "route:linear:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qaoa_n3",
+   "check": "route:junction_grid:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qaoa_n3",
+   "check": "route:junction_grid:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qaoa_n3",
+   "check": "route:junction_grid:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qaoa_n3",
+   "check": "route:junction_grid:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qaoa_n3",
+   "check": "route:junction_grid:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qaoa_n3",
+   "check": "route:grid:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qaoa_n3",
+   "check": "route:grid:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qaoa_n3",
+   "check": "route:grid:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qaoa_n3",
+   "check": "route:grid:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qaoa_n3",
+   "check": "route:grid:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qaoa_n3",
+   "check": "route:grid_dense:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qaoa_n3",
+   "check": "route:grid_dense:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qaoa_n3",
+   "check": "route:grid_dense:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qaoa_n3",
+   "check": "route:grid_dense:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qaoa_n3",
+   "check": "route:grid_dense:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qaoa_n6",
+   "check": "normalization",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qaoa_n6",
+   "check": "route:linear:H",
+   "error": 6.087272963323595e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qaoa_n6",
+   "check": "route:linear:SQ",
+   "error": 5.545908510953292e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qaoa_n6",
+   "check": "route:linear:SQG",
+   "error": 6.087272963323595e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qaoa_n6",
+   "check": "route:linear:LI",
+   "error": 5.545908510953292e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qaoa_n6",
+   "check": "route:linear:LIG",
+   "error": 6.087272963323595e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qaoa_n6",
+   "check": "route:junction_grid:H",
+   "error": 6.025261774537219e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qaoa_n6",
+   "check": "route:junction_grid:SQ",
+   "error": 5.011669862809585e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qaoa_n6",
+   "check": "route:junction_grid:SQG",
+   "error": 5.011669862809585e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qaoa_n6",
+   "check": "route:junction_grid:LI",
+   "error": 5.011669862809585e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qaoa_n6",
+   "check": "route:junction_grid:LIG",
+   "error": 5.011669862809585e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qaoa_n6",
+   "check": "route:grid:H",
+   "error": 5.620075719058478e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qaoa_n6",
+   "check": "route:grid:SQ",
+   "error": 5.620075719058478e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qaoa_n6",
+   "check": "route:grid:SQG",
+   "error": 5.620075719058478e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qaoa_n6",
+   "check": "route:grid:LI",
+   "error": 5.620075719058478e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qaoa_n6",
+   "check": "route:grid:LIG",
+   "error": 5.620075719058478e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qaoa_n6",
+   "check": "route:grid_dense:H",
+   "error": 6.145525706514756e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qaoa_n6",
+   "check": "route:grid_dense:SQ",
+   "error": 6.145525706514756e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qaoa_n6",
+   "check": "route:grid_dense:SQG",
+   "error": 6.145525706514756e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qaoa_n6",
+   "check": "route:grid_dense:LI",
+   "error": 6.145525706514756e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qaoa_n6",
+   "check": "route:grid_dense:LIG",
+   "error": 6.145525706514756e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qec_en_n5",
+   "check": "normalization",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qec_en_n5",
+   "check": "route:linear:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qec_en_n5",
+   "check": "route:linear:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qec_en_n5",
+   "check": "route:linear:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qec_en_n5",
+   "check": "route:linear:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qec_en_n5",
+   "check": "route:linear:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qec_en_n5",
+   "check": "route:junction_grid:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qec_en_n5",
+   "check": "route:junction_grid:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qec_en_n5",
+   "check": "route:junction_grid:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qec_en_n5",
+   "check": "route:junction_grid:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qec_en_n5",
+   "check": "route:junction_grid:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qec_en_n5",
+   "check": "route:grid:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qec_en_n5",
+   "check": "route:grid:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qec_en_n5",
+   "check": "route:grid:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qec_en_n5",
+   "check": "route:grid:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qec_en_n5",
+   "check": "route:grid:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qec_en_n5",
+   "check": "route:grid_dense:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qec_en_n5",
+   "check": "route:grid_dense:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qec_en_n5",
+   "check": "route:grid_dense:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qec_en_n5",
+   "check": "route:grid_dense:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qec_en_n5",
+   "check": "route:grid_dense:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qec_sm_n5",
+   "check": "normalization",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qec_sm_n5",
+   "check": "route:linear:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qec_sm_n5",
+   "check": "route:linear:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qec_sm_n5",
+   "check": "route:linear:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qec_sm_n5",
+   "check": "route:linear:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qec_sm_n5",
+   "check": "route:linear:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qec_sm_n5",
+   "check": "route:junction_grid:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qec_sm_n5",
+   "check": "route:junction_grid:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qec_sm_n5",
+   "check": "route:junction_grid:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qec_sm_n5",
+   "check": "route:junction_grid:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qec_sm_n5",
+   "check": "route:junction_grid:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qec_sm_n5",
+   "check": "route:grid:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qec_sm_n5",
+   "check": "route:grid:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qec_sm_n5",
+   "check": "route:grid:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qec_sm_n5",
+   "check": "route:grid:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qec_sm_n5",
+   "check": "route:grid:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qec_sm_n5",
+   "check": "route:grid_dense:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qec_sm_n5",
+   "check": "route:grid_dense:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qec_sm_n5",
+   "check": "route:grid_dense:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qec_sm_n5",
+   "check": "route:grid_dense:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qec_sm_n5",
+   "check": "route:grid_dense:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qft_n4",
+   "check": "normalization",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qft_n4",
+   "check": "route:linear:H",
+   "error": 6.206335383118183e-17
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qft_n4",
+   "check": "route:linear:SQ",
+   "error": 6.206335383118183e-17
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qft_n4",
+   "check": "route:linear:SQG",
+   "error": 6.206335383118183e-17
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qft_n4",
+   "check": "route:linear:LI",
+   "error": 6.206335383118183e-17
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qft_n4",
+   "check": "route:linear:LIG",
+   "error": 6.206335383118183e-17
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qft_n4",
+   "check": "route:junction_grid:H",
+   "error": 5.721958498152797e-17
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qft_n4",
+   "check": "route:junction_grid:SQ",
+   "error": 5.721958498152797e-17
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qft_n4",
+   "check": "route:junction_grid:SQG",
+   "error": 5.721958498152797e-17
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qft_n4",
+   "check": "route:junction_grid:LI",
+   "error": 5.721958498152797e-17
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qft_n4",
+   "check": "route:junction_grid:LIG",
+   "error": 5.721958498152797e-17
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qft_n4",
+   "check": "route:grid:H",
+   "error": 6.206335383118183e-17
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qft_n4",
+   "check": "route:grid:SQ",
+   "error": 6.206335383118183e-17
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qft_n4",
+   "check": "route:grid:SQG",
+   "error": 6.206335383118183e-17
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qft_n4",
+   "check": "route:grid:LI",
+   "error": 6.206335383118183e-17
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qft_n4",
+   "check": "route:grid:LIG",
+   "error": 6.206335383118183e-17
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qft_n4",
+   "check": "route:grid_dense:H",
+   "error": 5.721958498152797e-17
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qft_n4",
+   "check": "route:grid_dense:SQ",
+   "error": 5.721958498152797e-17
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qft_n4",
+   "check": "route:grid_dense:SQG",
+   "error": 5.721958498152797e-17
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qft_n4",
+   "check": "route:grid_dense:LI",
+   "error": 5.721958498152797e-17
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "qft_n4",
+   "check": "route:grid_dense:LIG",
+   "error": 5.721958498152797e-17
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "sat_n7",
+   "check": "normalization",
+   "error": 1.1102230246251565e-15
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "sat_n7",
+   "check": "route:linear:H",
+   "error": 6.661338147750939e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "sat_n7",
+   "check": "route:linear:SQ",
+   "error": 6.661338147750939e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "sat_n7",
+   "check": "route:linear:SQG",
+   "error": 6.661338147750939e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "sat_n7",
+   "check": "route:linear:LI",
+   "error": 6.661338147750939e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "sat_n7",
+   "check": "route:linear:LIG",
+   "error": 6.661338147750939e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "sat_n7",
+   "check": "route:junction_grid:H",
+   "error": 6.661338147750939e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "sat_n7",
+   "check": "route:junction_grid:SQ",
+   "error": 6.661338147750939e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "sat_n7",
+   "check": "route:junction_grid:SQG",
+   "error": 6.661338147750939e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "sat_n7",
+   "check": "route:junction_grid:LI",
+   "error": 6.661338147750939e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "sat_n7",
+   "check": "route:junction_grid:LIG",
+   "error": 6.661338147750939e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "sat_n7",
+   "check": "route:grid:H",
+   "error": 6.661338147750939e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "sat_n7",
+   "check": "route:grid:SQ",
+   "error": 6.661338147750939e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "sat_n7",
+   "check": "route:grid:SQG",
+   "error": 6.661338147750939e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "sat_n7",
+   "check": "route:grid:LI",
+   "error": 6.661338147750939e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "sat_n7",
+   "check": "route:grid:LIG",
+   "error": 6.661338147750939e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "sat_n7",
+   "check": "route:grid_dense:H",
+   "error": 3.3306690738754696e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "sat_n7",
+   "check": "route:grid_dense:SQ",
+   "error": 3.3306690738754696e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "sat_n7",
+   "check": "route:grid_dense:SQG",
+   "error": 3.3306690738754696e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "sat_n7",
+   "check": "route:grid_dense:LI",
+   "error": 3.3306690738754696e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "sat_n7",
+   "check": "route:grid_dense:LIG",
+   "error": 3.3306690738754696e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "simon_n6",
+   "check": "normalization",
+   "error": 1.1102230246251565e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "simon_n6",
+   "check": "route:linear:H",
+   "error": 9.47634626983522e-17
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "simon_n6",
+   "check": "route:linear:SQ",
+   "error": 9.47634626983522e-17
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "simon_n6",
+   "check": "route:linear:SQG",
+   "error": 9.47634626983522e-17
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "simon_n6",
+   "check": "route:linear:LI",
+   "error": 9.47634626983522e-17
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "simon_n6",
+   "check": "route:linear:LIG",
+   "error": 9.47634626983522e-17
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "simon_n6",
+   "check": "route:junction_grid:H",
+   "error": 9.47634626983522e-17
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "simon_n6",
+   "check": "route:junction_grid:SQ",
+   "error": 9.47634626983522e-17
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "simon_n6",
+   "check": "route:junction_grid:SQG",
+   "error": 9.47634626983522e-17
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "simon_n6",
+   "check": "route:junction_grid:LI",
+   "error": 9.47634626983522e-17
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "simon_n6",
+   "check": "route:junction_grid:LIG",
+   "error": 9.47634626983522e-17
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "simon_n6",
+   "check": "route:grid:H",
+   "error": 9.47634626983522e-17
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "simon_n6",
+   "check": "route:grid:SQ",
+   "error": 9.47634626983522e-17
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "simon_n6",
+   "check": "route:grid:SQG",
+   "error": 9.47634626983522e-17
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "simon_n6",
+   "check": "route:grid:LI",
+   "error": 9.47634626983522e-17
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "simon_n6",
+   "check": "route:grid:LIG",
+   "error": 9.47634626983522e-17
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "simon_n6",
+   "check": "route:grid_dense:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "simon_n6",
+   "check": "route:grid_dense:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "simon_n6",
+   "check": "route:grid_dense:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "simon_n6",
+   "check": "route:grid_dense:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "simon_n6",
+   "check": "route:grid_dense:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "teleportation_n3",
+   "check": "normalization",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "teleportation_n3",
+   "check": "route:linear:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "teleportation_n3",
+   "check": "route:linear:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "teleportation_n3",
+   "check": "route:linear:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "teleportation_n3",
+   "check": "route:linear:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "teleportation_n3",
+   "check": "route:linear:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "teleportation_n3",
+   "check": "route:junction_grid:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "teleportation_n3",
+   "check": "route:junction_grid:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "teleportation_n3",
+   "check": "route:junction_grid:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "teleportation_n3",
+   "check": "route:junction_grid:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "teleportation_n3",
+   "check": "route:junction_grid:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "teleportation_n3",
+   "check": "route:grid:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "teleportation_n3",
+   "check": "route:grid:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "teleportation_n3",
+   "check": "route:grid:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "teleportation_n3",
+   "check": "route:grid:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "teleportation_n3",
+   "check": "route:grid:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "teleportation_n3",
+   "check": "route:grid_dense:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "teleportation_n3",
+   "check": "route:grid_dense:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "teleportation_n3",
+   "check": "route:grid_dense:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "teleportation_n3",
+   "check": "route:grid_dense:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "teleportation_n3",
+   "check": "route:grid_dense:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "toffoli_n3",
+   "check": "normalization",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "toffoli_n3",
+   "check": "route:linear:H",
+   "error": 3.3227275199654344e-18
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "toffoli_n3",
+   "check": "route:linear:SQ",
+   "error": 3.3227275199654344e-18
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "toffoli_n3",
+   "check": "route:linear:SQG",
+   "error": 3.3227275199654344e-18
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "toffoli_n3",
+   "check": "route:linear:LI",
+   "error": 3.3227275199654344e-18
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "toffoli_n3",
+   "check": "route:linear:LIG",
+   "error": 3.3227275199654344e-18
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "toffoli_n3",
+   "check": "route:junction_grid:H",
+   "error": 3.3227275199654344e-18
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "toffoli_n3",
+   "check": "route:junction_grid:SQ",
+   "error": 3.3227275199654344e-18
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "toffoli_n3",
+   "check": "route:junction_grid:SQG",
+   "error": 3.3227275199654344e-18
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "toffoli_n3",
+   "check": "route:junction_grid:LI",
+   "error": 3.3227275199654344e-18
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "toffoli_n3",
+   "check": "route:junction_grid:LIG",
+   "error": 3.3227275199654344e-18
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "toffoli_n3",
+   "check": "route:grid:H",
+   "error": 3.3227275199654344e-18
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "toffoli_n3",
+   "check": "route:grid:SQ",
+   "error": 3.3227275199654344e-18
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "toffoli_n3",
+   "check": "route:grid:SQG",
+   "error": 3.3227275199654344e-18
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "toffoli_n3",
+   "check": "route:grid:LI",
+   "error": 3.3227275199654344e-18
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "toffoli_n3",
+   "check": "route:grid:LIG",
+   "error": 3.3227275199654344e-18
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "toffoli_n3",
+   "check": "route:grid_dense:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "toffoli_n3",
+   "check": "route:grid_dense:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "toffoli_n3",
+   "check": "route:grid_dense:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "toffoli_n3",
+   "check": "route:grid_dense:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "toffoli_n3",
+   "check": "route:grid_dense:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "variational_n4",
+   "check": "normalization",
+   "error": 4.930380657631324e-32
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "variational_n4",
+   "check": "route:linear:H",
+   "error": 4.482792483131351e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "variational_n4",
+   "check": "route:linear:SQ",
+   "error": 4.504235886734054e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "variational_n4",
+   "check": "route:linear:SQG",
+   "error": 4.504235886734054e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "variational_n4",
+   "check": "route:linear:LI",
+   "error": 4.504235886734054e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "variational_n4",
+   "check": "route:linear:LIG",
+   "error": 4.504235886734054e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "variational_n4",
+   "check": "route:junction_grid:H",
+   "error": 4.447998873871976e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "variational_n4",
+   "check": "route:junction_grid:SQ",
+   "error": 4.504235886734054e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "variational_n4",
+   "check": "route:junction_grid:SQG",
+   "error": 4.504235886734054e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "variational_n4",
+   "check": "route:junction_grid:LI",
+   "error": 4.504235886734054e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "variational_n4",
+   "check": "route:junction_grid:LIG",
+   "error": 4.504235886734054e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "variational_n4",
+   "check": "route:grid:H",
+   "error": 4.930380657631324e-32
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "variational_n4",
+   "check": "route:grid:SQ",
+   "error": 4.930380657631324e-32
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "variational_n4",
+   "check": "route:grid:SQG",
+   "error": 4.930380657631324e-32
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "variational_n4",
+   "check": "route:grid:LI",
+   "error": 4.930380657631324e-32
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "variational_n4",
+   "check": "route:grid:LIG",
+   "error": 4.930380657631324e-32
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "variational_n4",
+   "check": "route:grid_dense:H",
+   "error": 5.800179201923979e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "variational_n4",
+   "check": "route:grid_dense:SQ",
+   "error": 5.800179201923979e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "variational_n4",
+   "check": "route:grid_dense:SQG",
+   "error": 5.800179201923979e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "variational_n4",
+   "check": "route:grid_dense:LI",
+   "error": 5.800179201923979e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "variational_n4",
+   "check": "route:grid_dense:LIG",
+   "error": 5.800179201923979e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "vqe_n4",
+   "check": "normalization",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "vqe_n4",
+   "check": "route:linear:H",
+   "error": 4.718447854656915e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "vqe_n4",
+   "check": "route:linear:SQ",
+   "error": 5.149762648337517e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "vqe_n4",
+   "check": "route:linear:SQG",
+   "error": 5.149762648337517e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "vqe_n4",
+   "check": "route:linear:LI",
+   "error": 5.149762648337517e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "vqe_n4",
+   "check": "route:linear:LIG",
+   "error": 5.149762648337517e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "vqe_n4",
+   "check": "route:junction_grid:H",
+   "error": 4.4256872386577647e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "vqe_n4",
+   "check": "route:junction_grid:SQ",
+   "error": 4.4256872386577647e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "vqe_n4",
+   "check": "route:junction_grid:SQG",
+   "error": 4.4256872386577647e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "vqe_n4",
+   "check": "route:junction_grid:LI",
+   "error": 4.4256872386577647e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "vqe_n4",
+   "check": "route:junction_grid:LIG",
+   "error": 4.4256872386577647e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "vqe_n4",
+   "check": "route:grid:H",
+   "error": 4.081579843510303e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "vqe_n4",
+   "check": "route:grid:SQ",
+   "error": 4.081579843510303e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "vqe_n4",
+   "check": "route:grid:SQG",
+   "error": 4.081579843510303e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "vqe_n4",
+   "check": "route:grid:LI",
+   "error": 4.081579843510303e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "vqe_n4",
+   "check": "route:grid:LIG",
+   "error": 4.081579843510303e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "vqe_n4",
+   "check": "route:grid_dense:H",
+   "error": 5.138325899714063e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "vqe_n4",
+   "check": "route:grid_dense:SQ",
+   "error": 5.138325899714063e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "vqe_n4",
+   "check": "route:grid_dense:SQG",
+   "error": 5.138325899714063e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "vqe_n4",
+   "check": "route:grid_dense:LI",
+   "error": 5.138325899714063e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "vqe_n4",
+   "check": "route:grid_dense:LIG",
+   "error": 5.138325899714063e-16
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "wstate_n3",
+   "check": "normalization",
+   "error": 3.756742410860923e-17
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "wstate_n3",
+   "check": "route:linear:H",
+   "error": 1.932076811052795e-17
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "wstate_n3",
+   "check": "route:linear:SQ",
+   "error": 1.932076811052795e-17
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "wstate_n3",
+   "check": "route:linear:SQG",
+   "error": 1.932076811052795e-17
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "wstate_n3",
+   "check": "route:linear:LI",
+   "error": 1.932076811052795e-17
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "wstate_n3",
+   "check": "route:linear:LIG",
+   "error": 1.932076811052795e-17
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "wstate_n3",
+   "check": "route:junction_grid:H",
+   "error": 1.932076811052795e-17
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "wstate_n3",
+   "check": "route:junction_grid:SQ",
+   "error": 1.932076811052795e-17
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "wstate_n3",
+   "check": "route:junction_grid:SQG",
+   "error": 1.932076811052795e-17
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "wstate_n3",
+   "check": "route:junction_grid:LI",
+   "error": 1.932076811052795e-17
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "wstate_n3",
+   "check": "route:junction_grid:LIG",
+   "error": 1.932076811052795e-17
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "wstate_n3",
+   "check": "route:grid:H",
+   "error": 1.932076811052795e-17
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "wstate_n3",
+   "check": "route:grid:SQ",
+   "error": 1.932076811052795e-17
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "wstate_n3",
+   "check": "route:grid:SQG",
+   "error": 1.932076811052795e-17
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "wstate_n3",
+   "check": "route:grid:LI",
+   "error": 1.932076811052795e-17
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "wstate_n3",
+   "check": "route:grid:LIG",
+   "error": 1.932076811052795e-17
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "wstate_n3",
+   "check": "route:grid_dense:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "wstate_n3",
+   "check": "route:grid_dense:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "wstate_n3",
+   "check": "route:grid_dense:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "wstate_n3",
+   "check": "route:grid_dense:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "qasmbench",
+   "circuit": "wstate_n3",
+   "check": "route:grid_dense:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "ae_n5",
+   "check": "normalization",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "ae_n5",
+   "check": "route:linear:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "ae_n5",
+   "check": "route:linear:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "ae_n5",
+   "check": "route:linear:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "ae_n5",
+   "check": "route:linear:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "ae_n5",
+   "check": "route:linear:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "ae_n5",
+   "check": "route:junction_grid:H",
+   "error": 1.8939494505982007e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "ae_n5",
+   "check": "route:junction_grid:SQ",
+   "error": 2.0206364052201328e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "ae_n5",
+   "check": "route:junction_grid:SQG",
+   "error": 2.0206364052201328e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "ae_n5",
+   "check": "route:junction_grid:LI",
+   "error": 2.0206364052201328e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "ae_n5",
+   "check": "route:junction_grid:LIG",
+   "error": 2.0206364052201328e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "ae_n5",
+   "check": "route:grid:H",
+   "error": 2.1677797545656835e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "ae_n5",
+   "check": "route:grid:SQ",
+   "error": 2.1677797545656835e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "ae_n5",
+   "check": "route:grid:SQG",
+   "error": 2.1677797545656835e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "ae_n5",
+   "check": "route:grid:LI",
+   "error": 2.1677797545656835e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "ae_n5",
+   "check": "route:grid:LIG",
+   "error": 2.1677797545656835e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "ae_n5",
+   "check": "route:grid_dense:H",
+   "error": 2.0206364052201328e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "ae_n5",
+   "check": "route:grid_dense:SQ",
+   "error": 2.0206364052201328e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "ae_n5",
+   "check": "route:grid_dense:SQG",
+   "error": 2.0206364052201328e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "ae_n5",
+   "check": "route:grid_dense:LI",
+   "error": 2.0206364052201328e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "ae_n5",
+   "check": "route:grid_dense:LIG",
+   "error": 2.0206364052201328e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "bv_n5",
+   "check": "normalization",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "bv_n5",
+   "check": "route:linear:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "bv_n5",
+   "check": "route:linear:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "bv_n5",
+   "check": "route:linear:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "bv_n5",
+   "check": "route:linear:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "bv_n5",
+   "check": "route:linear:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "bv_n5",
+   "check": "route:junction_grid:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "bv_n5",
+   "check": "route:junction_grid:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "bv_n5",
+   "check": "route:junction_grid:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "bv_n5",
+   "check": "route:junction_grid:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "bv_n5",
+   "check": "route:junction_grid:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "bv_n5",
+   "check": "route:grid:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "bv_n5",
+   "check": "route:grid:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "bv_n5",
+   "check": "route:grid:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "bv_n5",
+   "check": "route:grid:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "bv_n5",
+   "check": "route:grid:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "bv_n5",
+   "check": "route:grid_dense:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "bv_n5",
+   "check": "route:grid_dense:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "bv_n5",
+   "check": "route:grid_dense:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "bv_n5",
+   "check": "route:grid_dense:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "bv_n5",
+   "check": "route:grid_dense:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "dj_n5",
+   "check": "normalization",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "dj_n5",
+   "check": "route:linear:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "dj_n5",
+   "check": "route:linear:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "dj_n5",
+   "check": "route:linear:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "dj_n5",
+   "check": "route:linear:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "dj_n5",
+   "check": "route:linear:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "dj_n5",
+   "check": "route:junction_grid:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "dj_n5",
+   "check": "route:junction_grid:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "dj_n5",
+   "check": "route:junction_grid:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "dj_n5",
+   "check": "route:junction_grid:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "dj_n5",
+   "check": "route:junction_grid:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "dj_n5",
+   "check": "route:grid:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "dj_n5",
+   "check": "route:grid:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "dj_n5",
+   "check": "route:grid:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "dj_n5",
+   "check": "route:grid:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "dj_n5",
+   "check": "route:grid:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "dj_n5",
+   "check": "route:grid_dense:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "dj_n5",
+   "check": "route:grid_dense:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "dj_n5",
+   "check": "route:grid_dense:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "dj_n5",
+   "check": "route:grid_dense:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "dj_n5",
+   "check": "route:grid_dense:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "ghz_n5",
+   "check": "normalization",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "ghz_n5",
+   "check": "route:linear:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "ghz_n5",
+   "check": "route:linear:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "ghz_n5",
+   "check": "route:linear:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "ghz_n5",
+   "check": "route:linear:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "ghz_n5",
+   "check": "route:linear:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "ghz_n5",
+   "check": "route:junction_grid:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "ghz_n5",
+   "check": "route:junction_grid:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "ghz_n5",
+   "check": "route:junction_grid:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "ghz_n5",
+   "check": "route:junction_grid:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "ghz_n5",
+   "check": "route:junction_grid:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "ghz_n5",
+   "check": "route:grid:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "ghz_n5",
+   "check": "route:grid:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "ghz_n5",
+   "check": "route:grid:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "ghz_n5",
+   "check": "route:grid:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "ghz_n5",
+   "check": "route:grid:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "ghz_n5",
+   "check": "route:grid_dense:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "ghz_n5",
+   "check": "route:grid_dense:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "ghz_n5",
+   "check": "route:grid_dense:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "ghz_n5",
+   "check": "route:grid_dense:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "ghz_n5",
+   "check": "route:grid_dense:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "graphstate_n5",
+   "check": "normalization",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "graphstate_n5",
+   "check": "route:linear:H",
+   "error": 8.326672684688674e-17
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "graphstate_n5",
+   "check": "route:linear:SQ",
+   "error": 8.326672684688674e-17
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "graphstate_n5",
+   "check": "route:linear:SQG",
+   "error": 8.326672684688674e-17
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "graphstate_n5",
+   "check": "route:linear:LI",
+   "error": 8.326672684688674e-17
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "graphstate_n5",
+   "check": "route:linear:LIG",
+   "error": 8.326672684688674e-17
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "graphstate_n5",
+   "check": "route:junction_grid:H",
+   "error": 8.326672684688674e-17
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "graphstate_n5",
+   "check": "route:junction_grid:SQ",
+   "error": 8.326672684688674e-17
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "graphstate_n5",
+   "check": "route:junction_grid:SQG",
+   "error": 8.326672684688674e-17
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "graphstate_n5",
+   "check": "route:junction_grid:LI",
+   "error": 8.326672684688674e-17
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "graphstate_n5",
+   "check": "route:junction_grid:LIG",
+   "error": 8.326672684688674e-17
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "graphstate_n5",
+   "check": "route:grid:H",
+   "error": 8.326672684688674e-17
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "graphstate_n5",
+   "check": "route:grid:SQ",
+   "error": 8.326672684688674e-17
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "graphstate_n5",
+   "check": "route:grid:SQG",
+   "error": 8.326672684688674e-17
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "graphstate_n5",
+   "check": "route:grid:LI",
+   "error": 8.326672684688674e-17
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "graphstate_n5",
+   "check": "route:grid:LIG",
+   "error": 8.326672684688674e-17
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "graphstate_n5",
+   "check": "route:grid_dense:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "graphstate_n5",
+   "check": "route:grid_dense:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "graphstate_n5",
+   "check": "route:grid_dense:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "graphstate_n5",
+   "check": "route:grid_dense:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "graphstate_n5",
+   "check": "route:grid_dense:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qaoa_n5",
+   "check": "normalization",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qaoa_n5",
+   "check": "route:linear:H",
+   "error": 1.7554167342883506e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qaoa_n5",
+   "check": "route:linear:SQ",
+   "error": 1.7554167342883506e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qaoa_n5",
+   "check": "route:linear:SQG",
+   "error": 1.7554167342883506e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qaoa_n5",
+   "check": "route:linear:LI",
+   "error": 1.7554167342883506e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qaoa_n5",
+   "check": "route:linear:LIG",
+   "error": 1.7554167342883506e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qaoa_n5",
+   "check": "route:junction_grid:H",
+   "error": 2.237726045655905e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qaoa_n5",
+   "check": "route:junction_grid:SQ",
+   "error": 2.5133742693021536e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qaoa_n5",
+   "check": "route:junction_grid:SQG",
+   "error": 2.5133742693021536e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qaoa_n5",
+   "check": "route:junction_grid:LI",
+   "error": 2.5133742693021536e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qaoa_n5",
+   "check": "route:junction_grid:LIG",
+   "error": 2.5133742693021536e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qaoa_n5",
+   "check": "route:grid:H",
+   "error": 1.962615573354719e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qaoa_n5",
+   "check": "route:grid:SQ",
+   "error": 1.962615573354719e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qaoa_n5",
+   "check": "route:grid:SQG",
+   "error": 1.962615573354719e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qaoa_n5",
+   "check": "route:grid:LI",
+   "error": 1.962615573354719e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qaoa_n5",
+   "check": "route:grid:LIG",
+   "error": 1.962615573354719e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qaoa_n5",
+   "check": "route:grid_dense:H",
+   "error": 2.797157557069881e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qaoa_n5",
+   "check": "route:grid_dense:SQ",
+   "error": 2.797157557069881e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qaoa_n5",
+   "check": "route:grid_dense:SQG",
+   "error": 2.797157557069881e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qaoa_n5",
+   "check": "route:grid_dense:LI",
+   "error": 2.797157557069881e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qaoa_n5",
+   "check": "route:grid_dense:LIG",
+   "error": 2.797157557069881e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qft_n5",
+   "check": "normalization",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qft_n5",
+   "check": "route:linear:H",
+   "error": 8.44789015825803e-17
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qft_n5",
+   "check": "route:linear:SQ",
+   "error": 1.3951641033814582e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qft_n5",
+   "check": "route:linear:SQG",
+   "error": 8.44789015825803e-17
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qft_n5",
+   "check": "route:linear:LI",
+   "error": 1.3951641033814582e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qft_n5",
+   "check": "route:linear:LIG",
+   "error": 8.44789015825803e-17
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qft_n5",
+   "check": "route:junction_grid:H",
+   "error": 1.6782945342419286e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qft_n5",
+   "check": "route:junction_grid:SQ",
+   "error": 9.198955485835571e-17
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qft_n5",
+   "check": "route:junction_grid:SQG",
+   "error": 9.198955485835571e-17
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qft_n5",
+   "check": "route:junction_grid:LI",
+   "error": 9.198955485835571e-17
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qft_n5",
+   "check": "route:junction_grid:LIG",
+   "error": 9.198955485835571e-17
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qft_n5",
+   "check": "route:grid:H",
+   "error": 1.716587549445839e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qft_n5",
+   "check": "route:grid:SQ",
+   "error": 1.716587549445839e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qft_n5",
+   "check": "route:grid:SQG",
+   "error": 1.716587549445839e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qft_n5",
+   "check": "route:grid:LI",
+   "error": 1.716587549445839e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qft_n5",
+   "check": "route:grid:LIG",
+   "error": 1.716587549445839e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qft_n5",
+   "check": "route:grid_dense:H",
+   "error": 1.716587549445839e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qft_n5",
+   "check": "route:grid_dense:SQ",
+   "error": 1.716587549445839e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qft_n5",
+   "check": "route:grid_dense:SQG",
+   "error": 1.716587549445839e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qft_n5",
+   "check": "route:grid_dense:LI",
+   "error": 1.716587549445839e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qft_n5",
+   "check": "route:grid_dense:LIG",
+   "error": 1.716587549445839e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qftentangled_n5",
+   "check": "normalization",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qftentangled_n5",
+   "check": "route:linear:H",
+   "error": 1.716587549445839e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qftentangled_n5",
+   "check": "route:linear:SQ",
+   "error": 1.6883057536160646e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qftentangled_n5",
+   "check": "route:linear:SQG",
+   "error": 1.716587549445839e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qftentangled_n5",
+   "check": "route:linear:LI",
+   "error": 1.6883057536160646e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qftentangled_n5",
+   "check": "route:linear:LIG",
+   "error": 1.716587549445839e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qftentangled_n5",
+   "check": "route:junction_grid:H",
+   "error": 1.567406898450102e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qftentangled_n5",
+   "check": "route:junction_grid:SQ",
+   "error": 1.716587549445839e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qftentangled_n5",
+   "check": "route:junction_grid:SQG",
+   "error": 1.716587549445839e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qftentangled_n5",
+   "check": "route:junction_grid:LI",
+   "error": 1.716587549445839e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qftentangled_n5",
+   "check": "route:junction_grid:LIG",
+   "error": 1.716587549445839e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qftentangled_n5",
+   "check": "route:grid:H",
+   "error": 1.7554167342883506e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qftentangled_n5",
+   "check": "route:grid:SQ",
+   "error": 1.7554167342883506e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qftentangled_n5",
+   "check": "route:grid:SQG",
+   "error": 1.7554167342883506e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qftentangled_n5",
+   "check": "route:grid:LI",
+   "error": 1.7554167342883506e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qftentangled_n5",
+   "check": "route:grid:LIG",
+   "error": 1.7554167342883506e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qftentangled_n5",
+   "check": "route:grid_dense:H",
+   "error": 1.6883057536160646e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qftentangled_n5",
+   "check": "route:grid_dense:SQ",
+   "error": 1.6883057536160646e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qftentangled_n5",
+   "check": "route:grid_dense:SQG",
+   "error": 1.6883057536160646e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qftentangled_n5",
+   "check": "route:grid_dense:LI",
+   "error": 1.6883057536160646e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qftentangled_n5",
+   "check": "route:grid_dense:LIG",
+   "error": 1.6883057536160646e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qnn_n5",
+   "check": "normalization",
+   "error": 7.850462293418876e-17
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qnn_n5",
+   "check": "route:linear:H",
+   "error": 7.850462293418876e-17
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qnn_n5",
+   "check": "route:linear:SQ",
+   "error": 7.850462293418876e-17
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qnn_n5",
+   "check": "route:linear:SQG",
+   "error": 7.850462293418876e-17
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qnn_n5",
+   "check": "route:linear:LI",
+   "error": 7.850462293418876e-17
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qnn_n5",
+   "check": "route:linear:LIG",
+   "error": 7.850462293418876e-17
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qnn_n5",
+   "check": "route:junction_grid:H",
+   "error": 7.850462293418876e-17
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qnn_n5",
+   "check": "route:junction_grid:SQ",
+   "error": 7.850462293418876e-17
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qnn_n5",
+   "check": "route:junction_grid:SQG",
+   "error": 7.850462293418876e-17
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qnn_n5",
+   "check": "route:junction_grid:LI",
+   "error": 7.850462293418876e-17
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qnn_n5",
+   "check": "route:junction_grid:LIG",
+   "error": 7.850462293418876e-17
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qnn_n5",
+   "check": "route:grid:H",
+   "error": 7.850462293418876e-17
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qnn_n5",
+   "check": "route:grid:SQ",
+   "error": 7.850462293418876e-17
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qnn_n5",
+   "check": "route:grid:SQG",
+   "error": 7.850462293418876e-17
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qnn_n5",
+   "check": "route:grid:LI",
+   "error": 7.850462293418876e-17
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qnn_n5",
+   "check": "route:grid:LIG",
+   "error": 7.850462293418876e-17
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qnn_n5",
+   "check": "route:grid_dense:H",
+   "error": 7.850462293418876e-17
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qnn_n5",
+   "check": "route:grid_dense:SQ",
+   "error": 7.850462293418876e-17
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qnn_n5",
+   "check": "route:grid_dense:SQG",
+   "error": 7.850462293418876e-17
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qnn_n5",
+   "check": "route:grid_dense:LI",
+   "error": 7.850462293418876e-17
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qnn_n5",
+   "check": "route:grid_dense:LIG",
+   "error": 7.850462293418876e-17
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qpeexact_n5",
+   "check": "normalization",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qpeexact_n5",
+   "check": "route:linear:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qpeexact_n5",
+   "check": "route:linear:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qpeexact_n5",
+   "check": "route:linear:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qpeexact_n5",
+   "check": "route:linear:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qpeexact_n5",
+   "check": "route:linear:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qpeexact_n5",
+   "check": "route:junction_grid:H",
+   "error": 4.742874840267547e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qpeexact_n5",
+   "check": "route:junction_grid:SQ",
+   "error": 3.510833468576701e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qpeexact_n5",
+   "check": "route:junction_grid:SQG",
+   "error": 3.510833468576701e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qpeexact_n5",
+   "check": "route:junction_grid:LI",
+   "error": 3.510833468576701e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qpeexact_n5",
+   "check": "route:junction_grid:LIG",
+   "error": 3.510833468576701e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qpeexact_n5",
+   "check": "route:grid:H",
+   "error": 4.742874840267547e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qpeexact_n5",
+   "check": "route:grid:SQ",
+   "error": 4.742874840267547e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qpeexact_n5",
+   "check": "route:grid:SQG",
+   "error": 4.742874840267547e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qpeexact_n5",
+   "check": "route:grid:LI",
+   "error": 4.742874840267547e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qpeexact_n5",
+   "check": "route:grid:LIG",
+   "error": 4.742874840267547e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qpeexact_n5",
+   "check": "route:grid_dense:H",
+   "error": 4.742874840267547e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qpeexact_n5",
+   "check": "route:grid_dense:SQ",
+   "error": 4.742874840267547e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qpeexact_n5",
+   "check": "route:grid_dense:SQG",
+   "error": 4.742874840267547e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qpeexact_n5",
+   "check": "route:grid_dense:LI",
+   "error": 4.742874840267547e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qpeexact_n5",
+   "check": "route:grid_dense:LIG",
+   "error": 4.742874840267547e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qwalk_n5",
+   "check": "normalization",
+   "error": 4.930380657631324e-32
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qwalk_n5",
+   "check": "route:linear:H",
+   "error": 1.1107489456554822e-15
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qwalk_n5",
+   "check": "route:linear:SQ",
+   "error": 1.1107489456554822e-15
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qwalk_n5",
+   "check": "route:linear:SQG",
+   "error": 1.1107489456554822e-15
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qwalk_n5",
+   "check": "route:linear:LI",
+   "error": 1.1107489456554822e-15
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qwalk_n5",
+   "check": "route:linear:LIG",
+   "error": 1.1107489456554822e-15
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qwalk_n5",
+   "check": "route:junction_grid:H",
+   "error": 1.1960669718689431e-15
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qwalk_n5",
+   "check": "route:junction_grid:SQ",
+   "error": 1.5866294790557856e-15
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qwalk_n5",
+   "check": "route:junction_grid:SQG",
+   "error": 1.5866294790557856e-15
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qwalk_n5",
+   "check": "route:junction_grid:LI",
+   "error": 1.5866294790557856e-15
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qwalk_n5",
+   "check": "route:junction_grid:LIG",
+   "error": 1.5866294790557856e-15
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qwalk_n5",
+   "check": "route:grid:H",
+   "error": 2.1222550008411478e-15
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qwalk_n5",
+   "check": "route:grid:SQ",
+   "error": 2.1222550008411478e-15
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qwalk_n5",
+   "check": "route:grid:SQG",
+   "error": 2.1222550008411478e-15
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qwalk_n5",
+   "check": "route:grid:LI",
+   "error": 2.1222550008411478e-15
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qwalk_n5",
+   "check": "route:grid:LIG",
+   "error": 2.1222550008411478e-15
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qwalk_n5",
+   "check": "route:grid_dense:H",
+   "error": 1.1275564000579607e-15
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qwalk_n5",
+   "check": "route:grid_dense:SQ",
+   "error": 1.1275564000579607e-15
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qwalk_n5",
+   "check": "route:grid_dense:SQG",
+   "error": 1.1275564000579607e-15
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qwalk_n5",
+   "check": "route:grid_dense:LI",
+   "error": 1.1275564000579607e-15
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "qwalk_n5",
+   "check": "route:grid_dense:LIG",
+   "error": 1.1275564000579607e-15
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "randomcircuit_n5",
+   "check": "normalization",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "randomcircuit_n5",
+   "check": "route:linear:H",
+   "error": 7.947987303456223e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "randomcircuit_n5",
+   "check": "route:linear:SQ",
+   "error": 6.497413668604471e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "randomcircuit_n5",
+   "check": "route:linear:SQG",
+   "error": 6.497413668604471e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "randomcircuit_n5",
+   "check": "route:linear:LI",
+   "error": 6.497413668604471e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "randomcircuit_n5",
+   "check": "route:linear:LIG",
+   "error": 6.497413668604471e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "randomcircuit_n5",
+   "check": "route:junction_grid:H",
+   "error": 6.280369834735101e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "randomcircuit_n5",
+   "check": "route:junction_grid:SQ",
+   "error": 6.684427777288335e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "randomcircuit_n5",
+   "check": "route:junction_grid:SQG",
+   "error": 6.684427777288335e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "randomcircuit_n5",
+   "check": "route:junction_grid:LI",
+   "error": 6.684427777288335e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "randomcircuit_n5",
+   "check": "route:junction_grid:LIG",
+   "error": 6.684427777288335e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "randomcircuit_n5",
+   "check": "route:grid:H",
+   "error": 6.497413668604471e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "randomcircuit_n5",
+   "check": "route:grid:SQ",
+   "error": 6.497413668604471e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "randomcircuit_n5",
+   "check": "route:grid:SQG",
+   "error": 6.497413668604471e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "randomcircuit_n5",
+   "check": "route:grid:LI",
+   "error": 6.497413668604471e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "randomcircuit_n5",
+   "check": "route:grid:LIG",
+   "error": 6.497413668604471e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "randomcircuit_n5",
+   "check": "route:grid_dense:H",
+   "error": 6.497413668604471e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "randomcircuit_n5",
+   "check": "route:grid_dense:SQ",
+   "error": 6.497413668604471e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "randomcircuit_n5",
+   "check": "route:grid_dense:SQG",
+   "error": 6.497413668604471e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "randomcircuit_n5",
+   "check": "route:grid_dense:LI",
+   "error": 6.497413668604471e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "randomcircuit_n5",
+   "check": "route:grid_dense:LIG",
+   "error": 6.497413668604471e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "vqe_real_amp_n5",
+   "check": "normalization",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "vqe_real_amp_n5",
+   "check": "route:linear:H",
+   "error": 2.220446049250313e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "vqe_real_amp_n5",
+   "check": "route:linear:SQ",
+   "error": 2.220446049250313e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "vqe_real_amp_n5",
+   "check": "route:linear:SQG",
+   "error": 2.220446049250313e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "vqe_real_amp_n5",
+   "check": "route:linear:LI",
+   "error": 2.220446049250313e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "vqe_real_amp_n5",
+   "check": "route:linear:LIG",
+   "error": 2.220446049250313e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "vqe_real_amp_n5",
+   "check": "route:junction_grid:H",
+   "error": 2.220446049250313e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "vqe_real_amp_n5",
+   "check": "route:junction_grid:SQ",
+   "error": 2.220446049250313e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "vqe_real_amp_n5",
+   "check": "route:junction_grid:SQG",
+   "error": 2.220446049250313e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "vqe_real_amp_n5",
+   "check": "route:junction_grid:LI",
+   "error": 2.220446049250313e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "vqe_real_amp_n5",
+   "check": "route:junction_grid:LIG",
+   "error": 2.220446049250313e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "vqe_real_amp_n5",
+   "check": "route:grid:H",
+   "error": 2.220446049250313e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "vqe_real_amp_n5",
+   "check": "route:grid:SQ",
+   "error": 1.6653345369377348e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "vqe_real_amp_n5",
+   "check": "route:grid:SQG",
+   "error": 1.6653345369377348e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "vqe_real_amp_n5",
+   "check": "route:grid:LI",
+   "error": 1.6653345369377348e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "vqe_real_amp_n5",
+   "check": "route:grid:LIG",
+   "error": 1.6653345369377348e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "vqe_real_amp_n5",
+   "check": "route:grid_dense:H",
+   "error": 2.220446049250313e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "vqe_real_amp_n5",
+   "check": "route:grid_dense:SQ",
+   "error": 2.220446049250313e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "vqe_real_amp_n5",
+   "check": "route:grid_dense:SQG",
+   "error": 2.220446049250313e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "vqe_real_amp_n5",
+   "check": "route:grid_dense:LI",
+   "error": 2.220446049250313e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "vqe_real_amp_n5",
+   "check": "route:grid_dense:LIG",
+   "error": 2.220446049250313e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "vqe_su2_n5",
+   "check": "normalization",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "vqe_su2_n5",
+   "check": "route:linear:H",
+   "error": 1.5700924586837752e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "vqe_su2_n5",
+   "check": "route:linear:SQ",
+   "error": 1.7554167342883506e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "vqe_su2_n5",
+   "check": "route:linear:SQG",
+   "error": 1.7554167342883506e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "vqe_su2_n5",
+   "check": "route:linear:LI",
+   "error": 1.7554167342883506e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "vqe_su2_n5",
+   "check": "route:linear:LIG",
+   "error": 1.7554167342883506e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "vqe_su2_n5",
+   "check": "route:junction_grid:H",
+   "error": 1.7554167342883506e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "vqe_su2_n5",
+   "check": "route:junction_grid:SQ",
+   "error": 1.7235854893846466e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "vqe_su2_n5",
+   "check": "route:junction_grid:SQG",
+   "error": 1.7235854893846466e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "vqe_su2_n5",
+   "check": "route:junction_grid:LI",
+   "error": 1.7235854893846466e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "vqe_su2_n5",
+   "check": "route:junction_grid:LIG",
+   "error": 1.7235854893846466e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "vqe_su2_n5",
+   "check": "route:grid:H",
+   "error": 1.962615573354719e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "vqe_su2_n5",
+   "check": "route:grid:SQ",
+   "error": 2.1677797545656835e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "vqe_su2_n5",
+   "check": "route:grid:SQG",
+   "error": 2.1677797545656835e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "vqe_su2_n5",
+   "check": "route:grid:LI",
+   "error": 2.1677797545656835e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "vqe_su2_n5",
+   "check": "route:grid:LIG",
+   "error": 2.1677797545656835e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "vqe_su2_n5",
+   "check": "route:grid_dense:H",
+   "error": 1.7772239894833365e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "vqe_su2_n5",
+   "check": "route:grid_dense:SQ",
+   "error": 1.7772239894833365e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "vqe_su2_n5",
+   "check": "route:grid_dense:SQG",
+   "error": 1.7772239894833365e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "vqe_su2_n5",
+   "check": "route:grid_dense:LI",
+   "error": 1.7772239894833365e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "vqe_su2_n5",
+   "check": "route:grid_dense:LIG",
+   "error": 1.7772239894833365e-16
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "wstate_n5",
+   "check": "normalization",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "wstate_n5",
+   "check": "route:linear:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "wstate_n5",
+   "check": "route:linear:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "wstate_n5",
+   "check": "route:linear:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "wstate_n5",
+   "check": "route:linear:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "wstate_n5",
+   "check": "route:linear:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "wstate_n5",
+   "check": "route:junction_grid:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "wstate_n5",
+   "check": "route:junction_grid:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "wstate_n5",
+   "check": "route:junction_grid:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "wstate_n5",
+   "check": "route:junction_grid:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "wstate_n5",
+   "check": "route:junction_grid:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "wstate_n5",
+   "check": "route:grid:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "wstate_n5",
+   "check": "route:grid:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "wstate_n5",
+   "check": "route:grid:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "wstate_n5",
+   "check": "route:grid:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "wstate_n5",
+   "check": "route:grid:LIG",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "wstate_n5",
+   "check": "route:grid_dense:H",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "wstate_n5",
+   "check": "route:grid_dense:SQ",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "wstate_n5",
+   "check": "route:grid_dense:SQG",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "wstate_n5",
+   "check": "route:grid_dense:LI",
+   "error": 0.0
+  },
+  {
+   "corpus": "mqt",
+   "circuit": "wstate_n5",
+   "check": "route:grid_dense:LIG",
+   "error": 0.0
+  }
+ ]
+}

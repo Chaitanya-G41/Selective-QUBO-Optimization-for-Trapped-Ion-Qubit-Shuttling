@@ -1,0 +1,202 @@
+[
+ {
+  "case": [
+   "qasmbench",
+   "qft_n4",
+   "linear",
+   "SQG"
+  ],
+  "inject": null,
+  "legal": true,
+  "err": []
+ },
+ {
+  "case": [
+   "qasmbench",
+   "qft_n4",
+   "linear",
+   "SQG"
+  ],
+  "inject": "drop_edge",
+  "legal": false,
+  "err": [
+   "move along non-edge t1:0->seg0"
+  ]
+ },
+ {
+  "case": [
+   "qasmbench",
+   "qft_n4",
+   "linear",
+   "SQG"
+  ],
+  "inject": "reorder",
+  "legal": false,
+  "err": [
+   "gate on separated ions 1,0"
+  ]
+ },
+ {
+  "case": [
+   "qasmbench",
+   "qft_n4",
+   "linear",
+   "SQG"
+  ],
+  "inject": "drop_move",
+  "legal": false,
+  "err": [
+   "move along non-edge t1:0->t0:1"
+  ]
+ },
+ {
+  "case": [
+   "mqt",
+   "qaoa_n8",
+   "junction_grid",
+   "SQ"
+  ],
+  "inject": null,
+  "legal": true,
+  "err": []
+ },
+ {
+  "case": [
+   "mqt",
+   "qaoa_n8",
+   "junction_grid",
+   "SQ"
+  ],
+  "inject": "drop_edge",
+  "legal": false,
+  "err": [
+   "move along non-edge h0_1:0->J0_1"
+  ]
+ },
+ {
+  "case": [
+   "mqt",
+   "qaoa_n8",
+   "junction_grid",
+   "SQ"
+  ],
+  "inject": "reorder",
+  "legal": false,
+  "err": [
+   "gate on separated ions 0,1"
+  ]
+ },
+ {
+  "case": [
+   "mqt",
+   "qaoa_n8",
+   "junction_grid",
+   "SQ"
+  ],
+  "inject": "drop_move",
+  "legal": false,
+  "err": [
+   "move along non-edge h0_1:0->h0_0:1"
+  ]
+ },
+ {
+  "case": [
+   "internal",
+   "177_random_19q.qasm",
+   "grid_dense",
+   "LIG"
+  ],
+  "inject": null,
+  "legal": true,
+  "err": []
+ },
+ {
+  "case": [
+   "internal",
+   "177_random_19q.qasm",
+   "grid_dense",
+   "LIG"
+  ],
+  "inject": "drop_edge",
+  "legal": false,
+  "err": [
+   "move along non-edge ((0, 0), 0)->(('V', 0, 0), 0)"
+  ]
+ },
+ {
+  "case": [
+   "internal",
+   "177_random_19q.qasm",
+   "grid_dense",
+   "LIG"
+  ],
+  "inject": "reorder",
+  "legal": false,
+  "err": [
+   "gate on separated ions 0,11"
+  ]
+ },
+ {
+  "case": [
+   "internal",
+   "177_random_19q.qasm",
+   "grid_dense",
+   "LIG"
+  ],
+  "inject": "drop_move",
+  "legal": false,
+  "err": [
+   "move along non-edge ((0, 0), 0)->((1, 0), 2)"
+  ]
+ },
+ {
+  "case": [
+   "families_dev",
+   "qft_8",
+   "grid",
+   "H"
+  ],
+  "inject": null,
+  "legal": true,
+  "err": []
+ },
+ {
+  "case": [
+   "families_dev",
+   "qft_8",
+   "grid",
+   "H"
+  ],
+  "inject": "drop_edge",
+  "legal": false,
+  "err": [
+   "move along non-edge ((0, 0), 0)->(('H', 0, 0), 0)"
+  ]
+ },
+ {
+  "case": [
+   "families_dev",
+   "qft_8",
+   "grid",
+   "H"
+  ],
+  "inject": "reorder",
+  "legal": false,
+  "err": [
+   "gate on separated ions 0,1"
+  ]
+ },
+ {
+  "case": [
+   "families_dev",
+   "qft_8",
+   "grid",
+   "H"
+  ],
+  "inject": "drop_move",
+  "legal": false,
+  "err": [
+   "move along non-edge ((0, 0), 0)->((0, 1), 1)"
+  ]
+ }
+]

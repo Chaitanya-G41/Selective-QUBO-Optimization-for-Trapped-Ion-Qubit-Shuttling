@@ -1,0 +1,135 @@
+main: 29440 records, 0 failures
+
+== MQT Bench ==
+  SQ   n=768 H=471627 M=448410 save=+4.92% [+1.28,+8.51] seeds +4.92±0.05 dur=+6.44% W/T/L=332/339/97 cpu 202.4s->1056.7s (5.22x) p=4.5e-07 meanpaired=+3.30%
+  SQG  n=768 H=471627 M=437462 save=+7.24% [+4.59,+10.00] seeds +7.24±0.03 dur=+7.88% W/T/L=332/436/0 cpu 202.4s->1403.4s (6.94x) p=5.9e-20 meanpaired=+4.67%
+  LI   n=768 H=471627 M=450210 save=+4.54% [+1.13,+8.02] seeds +4.54±0.00 dur=+6.40% W/T/L=330/339/99 cpu 202.4s->214.5s (1.06x) p=5.7e-07 meanpaired=+3.35%
+  LIG  n=768 H=471627 M=439260 save=+6.86% [+4.37,+9.82] seeds +6.86±0.00 dur=+7.84% W/T/L=330/438/0 cpu 202.4s->559.3s (2.76x) p=8.6e-20 meanpaired=+4.70%
+  SQG vs LIG: n=768 H=439260 M=437462 save=+0.41% [-0.10,+0.82] seeds +0.41±0.04 dur=+0.05% W/T/L=28/712/28 cpu 559.3s->1403.4s (2.51x) p=0.44 meanpaired=-0.04%
+   linear         SQ +2.36% (10.9x, L=51) | SQG +5.64% (12.6x, L=0) | LI +2.35% (1.2x, L=51) | LIG +5.64% (2.9x, L=0)
+   junction_grid  SQ +10.82% (3.2x, L=16) | SQG +11.74% (4.8x, L=0) | LI +9.43% (1.1x, L=18) | LIG +10.35% (2.7x, L=0)
+   grid           SQ +6.03% (2.6x, L=15) | SQG +7.15% (4.4x, L=0) | LI +5.75% (1.0x, L=15) | LIG +6.87% (2.6x, L=0)
+   grid_dense     SQ +1.54% (2.5x, L=15) | SQG +4.26% (4.4x, L=0) | LI +1.53% (1.0x, L=15) | LIG +4.25% (2.8x, L=0)
+
+== QASMBench ==
+  SQ   n=528 H=127308 M=119767 save=+5.92% [+1.09,+10.29] seeds +5.92±0.04 dur=+8.04% W/T/L=189/298/41 cpu 57.9s->262.5s (4.53x) p=6.1e-06 meanpaired=+4.05%
+  SQG  n=528 H=127308 M=114830 save=+9.80% [+7.68,+11.93] seeds +9.80±0.04 dur=+10.93% W/T/L=189/339/0 cpu 57.9s->349.6s (6.04x) p=5.1e-12 meanpaired=+5.52%
+  LI   n=528 H=127308 M=120435 save=+5.40% [+0.75,+9.32] seeds +5.40±0.00 dur=+7.69% W/T/L=189/297/42 cpu 57.9s->59.3s (1.02x) p=6.6e-06 meanpaired=+3.91%
+  LIG  n=528 H=127308 M=115497 save=+9.28% [+7.27,+11.15] seeds +9.28±0.00 dur=+10.59% W/T/L=189/339/0 cpu 57.9s->151.9s (2.62x) p=5.1e-12 meanpaired=+5.38%
+  SQG vs LIG: n=528 H=115497 M=114830 save=+0.58% [+0.02,+1.35] seeds +0.58±0.05 dur=+0.38% W/T/L=13/506/9 cpu 151.9s->349.6s (2.30x) p=0.14 meanpaired=+0.19%
+   linear         SQ +0.68% (8.4x, L=15) | SQG +6.78% (9.8x, L=0) | LI +0.68% (1.0x, L=15) | LIG +6.78% (2.6x, L=0)
+   junction_grid  SQ +14.58% (4.0x, L=6) | SQG +17.81% (5.3x, L=0) | LI +12.95% (1.0x, L=6) | LIG +16.17% (2.6x, L=0)
+   grid           SQ +5.58% (2.9x, L=17) | SQG +6.23% (4.6x, L=0) | LI +5.57% (1.1x, L=18) | LIG +6.23% (2.6x, L=0)
+   grid_dense     SQ -0.52% (1.5x, L=3) | SQG +1.42% (3.3x, L=0) | LI -0.52% (1.0x, L=3) | LIG +1.42% (2.7x, L=0)
+
+== Synthetic-200 ==
+  SQ   n=2400 H=516189 M=495294 save=+4.05% [+2.50,+5.64] seeds +4.05±0.02 dur=+6.24% W/T/L=1191/1001/208 cpu 74.7s->1058.8s (14.18x) p=8.3e-35 meanpaired=+4.11%
+  SQG  n=2400 H=516189 M=484962 save=+6.05% [+4.96,+7.21] seeds +6.05±0.02 dur=+7.48% W/T/L=1191/1209/0 cpu 74.7s->1153.2s (15.44x) p=5.3e-67 meanpaired=+5.04%
+  LI   n=2400 H=516189 M=494847 save=+4.13% [+2.57,+5.71] seeds +4.13±0.00 dur=+6.41% W/T/L=1188/999/213 cpu 74.7s->85.9s (1.15x) p=2.4e-34 meanpaired=+4.17%
+  LIG  n=2400 H=516189 M=484509 save=+6.14% [+5.07,+7.38] seeds +6.14±0.00 dur=+7.63% W/T/L=1188/1212/0 cpu 74.7s->180.6s (2.42x) p=1.1e-66 meanpaired=+5.09%
+  SQG vs LIG: n=2400 H=484509 M=484962 save=-0.09% [-0.23,+0.07] seeds -0.09±0.02 dur=-0.17% W/T/L=35/2242/123 cpu 180.6s->1153.2s (6.39x) p=0.00077 meanpaired=-0.08%
+   linear         SQ +2.74% (20.2x, L=96) | SQG +5.83% (21.4x, L=0) | LI +2.73% (1.2x, L=96) | LIG +5.83% (2.4x, L=0)
+   junction_grid  SQ +8.36% (8.2x, L=52) | SQG +9.10% (9.5x, L=0) | LI +8.78% (1.1x, L=57) | LIG +9.53% (2.3x, L=0)
+   grid           SQ +4.32% (10.4x, L=36) | SQG +4.87% (12.1x, L=0) | LI +4.32% (1.1x, L=36) | LIG +4.87% (2.5x, L=0)
+   grid_dense     SQ +1.02% (8.8x, L=24) | SQG +1.56% (9.9x, L=0) | LI +1.01% (1.1x, L=24) | LIG +1.55% (2.5x, L=0)
+
+== Structured ==
+  SQ   n=144 H=111906 M=113103 save=-1.07% [-5.30,+5.03] seeds -1.07±0.06 dur=+2.52% W/T/L=81/36/27 cpu 17.0s->269.2s (15.81x) p=0.051 meanpaired=+4.26%
+  SQG  n=144 H=111906 M=105105 save=+6.08% [+4.37,+8.97] seeds +6.08±0.06 dur=+7.98% W/T/L=81/63/0 cpu 17.0s->288.7s (16.95x) p=5.6e-06 meanpaired=+7.17%
+  LI   n=144 H=111906 M=112734 save=-0.74% [-4.88,+5.38] seeds -0.74±0.00 dur=+2.90% W/T/L=84/36/24 cpu 17.0s->22.0s (1.29x) p=0.046 meanpaired=+4.50%
+  LIG  n=144 H=111906 M=104739 save=+6.40% [+4.32,+9.50] seeds +6.40±0.00 dur=+8.43% W/T/L=84/60/0 cpu 17.0s->43.0s (2.52x) p=3.8e-06 meanpaired=+7.41%
+  SQG vs LIG: n=144 H=104739 M=105105 save=-0.35% [-1.42,+0.47] seeds -0.35±0.06 dur=-0.49% W/T/L=15/117/12 cpu 43.0s->288.7s (6.72x) p=0.82 meanpaired=-0.34%
+   linear         SQ -8.70% (23.7x, L=15) | SQG +4.32% (23.7x, L=0) | LI -8.70% (1.5x, L=15) | LIG +4.32% (2.8x, L=0)
+   junction_grid  SQ +11.84% (8.1x, L=3) | SQG +11.85% (9.5x, L=0) | LI +13.15% (1.2x, L=0) | LIG +13.15% (2.4x, L=0)
+   grid           SQ +3.18% (16.3x, L=3) | SQG +5.07% (19.3x, L=0) | LI +3.18% (1.3x, L=3) | LIG +5.07% (2.5x, L=0)
+   grid_dense     SQ -0.10% (7.9x, L=6) | SQG +1.33% (9.3x, L=0) | LI -0.10% (1.0x, L=6) | LIG +1.33% (2.2x, L=0)
+
+== pooled ==
+  SQ: save +4.11% cpu 352s->2647s (7.52x) L=373 W=1793 n=3840
+  SQG: save +6.90% cpu 352s->3195s (9.08x) L=0 W=1793 n=3840
+  LI: save +3.98% cpu 352s->382s (1.08x) L=378 W=1791 n=3840
+  LIG: save +6.77% cpu 352s->935s (2.66x) L=0 W=1791 n=3840
+
+== family results (mean paired % over arch x seed) ==
+  mqt       ae                         n=4 SQG agg +10.36% mp  +9.04% 8.5x | LIG agg +10.39% 2.8x | SQ  +6.96%
+  mqt       bv                         n=4 SQG agg  +2.36% mp  +1.42% 7.1x | LIG agg  +2.36% 2.9x | SQ  +2.36%
+  mqt       cdkm_ripple_carry_adder    n=3 SQG agg  +5.34% mp  +4.34% 6.1x | LIG agg  +5.31% 2.6x | SQ  +5.34%
+  mqt       dj                         n=4 SQG agg  +7.28% mp  +5.70% 3.5x | LIG agg  +7.28% 2.8x | SQ  +7.28%
+  mqt       draper_qft_adder           n=3 SQG agg  +9.37% mp  +3.36% 8.2x | LIG agg  +9.41% 2.5x | SQ  +9.13%
+  mqt       ghz                        n=4 SQG agg  +1.74% mp  +0.59% 7.6x | LIG agg  +1.74% 3.1x | SQ  +1.74%
+  mqt       graphstate                 n=4 SQG agg  +4.99% mp  +4.25% 8.0x | LIG agg  +5.72% 2.6x | SQ  +4.56%
+  mqt       qaoa                       n=4 SQG agg  +4.19% mp  +2.78% 12.5x | LIG agg  +4.21% 2.5x | SQ  +1.74%
+  mqt       qft                        n=4 SQG agg +14.41% mp  +5.52% 6.7x | LIG agg +13.55% 2.3x | SQ +13.71%
+  mqt       qftentangled               n=4 SQG agg +18.51% mp +10.52% 7.4x | LIG agg +18.59% 2.7x | SQ +16.33%
+  mqt       qnn                        n=4 SQG agg  +0.39% mp  +0.17% 4.3x | LIG agg  +0.39% 2.4x | SQ  +0.39%
+  mqt       qpeexact                   n=4 SQG agg  +3.86% mp  +4.51% 6.8x | LIG agg  +4.21% 2.5x | SQ  -2.44%
+  mqt       qwalk                      n=2 SQG agg  +2.33% mp  +2.39% 4.6x | LIG agg  +1.96% 2.9x | SQ  -0.35%
+  mqt       randomcircuit              n=4 SQG agg  +7.61% mp  +7.90% 12.0x | LIG agg  +6.71% 2.7x | SQ  +5.45%
+  mqt       vqe_real_amp               n=4 SQG agg  +6.34% mp  +5.82% 4.9x | LIG agg  +6.34% 2.3x | SQ  +6.10%
+  mqt       vqe_su2                    n=4 SQG agg  +6.34% mp  +5.82% 5.4x | LIG agg  +6.34% 2.5x | SQ  +6.10%
+  mqt       wstate                     n=4 SQG agg  +5.61% mp  +3.74% 4.7x | LIG agg  +5.76% 2.8x | SQ  +5.06%
+  qasmbench adder                      n=1 SQG agg  +0.00% mp  +0.00% 5.9x | LIG agg  +0.00% 2.9x | SQ  +0.00%
+  qasmbench basis_change               n=1 SQG agg +36.67% mp +16.18% 2.6x | LIG agg +36.67% 2.2x | SQ +36.67%
+  qasmbench basis_trotter              n=1 SQG agg  +3.37% mp  +2.19% 3.5x | LIG agg  +3.37% 2.4x | SQ  -7.65%
+  qasmbench bell                       n=1 SQG agg  +7.14% mp  +5.32% 4.1x | LIG agg  +7.14% 2.6x | SQ  +7.14%
+  qasmbench bv                         n=2 SQG agg  +1.65% mp  +1.32% 6.8x | LIG agg  +1.65% 2.4x | SQ  +1.65%
+  qasmbench cat_state                  n=2 SQG agg +12.00% mp  +7.86% 16.6x | LIG agg +12.00% 2.3x | SQ +12.00%
+  qasmbench cc                         n=1 SQG agg  +2.80% mp  +2.03% 5.2x | LIG agg  +2.80% 2.3x | SQ  +2.80%
+  qasmbench dnn                        n=2 SQG agg  +6.15% mp  +3.28% 3.2x | LIG agg  +3.77% 2.9x | SQ  -4.00%
+  qasmbench error_correctiond3         n=1 SQG agg  +8.20% mp  +5.53% 3.9x | LIG agg  +8.20% 3.3x | SQ  +8.20%
+  qasmbench fredkin                    n=1 SQG agg +15.62% mp  +8.62% 2.4x | LIG agg +15.62% 1.8x | SQ +15.62%
+  qasmbench ghz_state                  n=1 SQG agg +12.47% mp +10.35% 16.3x | LIG agg +12.47% 2.3x | SQ +12.47%
+  qasmbench hhl                        n=1 SQG agg +19.30% mp +12.48% 3.0x | LIG agg +19.30% 2.6x | SQ +19.30%
+  qasmbench hs4                        n=1 SQG agg  +0.00% mp  +0.00% 4.0x | LIG agg  +0.00% 3.2x | SQ  +0.00%
+  qasmbench ising                      n=2 SQG agg +12.55% mp  +6.61% 8.4x | LIG agg +11.87% 2.5x | SQ +12.31%
+  qasmbench knn                        n=1 SQG agg +17.78% mp +10.16% 19.8x | LIG agg +14.61% 2.4x | SQ +17.70%
+  qasmbench linearsolver               n=1 SQG agg  +6.06% mp  +3.33% 2.8x | LIG agg  +6.06% 2.2x | SQ  +6.06%
+  qasmbench lpn                        n=1 SQG agg  +4.55% mp  +2.78% 2.2x | LIG agg  +4.55% 2.2x | SQ  +4.55%
+  qasmbench multiplier                 n=1 SQG agg +11.31% mp  +9.70% 13.2x | LIG agg +11.34% 2.1x | SQ +10.37%
+  qasmbench multiply                   n=1 SQG agg  +7.17% mp  +7.47% 10.2x | LIG agg  +7.17% 2.3x | SQ  -9.68%
+  qasmbench pea                        n=1 SQG agg +10.71% mp  +6.05% 3.2x | LIG agg +10.71% 3.2x | SQ +10.71%
+  qasmbench qaoa                       n=2 SQG agg +25.17% mp  +7.52% 4.3x | LIG agg +25.17% 2.3x | SQ  +6.63%
+  qasmbench qec9xz                     n=1 SQG agg  +1.75% mp  +2.09% 16.8x | LIG agg  +1.47% 2.4x | SQ  -1.05%
+  qasmbench qec_en                     n=1 SQG agg  +8.03% mp  +5.33% 6.3x | LIG agg  +8.03% 2.6x | SQ  +8.03%
+  qasmbench qec_sm                     n=1 SQG agg  +0.00% mp  +0.00% 6.3x | LIG agg  +0.00% 3.0x | SQ  +0.00%
+  qasmbench qf21                       n=1 SQG agg +14.56% mp +12.67% 9.3x | LIG agg +14.56% 1.9x | SQ +14.56%
+  qasmbench qft                        n=2 SQG agg  +6.91% mp  +4.01% 7.6x | LIG agg  +6.91% 2.4x | SQ  -4.80%
+  qasmbench qpe                        n=1 SQG agg  +4.41% mp  +3.23% 5.8x | LIG agg  +4.41% 2.5x | SQ  +4.41%
+  qasmbench qram                       n=1 SQG agg  +9.46% mp  +6.47% 15.8x | LIG agg  +9.46% 2.6x | SQ  +9.30%
+  qasmbench sat                        n=1 SQG agg  +5.28% mp  +3.70% 5.0x | LIG agg  +5.28% 2.7x | SQ  +5.21%
+  qasmbench seca                       n=1 SQG agg  +6.95% mp  +7.49% 12.1x | LIG agg  +6.95% 2.5x | SQ  +6.95%
+  qasmbench simon                      n=1 SQG agg  +1.60% mp  +0.96% 3.0x | LIG agg  +1.60% 2.2x | SQ  +1.60%
+  qasmbench swap_test                  n=1 SQG agg +17.78% mp +10.16% 18.2x | LIG agg +14.61% 2.6x | SQ +17.70%
+  qasmbench teleportation              n=1 SQG agg +18.18% mp +10.00% 2.3x | LIG agg +18.18% 2.0x | SQ +18.18%
+  qasmbench toffoli                    n=1 SQG agg  +5.00% mp  +3.57% 1.8x | LIG agg  +5.00% 1.8x | SQ  +5.00%
+  qasmbench variational                n=1 SQG agg  +4.84% mp  +3.49% 3.0x | LIG agg  +4.84% 2.5x | SQ  +4.84%
+  qasmbench vqe                        n=1 SQG agg  +2.99% mp  +1.69% 3.0x | LIG agg  +2.99% 2.5x | SQ  +2.99%
+  qasmbench wstate                     n=2 SQG agg  +7.10% mp  +3.73% 8.5x | LIG agg  +8.01% 2.3x | SQ  +7.10%
+  internal  basic_2qubit               n=1 SQG agg  +0.00% mp  +0.00% 3.0x | LIG agg  +0.00% 1.5x | SQ  +0.00%
+  internal  chain                      n=38 SQG agg +13.27% mp  +9.83% 6.9x | LIG agg +13.28% 2.4x | SQ +13.16%
+  internal  congestion                 n=1 SQG agg +36.05% mp +15.20% 2.6x | LIG agg +36.05% 1.4x | SQ +36.05%
+  internal  high_contention            n=1 SQG agg  +0.40% mp  +0.38% 5.8x | LIG agg  +0.40% 3.4x | SQ  +0.40%
+  internal  large_benchmark            n=1 SQG agg  +0.72% mp  +0.86% 23.4x | LIG agg  +0.72% 2.1x | SQ  +0.24%
+  internal  layered                    n=39 SQG agg  +8.45% mp  +5.24% 17.1x | LIG agg  +8.21% 2.5x | SQ  +4.71%
+  internal  linear_chain               n=1 SQG agg  +8.11% mp  +5.36% 4.0x | LIG agg  +8.11% 1.0x | SQ  +8.11%
+  internal  long_distance              n=1 SQG agg  +0.00% mp  +0.00% 6.0x | LIG agg  +0.00% 5.0x | SQ  +0.00%
+  internal  long_range                 n=39 SQG agg  +2.93% mp  +2.91% 13.6x | LIG agg  +3.23% 2.5x | SQ  +2.19%
+  internal  random                     n=39 SQG agg  +5.64% mp  +4.58% 18.0x | LIG agg  +5.88% 2.4x | SQ  +3.52%
+  internal  repeated_interactions      n=1 SQG agg  +1.90% mp  +1.39% 7.6x | LIG agg  +1.90% 2.8x | SQ  +1.90%
+  internal  star                       n=38 SQG agg  +2.89% mp  +2.96% 11.1x | LIG agg  +2.89% 2.4x | SQ  +2.87%
+  families  ghz_chain                  n=2 SQG agg +13.13% mp +10.44% 12.2x | LIG agg +13.13% 2.5x | SQ +13.13%
+  families  parity_check_proxy         n=2 SQG agg  +2.96% mp  +4.81% 22.6x | LIG agg  +2.30% 2.5x | SQ  -1.99%
+  families  qaoa_cubic                 n=2 SQG agg  +6.61% mp  +6.74% 22.4x | LIG agg  +8.14% 2.5x | SQ  -0.10%
+  families  qaoa_ring                  n=2 SQG agg  +3.99% mp  +3.56% 13.1x | LIG agg  +4.38% 2.3x | SQ  +3.99%
+  families  qft                        n=2 SQG agg  +5.38% mp  +4.09% 12.4x | LIG agg  +5.48% 2.6x | SQ  -9.63%
+  families  vqe_brickwork              n=2 SQG agg +19.00% mp +13.35% 10.4x | LIG agg +19.32% 2.5x | SQ +18.97%
+
+== absolute CPU per routing (median of medians, s) ==
+  H: median 0.062s, p95 0.92s, max 24.8s, total 352s
+  SQ: median 0.328s, p95 8.26s, max 187.8s, total 2647s
+  SQG: median 0.438s, p95 9.85s, max 195.6s, total 3195s
+  LI: median 0.078s, p95 0.91s, max 29.8s, total 382s
+  LIG: median 0.156s, p95 2.11s, max 76.8s, total 935s
+  timing repeat CV (jobs > 50 ms): median 0.141, p90 0.364
+  activity (triggers, accepted, qubo_solved): {'LI': [89727, 24984, 0], 'LIG': [89727, 18261, 0], 'SQ': [89641, 24501, 39423], 'SQG': [89641, 17956, 39423]}
+  guard selection: {'LIG': {'baseline': 2049, 'hybrid': 1791}, 'SQG': {'hybrid': 1793, 'baseline': 2047}}

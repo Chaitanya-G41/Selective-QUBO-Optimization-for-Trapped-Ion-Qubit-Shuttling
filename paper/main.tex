@@ -1,0 +1,324 @@
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+\usepackage{amsmath,amssymb,booktabs,graphicx,multirow}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xspace}
+\graphicspath{{figures/}}
+\newcommand{\Hbase}{\textsc{H}\xspace}
+\newcommand{\SQ}{\textsc{SQ}\xspace}
+\newcommand{\SQG}{\textsc{SQG}\xspace}
+\newcommand{\LI}{\textsc{LI}\xspace}
+\newcommand{\LIG}{\textsc{LIG}\xspace}
+
+\begin{document}
+\title{Where Do the Gains Come From? Dissecting Selective QUBO Routing for Trapped-Ion Shuttling}
+\author{\IEEEauthorblockN{Author names to be added}\IEEEauthorblockA{Affiliation and email addresses to be added}}
+\maketitle
+
+\begin{abstract}
+Trapped-ion quantum charge-coupled device (QCCD) machines execute two-qubit gates by physically moving ions between traps, so the compiler must plan legal ion movement. Greedy routing is fast but wastes movement when other ions block the path. Selective QUBO routing addresses this by building a small quadratic unconstrained binary optimization (QUBO) problem only for congested regions, solving it, and keeping the result if it beats the greedy plan. Such a hybrid, however, changes several things at once, and it is unclear which of them produces the gain. We separate the components using a matched control that replans the same regions without any QUBO, together with a complete-route guard that keeps the cheaper of the heuristic and hybrid routes. On 320 public and synthetic circuits across four QCCD layouts, guarded selective QUBO reduces physical movement operations by roughly 6--10\% relative to greedy routing, and all 6,400 audited outputs (one solver seed per circuit, layout, and method) pass an independent legality audit. The QUBO-free control is numerically close in quality on every corpus, and statistically equivalent on two, at a fraction of the compilation cost. Equivalence tests, ablations, an exact-solver study of the local QUBOs, and a movement-cost sensitivity analysis indicate that window replanning and complete-route selection account for most of the observed improvement, while the additional benefit of tabu-based QUBO search is small and workload-dependent. We provide the evaluation harness and all per-run records.
+\end{abstract}
+\begin{IEEEkeywords}trapped-ion quantum computing, QCCD, qubit routing, shuttling, QUBO, tabu search, compilation\end{IEEEkeywords}
+
+\section{Introduction}
+Trapped ions offer long coherence times and high-fidelity gates, but a single ion chain does not scale indefinitely~\cite{bruzewicz2019trapped}. The quantum charge-coupled device (QCCD) architecture instead connects many small traps through transport segments and junctions, and moves ions between them to bring interacting qubits together~\cite{kielpinski2002architecture}. QCCD machines have been demonstrated on linear and race-track layouts~\cite{pino2021demonstration,moses2023racetrack}, and architecture studies show that trap capacity, topology, and movement strongly affect application run time and reliability~\cite{murali2020architecting}. Each split, merge, transport step, and in-trap ion swap takes time and can add motional excitation that must later be removed by cooling~\cite{bruzewicz2019trapped,pino2021demonstration}. We therefore use the number of movement operations, and a modelled movement duration, as the compiler's objective. These are proxies: actual run time and fidelity on hardware also depend on how operations are scheduled and parallelized and on the cost of each operation type.
+
+Movement planning on QCCD hardware is a constrained routing problem. Each position holds at most one ion, transport edges cannot be used to exchange ions, and a path is often blocked by other ions that must themselves be moved. Exact formulations based on Boolean satisfiability give optimal schedules for small instances but do not scale to whole applications~\cite{schoenberger2024sat}. Heuristic compilers such as SHAW and SHAPER on the position-graph abstraction are fast and general~\cite{bach2025position}, but greedy decisions can incur avoidable movement around congested regions.
+
+This motivates a \emph{selective} hybrid: keep the fast heuristic, and spend optimization effort only on the local congestion events where greedy routing is likely to be poor. QUBO models are a natural candidate for such local subproblems because they can be solved by classical heuristics, Ising machines, or quantum annealers~\cite{lucas2014ising,glover2019qubo}, and QUBO-based routing has been proposed for superconducting devices~\cite{dury2020qubo,naito2023isaaq}. A hybrid of this kind changes three things at once, however: it adds window-level replanning, an optimizer, and usually some form of solution checking. Prior QUBO-routing studies compare against the unmodified heuristic, so the source of any gain is unclear. To our knowledge, no prior work isolates these factors for trapped-ion shuttling.
+
+We therefore ask three research questions:
+\begin{itemize}
+\item[\textbf{RQ1}] Does selective local QUBO planning reduce physical movement operations relative to greedy routing, and at what compilation cost?
+\item[\textbf{RQ2}] Which part of the hybrid produces the gain: window replanning, QUBO search, or complete-route selection?
+\item[\textbf{RQ3}] Is the QUBO search limited by the formulation, by the solver, or by little room for improvement in the windows themselves?
+\end{itemize}
+Our contributions are:
+\begin{itemize}
+\item A selective QUBO planner embedded in a SHAW-style position-graph router, with an explicit QUBO formulation, a stated penalty heuristic with its limits, and a physical-legality contract shared by the greedy walk, decoder, and executor (Sections~\ref{sec:model}--\ref{sec:method}).
+\item A matched, deterministic \emph{local incumbent} control that replans the same windows without building or solving a QUBO, and a complete-route guard that rules out regressions by construction.
+\item A paired evaluation on 320 circuits from four corpora, four layouts, and three seeds (29,440 runs), with bootstrap intervals, paired tests, equivalence tests, repeated randomized-order timing, an independent legality audit of all 6,400 seed-0 routed outputs, and unitary checks (Section~\ref{sec:setup}).
+\item An attribution study: ablations, an exact-solver study of the QUBO windows, and a movement-cost sensitivity analysis. Together they show that the guarded QUBO-free incumbent matches guarded QUBO within $\pm1$\,pp on two of four corpora, trails it by about 0.5\,pp on one, and is 2.3--6.7$\times$ cheaper (Sections~\ref{sec:results}--\ref{sec:windows}).
+\end{itemize}
+Across the evaluated workloads and configurations, window replanning and complete-route selection account for most of the observed improvement; the additional benefit of tabu-based QUBO search is small and workload-dependent.
+
+\section{Background and Related Work}
+\label{sec:related}
+\textbf{QCCD architecture and compilation.} Kielpinski \emph{et al.} proposed the QCCD architecture~\cite{kielpinski2002architecture}; Pino \emph{et al.} and Moses \emph{et al.} demonstrated it at increasing scale~\cite{pino2021demonstration,moses2023racetrack}. Murali \emph{et al.} built a toolflow for exploring QCCD design choices and found that trap sizing and topology change application reliability by orders of magnitude~\cite{murali2020architecting}. Compilers for shuttling-based machines include the pytket-based compiler of Kreppel \emph{et al.}~\cite{kreppel2023compiler}, automated shuttling sequence generation for segmented linear traps~\cite{durandau2023automated}, Muzzle the Shuttle~\cite{saki2022muzzle}, MQT IonShuttler~\cite{ionshuttler}, and heuristic shuttling for larger grid-like devices~\cite{schoenberger2024shuttling}. Schoenberger \emph{et al.} solve shuttling exactly with SAT~\cite{schoenberger2024sat}. Bach \emph{et al.} introduce the position graph and the SHAW and SHAPER schedulers~\cite{bach2025position}, later scaled with memoization~\cite{russon2026scaling}. Recent work targets error-correction workloads on QCCDs~\cite{khan2025moveless,khan2026cyclone,jones2026surface} and parallel 2D transport~\cite{ruan2025trapsimd}; a recent survey and review cover the wider design space~\cite{zhu2025survey,schmid2026qccd}.
+
+\textbf{Routing and QUBO.} On fixed-connectivity hardware, SABRE inserts SWAP gates with a bidirectional heuristic search~\cite{li2019sabre}. QUBO formulations have been used for initial qubit allocation~\cite{dury2020qubo} and for routing with Ising machines over circuit chunks~\cite{naito2023isaaq}. These works target logical SWAP insertion on superconducting coupling graphs. Our problem differs: the decision variables are physical ion positions over time, exchanges are restricted by edge type, and blocking ions must be moved.
+
+\textbf{Positioning and external baselines.} Hardware models, operation accounting, and scheduling rules differ across these tools, so their published percentages are not comparable to ours. A direct comparison with SHAW and SHAPER would be the most relevant external baseline, but their source code is not yet public: the latest version of~\cite{bach2025position} states that it will be released upon acceptance. MQT IonShuttler~\cite{ionshuttler,schoenberger2024shuttling} targets a different machine model, a grid memory zone with dedicated processing zones specified through its own JSON inputs, and reports schedules rather than our operation counts; matching its hardware model and accounting is beyond this paper. All comparisons here are therefore matched within one implementation. Our baseline is SHAW-style, not a reproduction of SHAW, and our claims concern the \emph{relative} contribution of QUBO search inside a fixed router. We make no claim of quantum advantage: every QUBO in this paper is solved classically.
+
+\section{Hardware and Movement Model}
+\label{sec:model}
+\subsection{Position graph and layouts}
+Following~\cite{bach2025position}, a position graph $G_p=(V,E)$ has one vertex per trap slot and per transport position. Edges are typed: in-trap \emph{swap} edges between neighbouring slots, \emph{merge/split} edges between a trap and a segment, and \emph{move} edges between transport positions and junctions. An occupancy map assigns each ion to one vertex. We evaluate four layout families (Fig.~\ref{fig:architectures}), all sized to the circuit: a linear chain of traps; a junction grid with capacity-2 traps on the edges of a square grid of X-junctions; a near-square trap grid with capacity-2 traps holding one home ion each; and a dense variant with capacity-3 traps holding two home ions each, where transiting ions genuinely collide. These are simulator models; their topology and timings are not claimed to match a particular device.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[>=Latex, every node/.style={font=\scriptsize}, trap/.style={draw,rounded corners,minimum width=7mm,minimum height=4mm}, junc/.style={draw,circle,inner sep=1pt}]
+\node[trap] (l1) at (0,1.15) {$T_1$};\node[trap] (l2) at (1.2,1.15) {$T_2$};\node[trap] (l3) at (2.4,1.15) {$T_3$};
+\draw (l1)--node[above]{$s$}(l2)--node[above]{$s$}(l3);
+\node[anchor=east] at (-.5,1.15) {linear};
+\node[junc] (a) at (.3,-.2) {$J$};\node[trap] (b) at (-.6,-.2) {$T$};\node[trap] (c) at (1.25,-.2) {$T$};\node[trap] (d) at (.3,.55) {$T$};\node[trap] (e) at (.3,-.95) {$T$};
+\draw (a)--(b) (a)--(c) (a)--(d) (a)--(e);
+\node[anchor=east] at (-.5,-1.2) {junction};
+\node[trap] (g1) at (2.3,.0) {$T$};\node[trap] (g2) at (3.25,.0) {$T$};\node[trap] (g3) at (2.3,-.8) {$T$};\node[trap] (g4) at (3.25,-.8) {$T$};
+\draw (g1)--(g2)--(g4)--(g3)--(g1);\node at (2.8,-1.2) {grid / dense grid};
+\end{tikzpicture}
+\caption{Schematic layout families. $T$ is a multi-slot trap; $s$ and $J$ are transport and junction positions. Exact graphs are generated by the repository's architecture builders.}
+\label{fig:architectures}
+\end{figure}
+
+\subsection{Legality, objectives, and metrics}
+A legal step moves one ion along an edge into an empty position, or exchanges two ions across an in-trap swap edge. Exchanges across transport edges are illegal; occupied transport positions must be cleared by moving blockers into vacancies, retreating if a corridor is saturated. These rules are enforced by the greedy walk, the QUBO decoder, the placement executor, and scratch-board replay alike. Movement markers inserted into the output circuit are identities, so routing preserves the logical unitary.
+
+The primary metric is physical operations $O=N_{\mathrm{shuttle}}+N_{\mathrm{swap}}$, counting each split/merge, transport step, and physical ion swap once. A physical ion swap is not a three-CNOT logical SWAP. A secondary metric is modelled movement duration $D$ (\textmu s), the sum of per-operation costs: 80 for split/merge and 10 for transport, following~\cite{khan2026cyclone}, and 300 for an in-trap ion swap, which is a modelling assumption. $D$ is summed movement work, not a parallel makespan. Routing CPU time $C$ is host process time for the routing call, excluding circuit import.
+
+\section{Selective QUBO Routing}
+\label{sec:method}
+\subsection{Heuristic router}
+The router processes the circuit's front layer. For each two-qubit gate it selects which ion to move, using hop distance and a short lookahead over upcoming partners, and plans a greedy walk toward a free slot in the partner's trap. Blocking ions on the path are moved aside. This heuristic-only router is our baseline \Hbase.
+
+\subsection{Congestion trigger and windows}
+When a path is blocked, a congestion handler records local contention $\kappa$ (occupied fraction of the path), routing regret $\rho=(C_{\mathrm{est}}-C_{\mathrm{LB}})/C_{\mathrm{LB}}$, and recursive blockage depth $d$. The event is skipped if the greedy walk already meets a movement lower bound. Otherwise a window $W$ is extracted: the path, the goal trap's slots, every trap slot the path touches, and neighbours of blocked positions. Windows larger than 16 vertices are split at trap slots into chunks planned sequentially on a scratch board.
+
+\subsection{Local QUBO}
+Let $W$ be the window graph with typed edges, $I$ the ions inside it, $m\in I$ the mover, $G$ the goal-trap slots, and $T$ the horizon: the mover's shortest route to $G$ plus a slack of two steps, and at least the length of the greedy walk. Binary variables $x_{i,v,t}=1$ iff ion $i$ is at position $v$ at time $t\in\{0,\dots,T\}$. A variable is created only for \emph{reachable} states: $\mathrm{dist}(s_i,v)\le t$ and $v$ can still reach the ion's final set $F_i$ within $T-t$ steps, where $F_m=G$, $F_i$ is the goal trap for ions that start there, and $F_i$ is the set of trap slots in $W$ otherwise. For every assignment that satisfies the one-hot constraints below, start and goal conditions therefore hold by construction; if one-hot is violated (for example, an ion is absent at time $T$), they are enforced only through the penalty. Writing $V_{i,t}$ for the reachable positions of ion $i$ at time $t$, $c(e)$ for the cost of edge $e$, and $c_{\mathrm{sw}}$ for a physical ion swap, the energy is
+\begin{equation}
+E(x)=H_{\mathrm{cost}}+H_{\mathrm{term}}+P\bigl(H_{\mathrm{oh}}+H_{\mathrm{cap}}+H_{\mathrm{adj}}\bigr)+H_{\mathrm{xch}},
+\label{eq:qubo}
+\end{equation}
+with
+\begin{align}
+H_{\mathrm{oh}}&=\textstyle\sum_{i,t}\bigl(1-\sum_{v\in V_{i,t}}x_{i,v,t}\bigr)^2,\\
+H_{\mathrm{cap}}&=\textstyle\sum_{t}\sum_{i<j}\sum_{v}x_{i,v,t}\,x_{j,v,t},\\
+H_{\mathrm{adj}}&=\textstyle\sum_{i,t}\sum_{(v,w)\notin E(W),\,v\ne w}x_{i,v,t}\,x_{i,w,t+1},\\
+H_{\mathrm{cost}}&=\textstyle\sum_{i,t}\sum_{(v,w)\in E(W)}c(v,w)\,x_{i,v,t}\,x_{i,w,t+1},\\
+H_{\mathrm{term}}&=\textstyle\sum_{i}\sum_{v}\tau_i(v)\,x_{i,v,T},\\
+H_{\mathrm{xch}}&=\textstyle\sum_{t}\sum_{\{u,v\}\in E(W)}\sum_{i\ne j}\gamma_{uv}\,z^{(i)}_{uvt}\,z^{(j)}_{vut},
+\end{align}
+where the outer sum in $H_{\mathrm{xch}}$ runs over \emph{unordered} edges $\{u,v\}\in E(W)$ and over ordered ion pairs $(i,j)$ with $i$ moving $u\to v$ and $j$ moving $v\to u$, so each exchange is counted exactly once; $z^{(i)}_{uvt}=x_{i,u,t}x_{i,v,t+1}$ is an auxiliary bit enforced by a Rosenberg penalty of weight $2P$~\cite{glover2019qubo}. For an exchange across an in-trap swap edge, $\gamma_{uv}=c_{\mathrm{sw}}-2c(u,v)$, so the exchange is priced as one physical ion swap rather than two hops; across a transport edge, $\gamma_{uv}=P$, which forbids it. The terminal term $\tau_i(v)=\lambda\,\bar c\,\mathrm{dist}(v,p_i)$ rewards ending near ion $i$'s next gate partner $p_i$ (lookahead weight $\lambda=0.5$, $\bar c$ the mean hop cost); ions with no upcoming gate get a small $\varepsilon=c_{\min}/(|I|+1)$ for ending away from their start, so that $\varepsilon|I|<c_{\min}$ never outweighs a hop.
+
+\emph{Penalty choice.} We set $P=c_{\max}(1+|I|T)+\max H_{\mathrm{term}}$, where $c_{\max}$ is the largest hop or swap cost. The motivation is that a feasible assignment makes at most $|I|T$ hops, so $H_{\mathrm{cost}}+H_{\mathrm{term}}$ is at most $c_{\max}|I|T+\max H_{\mathrm{term}}<P$, while each violated one-hot, capacity, or adjacency term adds at least $P$. This is a design heuristic, not a proof that every minimum-energy state is legal. Two terms can lower the energy of an infeasible state. First, $\gamma_{uv}$ is negative whenever $c_{\mathrm{sw}}<2c(u,v)$ (for example, under unit costs), so $H_{\mathrm{xch}}$ can reward exchanges. Second, a Rosenberg auxiliary set inconsistently with its product pays $2P$ but can gain $|\gamma|$ for each exchange coupling it takes part in. A sufficient condition for the argument to hold is that the total possible exchange reward stays below $P$; we do not verify this bound for every window. Legality of executed plans therefore does \emph{not} rely on the penalty: every sample is decoded and checked explicitly (Section~\ref{sec:method}), invalid samples are discarded, and the independent audit in Section~\ref{sec:setup} confirms legality of the routed outputs.
+
+\emph{What the minimum represents.} Even among feasible assignments, the BQM minimum is the minimum of the \emph{modelled} objective $H_{\mathrm{cost}}+H_{\mathrm{term}}+H_{\mathrm{xch}}$, not of physical movement cost alone, because the lookahead and $\varepsilon$ terms also contribute. A plan with more operations can therefore have lower energy if it leaves ions closer to their next partners. For this reason the router compares decoded plans on physical cost, and the exact-solver study in Section~\ref{sec:windows} reports both energies and operation counts.
+
+\emph{Solver and limits.} Models with a horizon above 24 or more than 3,000 variables (including auxiliaries) are skipped, falling back to the greedy walk; these limits bound memory and solve time and were set during development on the Synthetic-200 corpus (Section~\ref{sec:setup}). Models of at most 16 variables are solved exhaustively; larger ones with tabu search~\cite{glover1989tabu} (dwave-samplers~\cite{dwavesamplers}; two reads, an iteration budget of 4,000 per variable), warm-started from the greedy walk. Section~\ref{sec:ablation} shows that results are insensitive to the tabu budget.
+
+\subsection{Decoding, acceptance, and the complete-route guard}
+Decoded samples are checked explicitly for adjacency, occupancy, edge-type, goal, and schedulability; energy is never trusted as a feasibility proof. A valid plan replaces the greedy walk only if it is cheaper under the cost model and leaves ions no farther from their next partners. Because an early local improvement can change later placement, a locally better plan can still make the whole circuit worse. The \emph{complete-route guard} therefore compiles the heuristic route and the hybrid route independently, keeps the cheaper complete route (ties go to the heuristic), and replays only the chosen trace. Both compilations are charged to CPU time.
+
+\subsection{Compared methods}
+\begin{itemize}
+\item \Hbase: heuristic-only routing.
+\item \SQ: selective QUBO without the guard.
+\item \SQG: selective QUBO with the complete-route guard.
+\item \LI: \emph{local incumbent}. Same trigger, windows, and acceptance rule, but each window is replanned by a deterministic goal-feasible greedy prefix; no QUBO is built or solved.
+\item \LIG: \LI with the complete-route guard.
+\end{itemize}
+\LI and \LIG isolate the contribution of QUBO formulation and search from that of window-level replanning and route selection.
+
+\begin{figure}[t]\centering
+\begin{tikzpicture}[>=Latex,node distance=3mm and 3mm, every node/.style={font=\scriptsize}, box/.style={draw,rounded corners,text width=18mm,align=center,minimum height=8mm}]
+\node[box] (dag) {gate front layer};\node[box,right=of dag] (greedy) {greedy walk};\node[box,right=of greedy] (trigger) {congestion trigger and bound};\node[box,below=of trigger] (qubo) {window replan: QUBO (\SQ) or incumbent (\LI)};\node[box,left=of qubo] (guard) {complete-route guard};\node[box,left=of guard] (out) {selected route};
+\draw[->] (dag)--(greedy);\draw[->] (greedy)--(trigger);\draw[->] (trigger)--(qubo);\draw[->] (qubo)--(guard);\draw[->] (greedy.south) |- (guard.north);\draw[->] (guard)--(out);
+\end{tikzpicture}
+\caption{Routing workflow. Window replanning is local; the guard compares complete routes.}
+\label{fig:pipeline}\end{figure}
+
+\section{Experimental Setup}
+\label{sec:setup}
+\subsection{Corpora}
+We use four corpora (Table~\ref{tab:corpora}). \emph{MQT Bench}~\cite{quetschlich2023mqtbench}: 17 target-independent algorithm families at 5, 8, 12, and 16 qubits, exported with mqt.bench~2.4.0. \emph{QASMBench}~\cite{li2023qasmbench}: all small and medium circuits. \emph{Synthetic-200}: the project's 200 H/CX interaction circuits (mainly chain, star, layered, long-range, and random patterns; 4--20 qubits). \emph{Structured}: six parameterized families (GHZ chain, QFT, ring and cubic QAOA, VQE brickwork, parity-check interaction proxy) at 16 and 20 qubits. The same six families at 8 and 12 qubits form a separate development split used only for ablations.
+
+\emph{Development data and held-out data.} The router's default parameters (trigger thresholds, window size, slack, solver budget, and model-size limits) were chosen during earlier development using the Synthetic-200 circuits themselves, and the structured families were used in earlier screening at 8 and 12 qubits. Synthetic-200 is therefore development data, not a held-out test set, and the structured corpus shares families (though not sizes) with that screening. MQT Bench and QASMBench were never used for any design decision and are the only fully held-out corpora; we treat them as the primary evidence and report the other two for completeness.
+
+Eligibility rules were fixed before any routing run. Measurements, barriers, and explicit identities are removed; circuits with mid-circuit reset are dynamic and excluded; composite gates are flattened; Toffoli and controlled-SWAP gates are decomposed into one- and two-qubit gates; any other gate on more than two qubits excludes the circuit. Circuits need at least three qubits, at least one two-qubit gate, and at most 2,000 two-qubit gates, and source files above 2\,MB are excluded. Of 66 QASMBench files, 44 are supported (7 parse failures, 4 dynamic, 4 oversized, 7 with fewer than three qubits or no two-qubit gate; one further medium file could not be downloaded); of 66 MQT Bench files, 64 are supported (two quantum-walk circuits exceed the gate limit).
+
+\begin{table}[t]\centering\caption{Evaluation corpora (after normalization).}\label{tab:corpora}
+\begin{tabular}{lrrr}\toprule
+Corpus & Circuits & Qubits & Two-qubit gates\\\midrule
+MQT Bench & 64 & 5--16 & 2--1,758\\
+QASMBench & 44 & 3--27 & 2--462\\
+Synthetic-200 & 200 & 4--20 & 1--100\\
+Structured & 12 & 16--20 & 15--380\\\midrule
+Development (ablation) & 12 & 8--12 & 7--132\\\bottomrule
+\end{tabular}\end{table}
+
+\subsection{Protocol}
+Every circuit is routed on all four layouts by all five methods. Hybrid methods use solver seeds 0, 1, and 2; \Hbase is deterministic. Seed-0 runs are repeated three times for timing. This gives 29,440 runs, all executed in one randomly shuffled job order on ten worker processes so that machine drift affects all methods equally. All runs completed successfully. A matched pair is one (circuit, layout, seed) compared with \Hbase on the same normalized circuit and layout; there are 3,840 matched pairs per hybrid method.
+
+Aggregate operation savings for method $m$ are
+\begin{equation}
+S_m=100\,\frac{\sum_{c,a,s}O_{\mathrm{H},c,a}-\sum_{c,a,s}O_{m,c,a,s}}{\sum_{c,a,s}O_{\mathrm{H},c,a}},
+\end{equation}
+over circuits $c$, layouts $a$, and seeds $s$; it is reported in percent of \Hbase's operations, and differences between two such savings are reported in percentage points (pp). Duration savings replace $O$ by $D$. The CPU ratio divides the method's summed routing CPU time by the heuristic's, using the median of three repeats per (circuit, layout). Win/tie/loss (W/T/L) counts compare operation counts per matched pair.
+
+We use two statistics because they answer different questions. The 95\% confidence interval of $S_m$ comes from 5,000 bootstrap resamples of \emph{circuits}; it describes the pooled total and is dominated by large circuits. The Wilcoxon signed-rank test on per-(circuit, layout) seed-mean differences asks whether the \emph{typical} pair improves and gives every pair equal weight, ignoring zero differences. The two can disagree when a few large circuits carry the aggregate. Because the same circuit routed on four layouts gives correlated observations, we repeat every Wilcoxon test at the circuit level as a sensitivity check, averaging each circuit's differences over layouts and seeds so that each circuit contributes one value. A non-significant Wilcoxon $p$ is not evidence of equivalence. To claim equivalence between two methods we use a two one-sided test (TOST) at $\alpha=0.05$ with a margin of $\pm1$\,pp on the aggregate savings difference, implemented as a 90\% bootstrap interval that must lie inside the margin. The margin is an a priori practical threshold: below one percentage point of total operations, we regard two methods as equally good for compilation.
+
+\subsection{Verification and environment}
+\emph{Physical legality.} The router validates its own moves, but a reviewer should not have to trust that code. We therefore wrote a separate audit that shares no validation code with the router and applied it to every seed-0 output of the main grid: 6,400 routed circuits (320 circuits $\times$ 4 layouts $\times$ 5 methods). The audit records the router's emitted gate stream in insertion order and replays it against the initial occupancy on a copy of the position graph. It checks that (i) each movement marker matches the next entry of the movement trace; (ii) every move follows an existing edge into an empty position; (iii) every exchange joins two slots of the same trap; (iv) every two-qubit gate acts on two ions in the same trap; (v) the non-marker gates equal the input gates; (vi) no two ions ever share a position; and (vii) the operation count equals the count recorded in the main run. To show that the audit can fail, we injected three faults (a removed edge, a gate moved before its transport, a dropped move) into four routed outputs; all 12 faulty outputs were rejected, and the four originals accepted. All 6,400 outputs passed every check, and all operation counts matched the main run. In a first pass, four outputs were flagged because of a defect in the audit itself (reuse of Python object identifiers merged two gate streams); after fixing the audit, all four passed.
+
+\emph{Semantics.} Movement markers are identities, so the unitary checks below cannot detect illegal movement; they verify only that normalization and routing preserve the computation. For every supported external circuit with at most seven qubits (39 circuits), the normalized circuit's unitary equals the original's, and the routed circuit's unitary equals the normalized one for all five methods on all four layouts. All 819 checks passed, with a maximum phase-aligned error of $3.8\times10^{-15}$. Experiments ran on an Intel Core~7~150U laptop (12 logical CPUs, 16\,GB RAM) with Python~3.10.11, BQSKit~1.2.1~\cite{bqskit}, dimod~0.12.22, and dwave-samplers~1.8.0, at repository revision \texttt{94f1a73}.
+
+\section{Results}
+\label{sec:results}
+\begin{table*}[t]\centering
+\caption{Main results. Ops saved are aggregate physical-operation reductions relative to \Hbase with 95\% bootstrap confidence intervals over circuits. CPU ratio is total routing CPU time divided by that of \Hbase. W/T/L counts matched (circuit, layout, seed) pairs with fewer/equal/more operations than \Hbase.}\label{tab:main}
+\begin{tabular}{llrrrrr}\toprule
+Corpus (pairs) & Method & Ops saved (\%) & 95\% CI & Duration saved (\%) & CPU ratio & W/T/L\\\midrule
+\multirow{4}{*}{MQT Bench (768)} & \SQ & 4.92 & [1.28, 8.51] & 6.44 & 5.22$\times$ & 332/339/97\\
+ & \SQG & \textbf{7.24} & [4.59, 10.00] & 7.88 & 6.94$\times$ & 332/436/0\\
+ & \LI & 4.54 & [1.13, 8.02] & 6.40 & 1.06$\times$ & 330/339/99\\
+ & \LIG & 6.86 & [4.37, 9.82] & 7.84 & 2.76$\times$ & 330/438/0\\\midrule
+\multirow{4}{*}{QASMBench (528)} & \SQ & 5.92 & [1.09, 10.29] & 8.04 & 4.53$\times$ & 189/298/41\\
+ & \SQG & \textbf{9.80} & [7.68, 11.93] & 10.93 & 6.04$\times$ & 189/339/0\\
+ & \LI & 5.40 & [0.75, 9.32] & 7.69 & 1.02$\times$ & 189/297/42\\
+ & \LIG & 9.28 & [7.27, 11.15] & 10.59 & 2.62$\times$ & 189/339/0\\\midrule
+\multirow{4}{*}{Synthetic-200 (2,400)} & \SQ & 4.05 & [2.50, 5.64] & 6.24 & 14.18$\times$ & 1191/1001/208\\
+ & \SQG & 6.05 & [4.96, 7.21] & 7.48 & 15.44$\times$ & 1191/1209/0\\
+ & \LI & 4.13 & [2.57, 5.71] & 6.41 & 1.15$\times$ & 1188/999/213\\
+ & \LIG & \textbf{6.14} & [5.07, 7.38] & 7.63 & 2.42$\times$ & 1188/1212/0\\\midrule
+\multirow{4}{*}{Structured (144)} & \SQ & $-1.07$ & [$-5.30$, 5.03] & 2.52 & 15.81$\times$ & 81/36/27\\
+ & \SQG & 6.08 & [4.37, 8.97] & 7.98 & 16.95$\times$ & 81/63/0\\
+ & \LI & $-0.74$ & [$-4.88$, 5.38] & 2.90 & 1.29$\times$ & 84/36/24\\
+ & \LIG & \textbf{6.40} & [4.32, 9.50] & 8.43 & 2.52$\times$ & 84/60/0\\\bottomrule
+\end{tabular}\end{table*}
+
+
+\subsection{Guarded routing improves every corpus}
+Table~\ref{tab:main} summarizes the main comparison. \SQG reduces total physical operations by 7.24\% on MQT Bench, 9.80\% on QASMBench, 6.05\% on Synthetic-200, and 6.08\% on the structured circuits; pooled over all 3,840 pairs, the reduction is 6.90\%. Modelled movement duration falls by 7.5--10.9\%. Every 95\% confidence interval excludes zero, and the paired Wilcoxon test rejects equality with \Hbase on every corpus ($p<10^{-5}$). At the circuit level the conclusion is unchanged: no circuit is worse than \Hbase on average, and $p\le5\times10^{-4}$ on every corpus, including the 12-circuit structured set. Solver seeds barely matter: the across-seed standard deviation of aggregate savings is at most 0.06\,pp. This is consistent with Section~\ref{sec:windows}, where the solver returns the warm start unchanged in most sampled windows.
+
+\subsection{Raw selective routing regresses; the guard removes this by construction}
+Raw \SQ is worse than \Hbase on 373 of 3,840 pairs (9.7\%), and on the structured corpus its aggregate effect is negative ($-1.07\%$). A locally cheaper window plan therefore does not guarantee a cheaper complete route: an early move changes the placement seen by every later gate. The absence of losses for \SQG and \LIG is \emph{not} an experimental finding: it follows from the guard's definition, which returns the cheaper of two complete routes and so can never exceed \Hbase under the operation objective. What the experiment measures is the price and the benefit of that guarantee. The guard keeps all 1,793 wins of \SQ, selects the hybrid route in 46.7\% of pairs, and raises pooled savings from 4.11\% to 6.90\%; its cost is a second complete compilation (Table~\ref{tab:main}, CPU ratio).
+
+\subsection{The QUBO-free incumbent comes close to guarded QUBO at lower cost}
+The key comparison is \SQG versus \LIG, which share the trigger, windows, acceptance rule, and guard, and differ only in how a window is replanned. Table~\ref{tab:attrib} compares them directly as the difference of aggregate savings, $\Delta=S_{\SQG}-S_{\LIG}$, in percentage points.
+\begin{itemize}
+\item \emph{MQT Bench} ($\Delta=+0.38$\,pp) and \emph{Synthetic-200} ($\Delta=-0.09$\,pp): the 90\% intervals lie inside $\pm1$\,pp, so the two methods are equivalent under our margin (TOST, $\alpha=0.05$).
+\item \emph{QASMBench} ($\Delta=+0.52$\,pp): \SQG is slightly better in aggregate; the 95\% interval excludes zero, but the 90\% interval reaches 1.08\,pp, so equivalence is not shown either. The per-pair Wilcoxon test is not significant ($p=0.14$): only 22 of 528 pairs differ, and a few larger circuits carry the aggregate.
+\item \emph{Structured} ($\Delta=-0.33$\,pp): inconclusive; the interval is wide because there are only 12 circuits.
+\end{itemize}
+On Synthetic-200, \LIG wins significantly more pairs (123 versus 35, $p<10^{-3}$). The circuit-level sensitivity test gives the same conclusions: Synthetic-200 remains significant in favour of \LIG (42 versus 17 circuits, $p<10^{-3}$), QASMBench and the structured set are unchanged ($p=0.14$ and $p=0.82$), and on MQT Bench the circuit-level direction slightly favours \LIG (10 versus 8 circuits, $p=0.71$). Pooled, \SQG saves 6.90\% and \LIG 6.77\%. Thus QUBO search buys at most about half a percentage point, on one corpus, and none on two others. Its cost is not small: \LIG needs 2.4--2.8$\times$ the heuristic's CPU time, while \SQG needs 6.0--17.0$\times$. The same pattern holds without the guard: \SQ and \LI reach nearly identical win counts and savings (pooled 4.11\% versus 3.98\%) at 7.5$\times$ versus 1.1$\times$ CPU. Fig.~\ref{fig:latency} shows the resulting quality--cost frontier.
+
+\begin{table}[t]\centering\caption{Paired comparison of \SQG with \LIG: $\Delta=S_{\SQG}-S_{\LIG}$ in percentage points of \Hbase's operations (positive favours \SQG). Equivalence: TOST with $\pm1$\,pp margin (90\% interval). $p$: Wilcoxon signed-rank on per-(circuit, layout) differences.}\label{tab:attrib}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrcccc}\toprule
+Corpus & $\Delta$ (pp) & 90\% CI & W/T/L & $p$ & Equiv.\\\midrule
+MQT Bench & $+0.38$ & [$-0.04$, 0.71] & 28/712/28 & 0.44 & yes\\
+QASMBench & $+0.52$ & [0.11, 1.08] & 13/506/9 & 0.14 & no\\
+Synthetic-200 & $-0.09$ & [$-0.19$, 0.03] & 35/2242/123 & $<$0.001 & yes\\
+Structured & $-0.33$ & [$-1.15$, 0.35] & 15/117/12 & 0.82 & no\\\bottomrule
+\end{tabular}\end{table}
+
+\begin{figure}[t]\centering\includegraphics[width=\columnwidth]{quality_latency.pdf}\caption{Quality versus routing CPU cost. Each point is one corpus--method aggregate. Guarded methods sit above zero; \LIG reaches \SQG's quality at a fraction of its cost.}\label{fig:latency}\end{figure}
+
+\subsection{Layout and family effects}
+Gains depend strongly on layout (Fig.~\ref{fig:layout}). Junction grids benefit most: \SQG saves 11.7\% (MQT Bench) and 17.8\% (QASMBench) there. The dense grid benefits least (1.3--4.3\%), because two home ions per trap leave little free space for alternative plans. On the linear chain, raw \SQ is weakest (0.7--2.7\% on MQT Bench, QASMBench, and Synthetic-200, and $-8.7\%$ on the structured circuits), and the guard is what makes the hybrid useful (4.3--6.8\%).
+
+Table~\ref{tab:families} lists every MQT Bench family rather than a selection. Entanglement-heavy QFT variants gain most (14--19\%); GHZ, Bernstein--Vazirani, and QNN circuits, whose interactions are short or star-like, gain little. In all 17 families \SQG and \LIG differ by less than one percentage point. Across QASMBench, 37 of 44 circuits improve under \SQG in aggregate over layouts; the seven without gain are small (3--8 qubits), e.g.\ the 4-qubit adder and QFT and the 3-qubit QAOA.
+
+\begin{figure*}[t]\centering\includegraphics[width=\textwidth]{layout_effect.pdf}\caption{Aggregate operation savings by layout for \SQ, \SQG, and \LIG. The guard removes the linear-chain losses of raw \SQ; junction grids benefit most and the dense grid least.}\label{fig:layout}\end{figure*}
+
+\begin{table}[t]\centering\caption{All MQT Bench families: aggregate operation savings (\%) over sizes, layouts, and seeds, and \SQG's CPU ratio.}\label{tab:families}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrr}\toprule
+Family & \SQ & \SQG & \LIG & \SQG CPU\\\midrule
+ae & 6.96 & 10.36 & 10.39 & 8.5$\times$\\
+bv & 2.36 & 2.36 & 2.36 & 7.1$\times$\\
+cdkm adder & 5.34 & 5.34 & 5.31 & 6.1$\times$\\
+dj & 7.28 & 7.28 & 7.28 & 3.5$\times$\\
+draper qft adder & 9.13 & 9.37 & 9.41 & 8.2$\times$\\
+ghz & 1.74 & 1.74 & 1.74 & 7.6$\times$\\
+graphstate & 4.56 & 4.99 & 5.72 & 8.0$\times$\\
+qaoa & 1.74 & 4.19 & 4.21 & 12.5$\times$\\
+qft & 13.71 & 14.41 & 13.55 & 6.7$\times$\\
+qftentangled & 16.33 & 18.51 & 18.59 & 7.4$\times$\\
+qnn & 0.39 & 0.39 & 0.39 & 4.3$\times$\\
+qpeexact & $-2.44$ & 3.86 & 4.21 & 6.8$\times$\\
+qwalk & $-0.35$ & 2.33 & 1.96 & 4.6$\times$\\
+randomcircuit & 5.45 & 7.61 & 6.71 & 12.0$\times$\\
+vqe real amp & 6.10 & 6.34 & 6.34 & 4.9$\times$\\
+vqe su2 & 6.10 & 6.34 & 6.34 & 5.4$\times$\\
+wstate & 5.06 & 5.61 & 5.76 & 4.7$\times$\\\bottomrule
+\end{tabular}\end{table}
+
+\subsection{Compilation cost}
+Absolute costs are small for most circuits. The median routing CPU time per (circuit, layout) is 62\,ms for \Hbase, 156\,ms for \LIG, and 438\,ms for \SQG; the 95th percentiles are 0.92\,s, 2.11\,s, and 9.85\,s, and the slowest \SQG run took 196\,s. Over all runs, the routers considered about 89,700 blocked paths. \SQ solved 39,423 QUBOs and accepted 24,501 window plans, while \LI accepted 24,984 plans without building any model. The median coefficient of variation across the three timing repeats is 14\% (90th percentile 36\%), so CPU ratios should be read to about one significant figure; the ordering \LI $<$ \LIG $<$ \SQ $<$ \SQG holds on every corpus.
+
+\section{Ablation Study}
+\label{sec:ablation}
+The ablations use the separate development split (Table~\ref{tab:corpora}): 12 circuits, four layouts, and three seeds, giving 144 matched pairs per variant. All 13 variants and \Hbase were run in one shuffled job order with three timing repeats (3,264 runs, no failures). Except for the two guard variants, every variant is unguarded raw \SQ with one factor changed from the default, so that route selection does not mask the factor's effect. The defaults (window of 16 positions, slack of two steps, tabu budget 4,000, $\lambda=0.5$) were fixed during earlier development on Synthetic-200, before this evaluation (Section~\ref{sec:setup}). We do not retune them here, even where an ablation suggests a slightly better value, so that the held-out MQT Bench and QASMBench results are not tuned to those corpora. Table~\ref{tab:ablation} and Fig.~\ref{fig:ablation} show the results.
+
+\begin{table}[t]\centering\caption{Development-split ablations (144 matched pairs each). Default: tabu effort 4,000, window 16 positions, lookahead weight 0.5, operation objective, no guard.}\label{tab:ablation}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrr}\toprule
+Variant & Ops saved (\%) & W/T/L & CPU ratio\\\midrule
+Default (raw \SQ) & 0.26 & 75/45/24 & 6.35$\times$\\
+Tabu effort 200 & 0.25 & 75/45/24 & 4.53$\times$\\
+Tabu effort 16,000 & 0.26 & 75/45/24 & 12.11$\times$\\
+QUBO built, search disabled & 0.23 & 75/45/24 & 1.55$\times$\\
+Window 8 positions & 0.60 & 72/45/27 & 3.27$\times$\\
+Window 24 positions & $-0.69$ & 75/45/24 & 4.40$\times$\\
+Lookahead weight 0 & 0.25 & 75/45/24 & 6.59$\times$\\
+Lookahead weight 1 & 0.26 & 75/45/24 & 6.11$\times$\\
+Learned trigger & $-0.52$ & 72/45/27 & 4.46$\times$\\
+Duration objective & 0.12 & 72/45/27 & 6.81$\times$\\
+Local incumbent (\LI) & 0.84 & 75/45/24 & 1.10$\times$\\\midrule
+Guard (\SQG) & 5.30 & 75/69/0 & 7.66$\times$\\
+Incumbent + guard (\LIG) & \textbf{5.88} & 75/69/0 & 2.77$\times$\\\bottomrule
+\end{tabular}\end{table}
+
+\begin{figure}[t]\centering\includegraphics[width=\columnwidth]{ablation_tradeoff.pdf}\caption{Ablation results on the development split: aggregate operation savings (left) and CPU ratio (right). Orange bars use the QUBO-free local incumbent.}\label{fig:ablation}\end{figure}
+
+\textbf{Search effort had no measurable effect in the tested range.} On the development split, raising tabu effort from 200 to 16,000 changes total operations by at most three of 38,376 while nearly tripling CPU time. A control that still builds every QUBO but returns only the warm-start incumbent, without any tabu search, reaches 0.23\% versus 0.26\% for the default: the stochastic search contributes 11 operations across all 144 pairs, at 4$\times$ the CPU cost of that control.
+
+\textbf{The guard is the dominant factor.} On this split, raw routing gains almost nothing in aggregate (0.26\%), because 24 regressions offset 75 wins. Adding the guard raises the saving to 5.30\% with no losses. The guarded incumbent is best overall (5.88\%) at 2.77$\times$ CPU.
+
+\textbf{Window size, lookahead, objective, and trigger.} Smaller windows are slightly better and much cheaper (0.60\% at 3.27$\times$), while 24-position windows are worse ($-0.69\%$) and cheaper only because more models exceed the size limits and are skipped. The lookahead weight has no measurable effect. Optimizing modelled duration instead of operation count gives a similar duration saving (4.93\% versus 4.87\%) and fewer operation savings. The learned trigger, which skips low-slack windows, lowers CPU cost but turns the aggregate negative on this split, so we do not use it.
+
+\section{Exact-Solver Study and Cost Sensitivity}
+\label{sec:windows}
+\textbf{Exact solutions of the local QUBOs (RQ3).} QUBO search can fail to help for three reasons: the formulation's optimum may be no better than the greedy plan, tabu search may miss a better optimum, or the windows may simply leave little room for improvement. To separate these, we routed every circuit with at most eight qubits from the development split, MQT Bench, and QASMBench on all four layouts with raw \SQ (seed 0; 252 routing runs). We captured every QUBO that was solved and kept up to five evenly spaced ones per run. Of the 252 runs, 129 solved at least one QUBO, giving 455 sampled models (median 128 variables, 90th percentile 871, maximum 2,951). For each model we compared three solutions of the \emph{same} BQM: the greedy warm start, the sample chosen by the router, and an exact minimum. Exact minima come from the standard MILP linearization solved with HiGHS~1.8.0 as bundled with SciPy~1.15.3 (\texttt{scipy.optimize.milp}; 15\,s time limit, otherwise default settings; four worker processes), attempted for models of at most 400 variables.
+
+\begin{table}[t]\centering\caption{Exact-solver study of sampled local QUBOs ($\le$8-qubit circuits, raw \SQ, seed 0).}\label{tab:windows}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lr}\toprule
+Sampled QUBOs (from 129 runs that solved any) & 455\\
+\quad exact solve attempted ($\le$400 variables) & 355\\
+\quad proven optimal (up to 128 variables) & 189\\\midrule
+Proven: warm start already optimal & 186 / 189\\
+Proven: router's choice optimal & 186 / 189\\
+Proven: operations missed by the router & 3 (1 each)\\\midrule
+All: chosen sample $\ne$ warm start & 67 / 455\\
+\quad of which warm start not a legal plan & 44\\
+\quad of which chosen plan cheaper than legal warm plan & 0 / 23\\\bottomrule
+\end{tabular}\end{table}
+
+Table~\ref{tab:windows} summarizes the result. Only 189 of the 455 sampled models (42\%) could be solved to proven optimality, and these are the smaller ones (at most 128 variables), so the following statements apply to that subset and should not be generalized to all QUBOs the router solves. In 186 of the 189 proven windows, the greedy warm start was already a minimum of the modelled objective (including the lookahead terms), so no solver could have improved on it in that objective; its decoded plan also had the same operation count as the optimum's. In the remaining three, the optimum saved exactly one operation and the router's tabu search did not find it. The search shortfall is therefore real but tiny: three operations over 189 windows. Over all 455 models, the chosen sample differed from the warm start in 67 cases. In 44 of them the warm start did not decode to a legal plan inside the model, and the solver found a legal one. In the other 23, the chosen plan was never cheaper in operations than the legal warm plan. In 85\% of sampled windows the solver returns the warm start unchanged, which is consistent with the near-zero seed variance. We measured only final samples, not search trajectories, so whether tabu search explores other basins before returning is a hypothesis we did not test.
+
+Two limits apply. For the 166 models of at most 400 variables that were not proven within the time limit, the MILP lower bounds were too weak to be informative, and models above 400 variables were not attempted. We therefore cannot rule out that larger windows contain better plans that a stronger formulation or exact method would find. Within the windows we could resolve, the evidence points to limited room for improvement as the main reason, rather than solver or formulation limits; this conclusion is restricted to circuits of at most eight qubits and models of at most 128 variables.
+
+\textbf{Movement-cost sensitivity.} To test whether the conclusions depend on the assumed durations, we rerouted the development split with the duration objective under four cost models: the default (split/merge 80, transport 10, in-trap repositioning 10, ion swap 300\,\textmu s), a cheap ion swap (30), an expensive ion swap (1,000), and an expensive split/merge (200). Relative to \Hbase evaluated under the same model, \SQG reduced modelled duration by 8.50\%, 4.52\%, 12.72\%, and 6.15\%, and \LIG by 8.95\%, 4.96\%, 13.21\%, and 6.68\%. The size of the benefit depends on the cost model and grows with the price of ion swaps, but on this split the ranking does not change: under every model \LIG is at least as good as \SQG. Re-pricing the operation-optimized main-grid routes post hoc under the same four models gives the same picture.
+
+\section{Discussion and Threats to Validity}
+\label{sec:discussion}
+\textbf{What the results support.} Selective window replanning combined with a complete-route guard is a reliable improvement over greedy routing in this model: 6--10\% fewer physical operations on every corpus, at modest absolute cost, with regressions excluded by construction. QUBO search adds at most about half a percentage point of further savings (on QASMBench), is equivalent within $\pm1$\,pp on MQT Bench and Synthetic-200, and costs 2.3--6.7$\times$ as much as the guarded incumbent. Practitioners should therefore default to \LIG and treat QUBO search as an optional refinement, for example when compile time is irrelevant or when a hardware Ising solver makes the search cheap.
+
+\textbf{Why QUBO search adds little.} Section~\ref{sec:windows} gives a partial answer to RQ3. In the smaller windows we could solve to proven optimality (189 of 455 sampled), the greedy warm start was almost always already optimal for the modelled objective, so neither a better solver nor more effort could have helped there. The near-zero seed variance is consistent with this, since the solver usually returns its warm start unchanged. Within such windows a deterministic goal-feasible replan finds plans of the same cost, and the two planners accept similar numbers of window plans (24,501 versus 24,984). For the largest windows we could not obtain useful optimality bounds, so a formulation limit there cannot be ruled out. Larger or coupled windows, path-candidate formulations, and stronger exact methods are the natural next step.
+
+\textbf{Threats to validity.} The evaluation is simulation-only. Layouts and durations are models, and $D$ is summed movement work rather than a scheduled makespan with parallel transport; we do not model gate or transport fidelity, heating, or cooling, and we make no claim about hardware run time or fidelity. Section~\ref{sec:windows} shows that the ranking of methods is stable across four cost models, but not that it would hold under a full scheduler or a noise model. All methods share one implementation, so the baseline is SHAW-style rather than the published SHAW or SHAPER, and an external comparison awaits public code and matched hardware models (Section~\ref{sec:related}). The absence of a comparison with an established compiler is a real limitation: our results establish the relative value of the components inside one router, not the router's standing against the state of the art. Synthetic-200 also served as development data, so the held-out evidence rests on MQT Bench and QASMBench. Normalization excludes dynamic circuits and some QASMBench files; the eligibility audit is released. Seeds represent repeated solver runs, not independent circuits, and our confidence intervals resample circuits. Timing was measured on one laptop with parallel workers; we mitigate this with process CPU time, three repeats, and shuffled job order.
+
+\textbf{Reproducibility.} The artifact [URL to be added] contains the router at revision \texttt{94f1a73}; the corpus download and export scripts with the QASMBench source commit and mqt.bench version; the normalization rules and per-file eligibility audit; and the experiment harness with run manifests (machine, package versions, seeds, job order). It also holds every per-run record (29,440 main, 3,264 ablation, 6,400 audit, and the window-study and sensitivity records), the unitary checks, the analysis scripts that regenerate every table and figure, and step-by-step instructions. Each table and figure can be rebuilt from the records alone, without rerunning the experiments.
+
+\section{Conclusion}
+We evaluated selective QUBO optimization for trapped-ion shuttling against a matched QUBO-free control on 320 circuits, four QCCD layouts, and three seeds. All 6,400 audited routes are physically legal. Guarded selective QUBO reduces physical operations by 6--10\%, A deterministic local incumbent with the same guard is statistically equivalent within $\pm1$\,pp on MQT Bench and Synthetic-200. On QASMBench it trails by about half a percentage point. On the structured circuits it is numerically close ($-0.33$\,pp), but the test is inconclusive. It costs a fraction of the compilation time throughout. Among the local QUBOs we could solve to proven optimality, the greedy warm start was almost always already optimal, and on the development split the method ranking was stable across four movement-cost models. Across the evaluated workloads and configurations, window replanning and complete-route selection account for most of the observed improvement; the additional benefit of tabu-based QUBO search is small and workload-dependent. Future work should test larger and coupled windows, hardware or GPU Ising solvers, initial placement, and scheduled makespan and fidelity models.
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+\end{document}
