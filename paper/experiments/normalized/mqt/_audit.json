@@ -1,0 +1,590 @@
+[
+ {
+  "file": "ae_n12.qasm",
+  "sha256_16": "9f39f05a98486ceb",
+  "status": "supported",
+  "name": "ae_n12",
+  "qubits": 12,
+  "ops": 413,
+  "two_qubit": 162
+ },
+ {
+  "file": "ae_n16.qasm",
+  "sha256_16": "97a97f23d84ed302",
+  "status": "supported",
+  "name": "ae_n16",
+  "qubits": 16,
+  "ops": 714,
+  "two_qubit": 282
+ },
+ {
+  "file": "ae_n5.qasm",
+  "sha256_16": "af9868abdd7a4f8d",
+  "status": "supported",
+  "name": "ae_n5",
+  "qubits": 5,
+  "ops": 83,
+  "two_qubit": 32
+ },
+ {
+  "file": "ae_n8.qasm",
+  "sha256_16": "3c0262b91c66836f",
+  "status": "supported",
+  "name": "ae_n8",
+  "qubits": 8,
+  "ops": 191,
+  "two_qubit": 74
+ },
+ {
+  "file": "bv_n12.qasm",
+  "sha256_16": "d6b017ecacdb556f",
+  "status": "supported",
+  "name": "bv_n12",
+  "qubits": 12,
+  "ops": 26,
+  "two_qubit": 5
+ },
+ {
+  "file": "bv_n16.qasm",
+  "sha256_16": "a4edce9fefb492af",
+  "status": "supported",
+  "name": "bv_n16",
+  "qubits": 16,
+  "ops": 36,
+  "two_qubit": 7
+ },
+ {
+  "file": "bv_n5.qasm",
+  "sha256_16": "18e0b6ddb7b3862c",
+  "status": "supported",
+  "name": "bv_n5",
+  "qubits": 5,
+  "ops": 11,
+  "two_qubit": 2
+ },
+ {
+  "file": "bv_n8.qasm",
+  "sha256_16": "4d8bb9402c22e270",
+  "status": "supported",
+  "name": "bv_n8",
+  "qubits": 8,
+  "ops": 16,
+  "two_qubit": 3
+ },
+ {
+  "file": "cdkm_ripple_carry_adder_n12.qasm",
+  "sha256_16": "3f39c3941761c671",
+  "status": "supported",
+  "name": "cdkm_ripple_carry_adder_n12",
+  "qubits": 12,
+  "ops": 171,
+  "two_qubit": 81
+ },
+ {
+  "file": "cdkm_ripple_carry_adder_n16.qasm",
+  "sha256_16": "7a038dffe38a3b06",
+  "status": "supported",
+  "name": "cdkm_ripple_carry_adder_n16",
+  "qubits": 16,
+  "ops": 239,
+  "two_qubit": 113
+ },
+ {
+  "file": "cdkm_ripple_carry_adder_n8.qasm",
+  "sha256_16": "76cdf1402dde6777",
+  "status": "supported",
+  "name": "cdkm_ripple_carry_adder_n8",
+  "qubits": 8,
+  "ops": 103,
+  "two_qubit": 49
+ },
+ {
+  "file": "dj_n12.qasm",
+  "sha256_16": "c18c24b453b7c61f",
+  "status": "supported",
+  "name": "dj_n12",
+  "qubits": 12,
+  "ops": 48,
+  "two_qubit": 11
+ },
+ {
+  "file": "dj_n16.qasm",
+  "sha256_16": "a1639fb5c9834ce0",
+  "status": "supported",
+  "name": "dj_n16",
+  "qubits": 16,
+  "ops": 62,
+  "two_qubit": 15
+ },
+ {
+  "file": "dj_n5.qasm",
+  "sha256_16": "1373aae4796254dd",
+  "status": "supported",
+  "name": "dj_n5",
+  "qubits": 5,
+  "ops": 17,
+  "two_qubit": 4
+ },
+ {
+  "file": "dj_n8.qasm",
+  "sha256_16": "e8d17feda0d5b85a",
+  "status": "supported",
+  "name": "dj_n8",
+  "qubits": 8,
+  "ops": 32,
+  "two_qubit": 7
+ },
+ {
+  "file": "draper_qft_adder_n12.qasm",
+  "sha256_16": "8acf74c2832c83fd",
+  "status": "supported",
+  "name": "draper_qft_adder_n12",
+  "qubits": 12,
+  "ops": 267,
+  "two_qubit": 102
+ },
+ {
+  "file": "draper_qft_adder_n16.qasm",
+  "sha256_16": "d7b7476a7e72d2f8",
+  "status": "supported",
+  "name": "draper_qft_adder_n16",
+  "qubits": 16,
+  "ops": 476,
+  "two_qubit": 184
+ },
+ {
+  "file": "draper_qft_adder_n8.qasm",
+  "sha256_16": "a469a7e08d927c9a",
+  "status": "supported",
+  "name": "draper_qft_adder_n8",
+  "qubits": 8,
+  "ops": 118,
+  "two_qubit": 44
+ },
+ {
+  "file": "ghz_n12.qasm",
+  "sha256_16": "74f58020acdd7321",
+  "status": "supported",
+  "name": "ghz_n12",
+  "qubits": 12,
+  "ops": 12,
+  "two_qubit": 11
+ },
+ {
+  "file": "ghz_n16.qasm",
+  "sha256_16": "8c770e82e73eaa83",
+  "status": "supported",
+  "name": "ghz_n16",
+  "qubits": 16,
+  "ops": 16,
+  "two_qubit": 15
+ },
+ {
+  "file": "ghz_n5.qasm",
+  "sha256_16": "61e9077d93abb101",
+  "status": "supported",
+  "name": "ghz_n5",
+  "qubits": 5,
+  "ops": 5,
+  "two_qubit": 4
+ },
+ {
+  "file": "ghz_n8.qasm",
+  "sha256_16": "f036e5612244551e",
+  "status": "supported",
+  "name": "ghz_n8",
+  "qubits": 8,
+  "ops": 8,
+  "two_qubit": 7
+ },
+ {
+  "file": "graphstate_n12.qasm",
+  "sha256_16": "d1ac2557a1747ca9",
+  "status": "supported",
+  "name": "graphstate_n12",
+  "qubits": 12,
+  "ops": 48,
+  "two_qubit": 12
+ },
+ {
+  "file": "graphstate_n16.qasm",
+  "sha256_16": "9f688d2e2dc2afaf",
+  "status": "supported",
+  "name": "graphstate_n16",
+  "qubits": 16,
+  "ops": 64,
+  "two_qubit": 16
+ },
+ {
+  "file": "graphstate_n5.qasm",
+  "sha256_16": "699cd0d36af33b47",
+  "status": "supported",
+  "name": "graphstate_n5",
+  "qubits": 5,
+  "ops": 20,
+  "two_qubit": 5
+ },
+ {
+  "file": "graphstate_n8.qasm",
+  "sha256_16": "c7d8fab24553b854",
+  "status": "supported",
+  "name": "graphstate_n8",
+  "qubits": 8,
+  "ops": 32,
+  "two_qubit": 8
+ },
+ {
+  "file": "qaoa_n12.qasm",
+  "sha256_16": "749b9ca7e948766c",
+  "status": "supported",
+  "name": "qaoa_n12",
+  "qubits": 12,
+  "ops": 252,
+  "two_qubit": 144
+ },
+ {
+  "file": "qaoa_n16.qasm",
+  "sha256_16": "7071b9658c3d20a2",
+  "status": "supported",
+  "name": "qaoa_n16",
+  "qubits": 16,
+  "ops": 390,
+  "two_qubit": 228
+ },
+ {
+  "file": "qaoa_n5.qasm",
+  "sha256_16": "e38f6ea8ad3bc60a",
+  "status": "supported",
+  "name": "qaoa_n5",
+  "qubits": 5,
+  "ops": 51,
+  "two_qubit": 24
+ },
+ {
+  "file": "qaoa_n8.qasm",
+  "sha256_16": "bffe458ddd92f214",
+  "status": "supported",
+  "name": "qaoa_n8",
+  "qubits": 8,
+  "ops": 108,
+  "two_qubit": 56
+ },
+ {
+  "file": "qft_n12.qasm",
+  "sha256_16": "26681cfba279b123",
+  "status": "supported",
+  "name": "qft_n12",
+  "qubits": 12,
+  "ops": 360,
+  "two_qubit": 150
+ },
+ {
+  "file": "qft_n16.qasm",
+  "sha256_16": "22107fbbc0cc15e0",
+  "status": "supported",
+  "name": "qft_n16",
+  "qubits": 16,
+  "ops": 640,
+  "two_qubit": 264
+ },
+ {
+  "file": "qft_n5.qasm",
+  "sha256_16": "de25ceb2fd629673",
+  "status": "supported",
+  "name": "qft_n5",
+  "qubits": 5,
+  "ops": 61,
+  "two_qubit": 26
+ },
+ {
+  "file": "qft_n8.qasm",
+  "sha256_16": "7109c8ce41636ff3",
+  "status": "supported",
+  "name": "qft_n8",
+  "qubits": 8,
+  "ops": 160,
+  "two_qubit": 68
+ },
+ {
+  "file": "qftentangled_n12.qasm",
+  "sha256_16": "f77df3ee44924fb8",
+  "status": "supported",
+  "name": "qftentangled_n12",
+  "qubits": 12,
+  "ops": 372,
+  "two_qubit": 161
+ },
+ {
+  "file": "qftentangled_n16.qasm",
+  "sha256_16": "ffcb9bf4197739f8",
+  "status": "supported",
+  "name": "qftentangled_n16",
+  "qubits": 16,
+  "ops": 656,
+  "two_qubit": 279
+ },
+ {
+  "file": "qftentangled_n5.qasm",
+  "sha256_16": "f2defffe5283fc4a",
+  "status": "supported",
+  "name": "qftentangled_n5",
+  "qubits": 5,
+  "ops": 66,
+  "two_qubit": 30
+ },
+ {
+  "file": "qftentangled_n8.qasm",
+  "sha256_16": "37321a41a9da1e15",
+  "status": "supported",
+  "name": "qftentangled_n8",
+  "qubits": 8,
+  "ops": 168,
+  "two_qubit": 75
+ },
+ {
+  "file": "qnn_n12.qasm",
+  "sha256_16": "195d03045dd9c5dc",
+  "status": "supported",
+  "name": "qnn_n12",
+  "qubits": 12,
+  "ops": 35,
+  "two_qubit": 11
+ },
+ {
+  "file": "qnn_n16.qasm",
+  "sha256_16": "f16dada5076a20ce",
+  "status": "supported",
+  "name": "qnn_n16",
+  "qubits": 16,
+  "ops": 47,
+  "two_qubit": 15
+ },
+ {
+  "file": "qnn_n5.qasm",
+  "sha256_16": "97b2b2fdb4d979bc",
+  "status": "supported",
+  "name": "qnn_n5",
+  "qubits": 5,
+  "ops": 14,
+  "two_qubit": 4
+ },
+ {
+  "file": "qnn_n8.qasm",
+  "sha256_16": "0b60ede5bbd6eb3f",
+  "status": "supported",
+  "name": "qnn_n8",
+  "qubits": 8,
+  "ops": 23,
+  "two_qubit": 7
+ },
+ {
+  "file": "qpeexact_n12.qasm",
+  "sha256_16": "77326b7093f9e3ae",
+  "status": "supported",
+  "name": "qpeexact_n12",
+  "qubits": 12,
+  "ops": 363,
+  "two_qubit": 145
+ },
+ {
+  "file": "qpeexact_n16.qasm",
+  "sha256_16": "8bb3949195e21992",
+  "status": "supported",
+  "name": "qpeexact_n16",
+  "qubits": 16,
+  "ops": 652,
+  "two_qubit": 261
+ },
+ {
+  "file": "qpeexact_n5.qasm",
+  "sha256_16": "7cca5bff6000d265",
+  "status": "supported",
+  "name": "qpeexact_n5",
+  "qubits": 5,
+  "ops": 65,
+  "two_qubit": 26
+ },
+ {
+  "file": "qpeexact_n8.qasm",
+  "sha256_16": "702562d686c26992",
+  "status": "supported",
+  "name": "qpeexact_n8",
+  "qubits": 8,
+  "ops": 164,
+  "two_qubit": 65
+ },
+ {
+  "file": "qwalk_n12.qasm",
+  "sha256_16": "f93195e35efeafd5",
+  "status": "excluded",
+  "reason": "5010 two-qubit gates > 2000"
+ },
+ {
+  "file": "qwalk_n16.qasm",
+  "sha256_16": "a9007427877ad93c",
+  "status": "excluded",
+  "reason": "10194 two-qubit gates > 2000"
+ },
+ {
+  "file": "qwalk_n5.qasm",
+  "sha256_16": "f938d236a979ec31",
+  "status": "supported",
+  "name": "qwalk_n5",
+  "qubits": 5,
+  "ops": 753,
+  "two_qubit": 342
+ },
+ {
+  "file": "qwalk_n8.qasm",
+  "sha256_16": "cd0914cb73b13050",
+  "status": "supported",
+  "name": "qwalk_n8",
+  "qubits": 8,
+  "ops": 4190,
+  "two_qubit": 1758
+ },
+ {
+  "file": "randomcircuit_n12.qasm",
+  "sha256_16": "f2f79e5c06fcd0f0",
+  "status": "supported",
+  "name": "randomcircuit_n12",
+  "qubits": 12,
+  "ops": 1256,
+  "two_qubit": 470
+ },
+ {
+  "file": "randomcircuit_n16.qasm",
+  "sha256_16": "7826eb7b1e959e25",
+  "status": "supported",
+  "name": "randomcircuit_n16",
+  "qubits": 16,
+  "ops": 2470,
+  "two_qubit": 931
+ },
+ {
+  "file": "randomcircuit_n5.qasm",
+  "sha256_16": "acfc405cf27962e1",
+  "status": "supported",
+  "name": "randomcircuit_n5",
+  "qubits": 5,
+  "ops": 162,
+  "two_qubit": 63
+ },
+ {
+  "file": "randomcircuit_n8.qasm",
+  "sha256_16": "8f1617d64b491f71",
+  "status": "supported",
+  "name": "randomcircuit_n8",
+  "qubits": 8,
+  "ops": 581,
+  "two_qubit": 222
+ },
+ {
+  "file": "vqe_real_amp_n12.qasm",
+  "sha256_16": "64350bb005390b12",
+  "status": "supported",
+  "name": "vqe_real_amp_n12",
+  "qubits": 12,
+  "ops": 81,
+  "two_qubit": 33
+ },
+ {
+  "file": "vqe_real_amp_n16.qasm",
+  "sha256_16": "2696ff97483cbd09",
+  "status": "supported",
+  "name": "vqe_real_amp_n16",
+  "qubits": 16,
+  "ops": 109,
+  "two_qubit": 45
+ },
+ {
+  "file": "vqe_real_amp_n5.qasm",
+  "sha256_16": "d210b8d06f9b090e",
+  "status": "supported",
+  "name": "vqe_real_amp_n5",
+  "qubits": 5,
+  "ops": 32,
+  "two_qubit": 12
+ },
+ {
+  "file": "vqe_real_amp_n8.qasm",
+  "sha256_16": "88dead130869a666",
+  "status": "supported",
+  "name": "vqe_real_amp_n8",
+  "qubits": 8,
+  "ops": 53,
+  "two_qubit": 21
+ },
+ {
+  "file": "vqe_su2_n12.qasm",
+  "sha256_16": "12b3c465e168aabd",
+  "status": "supported",
+  "name": "vqe_su2_n12",
+  "qubits": 12,
+  "ops": 81,
+  "two_qubit": 33
+ },
+ {
+  "file": "vqe_su2_n16.qasm",
+  "sha256_16": "e8f55ac0bcbd7332",
+  "status": "supported",
+  "name": "vqe_su2_n16",
+  "qubits": 16,
+  "ops": 109,
+  "two_qubit": 45
+ },
+ {
+  "file": "vqe_su2_n5.qasm",
+  "sha256_16": "c2672aa6601a7b56",
+  "status": "supported",
+  "name": "vqe_su2_n5",
+  "qubits": 5,
+  "ops": 32,
+  "two_qubit": 12
+ },
+ {
+  "file": "vqe_su2_n8.qasm",
+  "sha256_16": "d9b29d5dabfe9900",
+  "status": "supported",
+  "name": "vqe_su2_n8",
+  "qubits": 8,
+  "ops": 53,
+  "two_qubit": 21
+ },
+ {
+  "file": "wstate_n12.qasm",
+  "sha256_16": "81efc4646b268316",
+  "status": "supported",
+  "name": "wstate_n12",
+  "qubits": 12,
+  "ops": 67,
+  "two_qubit": 22
+ },
+ {
+  "file": "wstate_n16.qasm",
+  "sha256_16": "8eb6a32858434ad4",
+  "status": "supported",
+  "name": "wstate_n16",
+  "qubits": 16,
+  "ops": 91,
+  "two_qubit": 30
+ },
+ {
+  "file": "wstate_n5.qasm",
+  "sha256_16": "bd2492cb8d28ef3f",
+  "status": "supported",
+  "name": "wstate_n5",
+  "qubits": 5,
+  "ops": 25,
+  "two_qubit": 8
+ },
+ {
+  "file": "wstate_n8.qasm",
+  "sha256_16": "9a5747be7fff3f9d",
+  "status": "supported",
+  "name": "wstate_n8",
+  "qubits": 8,
+  "ops": 43,
+  "two_qubit": 14
+ }
+]

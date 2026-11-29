@@ -1,0 +1,37 @@
+{
+ "repo_revision": "94f1a7357bb5d91eaacd360f0483c9326208decb",
+ "repo_dirty": false,
+ "python": "3.10.11",
+ "platform": "Windows-10-10.0.26200-SP0",
+ "processor": "Intel64 Family 6 Model 186 Stepping 3, GenuineIntel",
+ "cpu_count": 12,
+ "packages": {
+  "bqskit": "1.2.1",
+  "dimod": "0.12.22",
+  "dwave-samplers": "1.8.0",
+  "networkx": "3.4.2",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3"
+ },
+ "started": "2026-11-29 14:41:07",
+ "corpora": [
+  "internal",
+  "families",
+  "qasmbench",
+  "mqt"
+ ],
+ "methods": [
+  "H",
+  "SQ",
+  "SQG",
+  "LI",
+  "LIG"
+ ],
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "timing_repeats_seed0": 3,
+ "workers": 10
+}

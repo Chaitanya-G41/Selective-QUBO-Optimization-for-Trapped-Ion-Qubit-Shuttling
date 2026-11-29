@@ -1,0 +1,412 @@
+{
+ "mqt.bench": "2.4.0",
+ "qiskit": "2.6.2",
+ "log": [
+  {
+   "family": "ghz",
+   "n": 5,
+   "status": "ok",
+   "ops": 5
+  },
+  {
+   "family": "ghz",
+   "n": 8,
+   "status": "ok",
+   "ops": 8
+  },
+  {
+   "family": "ghz",
+   "n": 12,
+   "status": "ok",
+   "ops": 12
+  },
+  {
+   "family": "ghz",
+   "n": 16,
+   "status": "ok",
+   "ops": 16
+  },
+  {
+   "family": "qft",
+   "n": 5,
+   "status": "ok",
+   "ops": 61
+  },
+  {
+   "family": "qft",
+   "n": 8,
+   "status": "ok",
+   "ops": 160
+  },
+  {
+   "family": "qft",
+   "n": 12,
+   "status": "ok",
+   "ops": 360
+  },
+  {
+   "family": "qft",
+   "n": 16,
+   "status": "ok",
+   "ops": 640
+  },
+  {
+   "family": "qftentangled",
+   "n": 5,
+   "status": "ok",
+   "ops": 66
+  },
+  {
+   "family": "qftentangled",
+   "n": 8,
+   "status": "ok",
+   "ops": 168
+  },
+  {
+   "family": "qftentangled",
+   "n": 12,
+   "status": "ok",
+   "ops": 372
+  },
+  {
+   "family": "qftentangled",
+   "n": 16,
+   "status": "ok",
+   "ops": 656
+  },
+  {
+   "family": "qaoa",
+   "n": 5,
+   "status": "ok",
+   "ops": 51
+  },
+  {
+   "family": "qaoa",
+   "n": 8,
+   "status": "ok",
+   "ops": 108
+  },
+  {
+   "family": "qaoa",
+   "n": 12,
+   "status": "ok",
+   "ops": 252
+  },
+  {
+   "family": "qaoa",
+   "n": 16,
+   "status": "ok",
+   "ops": 390
+  },
+  {
+   "family": "dj",
+   "n": 5,
+   "status": "ok",
+   "ops": 17
+  },
+  {
+   "family": "dj",
+   "n": 8,
+   "status": "ok",
+   "ops": 32
+  },
+  {
+   "family": "dj",
+   "n": 12,
+   "status": "ok",
+   "ops": 48
+  },
+  {
+   "family": "dj",
+   "n": 16,
+   "status": "ok",
+   "ops": 62
+  },
+  {
+   "family": "graphstate",
+   "n": 5,
+   "status": "ok",
+   "ops": 20
+  },
+  {
+   "family": "graphstate",
+   "n": 8,
+   "status": "ok",
+   "ops": 32
+  },
+  {
+   "family": "graphstate",
+   "n": 12,
+   "status": "ok",
+   "ops": 48
+  },
+  {
+   "family": "graphstate",
+   "n": 16,
+   "status": "ok",
+   "ops": 64
+  },
+  {
+   "family": "wstate",
+   "n": 5,
+   "status": "ok",
+   "ops": 25
+  },
+  {
+   "family": "wstate",
+   "n": 8,
+   "status": "ok",
+   "ops": 43
+  },
+  {
+   "family": "wstate",
+   "n": 12,
+   "status": "ok",
+   "ops": 67
+  },
+  {
+   "family": "wstate",
+   "n": 16,
+   "status": "ok",
+   "ops": 91
+  },
+  {
+   "family": "ae",
+   "n": 5,
+   "status": "ok",
+   "ops": 83
+  },
+  {
+   "family": "ae",
+   "n": 8,
+   "status": "ok",
+   "ops": 191
+  },
+  {
+   "family": "ae",
+   "n": 12,
+   "status": "ok",
+   "ops": 413
+  },
+  {
+   "family": "ae",
+   "n": 16,
+   "status": "ok",
+   "ops": 714
+  },
+  {
+   "family": "qpeexact",
+   "n": 5,
+   "status": "ok",
+   "ops": 65
+  },
+  {
+   "family": "qpeexact",
+   "n": 8,
+   "status": "ok",
+   "ops": 164
+  },
+  {
+   "family": "qpeexact",
+   "n": 12,
+   "status": "ok",
+   "ops": 363
+  },
+  {
+   "family": "qpeexact",
+   "n": 16,
+   "status": "ok",
+   "ops": 652
+  },
+  {
+   "family": "vqe_real_amp",
+   "n": 5,
+   "status": "ok",
+   "ops": 32
+  },
+  {
+   "family": "vqe_real_amp",
+   "n": 8,
+   "status": "ok",
+   "ops": 53
+  },
+  {
+   "family": "vqe_real_amp",
+   "n": 12,
+   "status": "ok",
+   "ops": 81
+  },
+  {
+   "family": "vqe_real_amp",
+   "n": 16,
+   "status": "ok",
+   "ops": 109
+  },
+  {
+   "family": "vqe_su2",
+   "n": 5,
+   "status": "ok",
+   "ops": 32
+  },
+  {
+   "family": "vqe_su2",
+   "n": 8,
+   "status": "ok",
+   "ops": 53
+  },
+  {
+   "family": "vqe_su2",
+   "n": 12,
+   "status": "ok",
+   "ops": 81
+  },
+  {
+   "family": "vqe_su2",
+   "n": 16,
+   "status": "ok",
+   "ops": 109
+  },
+  {
+   "family": "bv",
+   "n": 5,
+   "status": "ok",
+   "ops": 11
+  },
+  {
+   "family": "bv",
+   "n": 8,
+   "status": "ok",
+   "ops": 16
+  },
+  {
+   "family": "bv",
+   "n": 12,
+   "status": "ok",
+   "ops": 26
+  },
+  {
+   "family": "bv",
+   "n": 16,
+   "status": "ok",
+   "ops": 36
+  },
+  {
+   "family": "qnn",
+   "n": 5,
+   "status": "ok",
+   "ops": 14
+  },
+  {
+   "family": "qnn",
+   "n": 8,
+   "status": "ok",
+   "ops": 23
+  },
+  {
+   "family": "qnn",
+   "n": 12,
+   "status": "ok",
+   "ops": 35
+  },
+  {
+   "family": "qnn",
+   "n": 16,
+   "status": "ok",
+   "ops": 47
+  },
+  {
+   "family": "randomcircuit",
+   "n": 5,
+   "status": "ok",
+   "ops": 162
+  },
+  {
+   "family": "randomcircuit",
+   "n": 8,
+   "status": "ok",
+   "ops": 581
+  },
+  {
+   "family": "randomcircuit",
+   "n": 12,
+   "status": "ok",
+   "ops": 1256
+  },
+  {
+   "family": "randomcircuit",
+   "n": 16,
+   "status": "ok",
+   "ops": 2470
+  },
+  {
+   "family": "cdkm_ripple_carry_adder",
+   "n": 5,
+   "status": "error ValueError('num_qubits must be an even integer \u2265 4.')"
+  },
+  {
+   "family": "cdkm_ripple_carry_adder",
+   "n": 8,
+   "status": "ok",
+   "ops": 103
+  },
+  {
+   "family": "cdkm_ripple_carry_adder",
+   "n": 12,
+   "status": "ok",
+   "ops": 171
+  },
+  {
+   "family": "cdkm_ripple_carry_adder",
+   "n": 16,
+   "status": "ok",
+   "ops": 239
+  },
+  {
+   "family": "draper_qft_adder",
+   "n": 5,
+   "status": "error ValueError('num_qubits must be an even integer \u2265 2.')"
+  },
+  {
+   "family": "draper_qft_adder",
+   "n": 8,
+   "status": "ok",
+   "ops": 118
+  },
+  {
+   "family": "draper_qft_adder",
+   "n": 12,
+   "status": "ok",
+   "ops": 267
+  },
+  {
+   "family": "draper_qft_adder",
+   "n": 16,
+   "status": "ok",
+   "ops": 476
+  },
+  {
+   "family": "qwalk",
+   "n": 5,
+   "status": "ok",
+   "ops": 753
+  },
+  {
+   "family": "qwalk",
+   "n": 8,
+   "status": "ok",
+   "ops": 4190
+  },
+  {
+   "family": "qwalk",
+   "n": 12,
+   "status": "ok",
+   "ops": 11792
+  },
+  {
+   "family": "qwalk",
+   "n": 16,
+   "status": "ok",
+   "ops": 23984
+  }
+ ]
+}
