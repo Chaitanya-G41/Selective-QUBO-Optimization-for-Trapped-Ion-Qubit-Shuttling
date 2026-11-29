@@ -1,0 +1,1113 @@
+[
+  {
+    "id": "qasmbench_adder_n10_89af9756",
+    "family": "adder",
+    "source": "qasmbench",
+    "sha256": "89af975627593648e7aca6ac6cb936d2c872093c1eedcaa1b2ab4fa14b602624",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "supported",
+    "qubits": 10,
+    "gates": 142,
+    "audit": {
+      "source_sha256": "89af975627593648e7aca6ac6cb936d2c872093c1eedcaa1b2ab4fa14b602624",
+      "source": "C:\\Users\\CHAITANYA\\Desktop\\qubooo\\elsem3\\Selective-QUBO-Optimization-for-Trapped-Ion-Qubit-Shuttling\\experiments\\external\\qasmbench\\small\\adder_n10\\adder_n10.qasm",
+      "importer": "qiskit_to_bqskit_qasm2",
+      "terminal_measurements_removed": 5,
+      "barriers_removed": 0,
+      "original_gates": 19,
+      "normalized_gates": 142,
+      "normalized_qasm_sha256": "4c0de27992b4f5a1b1568d543860fa198ebe496ccffa6f72885acd6d92733fb2"
+    }
+  },
+  {
+    "id": "qasmbench_adder_n10_transpiled_71966e34",
+    "family": "adder",
+    "source": "qasmbench",
+    "sha256": "71966e34dd691f5e2a158a699aa0092c94bcdbd3cc82b4e47352dd2857b1749d",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: QASM parser rejected input: \"<input>:13,0: 'sx' is not defined in this scope\""
+  },
+  {
+    "id": "qasmbench_adder_n4_450503f2",
+    "family": "adder",
+    "source": "qasmbench",
+    "sha256": "450503f2f95890338b17957793bde1e4b4683d16b68e9a96be81933e46216da2",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "supported",
+    "qubits": 4,
+    "gates": 23,
+    "audit": {
+      "source_sha256": "450503f2f95890338b17957793bde1e4b4683d16b68e9a96be81933e46216da2",
+      "source": "C:\\Users\\CHAITANYA\\Desktop\\qubooo\\elsem3\\Selective-QUBO-Optimization-for-Trapped-Ion-Qubit-Shuttling\\experiments\\external\\qasmbench\\small\\adder_n4\\adder_n4.qasm",
+      "unitary_check": "passed_source_basis_and_bqskit",
+      "importer": "qiskit_to_bqskit_qasm2",
+      "terminal_measurements_removed": 4,
+      "barriers_removed": 0,
+      "original_gates": 27,
+      "normalized_gates": 23,
+      "normalized_qasm_sha256": "b87589dc357fff9513ab5303caf643d69c24c77fce4d0f7fa5dc0776cd4f62f5"
+    }
+  },
+  {
+    "id": "qasmbench_adder_n4_transpiled_4b27b79b",
+    "family": "adder",
+    "source": "qasmbench",
+    "sha256": "4b27b79b6898bf88a78d6c77cb778e0e2d7e81a67013f4858e80fd001589ee5a",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: QASM parser rejected input: \"<input>:11,0: 'sx' is not defined in this scope\""
+  },
+  {
+    "id": "qasmbench_basis_change_n3_b0a1aeed",
+    "family": "basis_change",
+    "source": "qasmbench",
+    "sha256": "b0a1aeed1f17f346de8795a5cf25a7b620e4a31dc36d1d57c575bffefc0e4250",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "supported",
+    "qubits": 3,
+    "gates": 53,
+    "audit": {
+      "source_sha256": "b0a1aeed1f17f346de8795a5cf25a7b620e4a31dc36d1d57c575bffefc0e4250",
+      "source": "C:\\Users\\CHAITANYA\\Desktop\\qubooo\\elsem3\\Selective-QUBO-Optimization-for-Trapped-Ion-Qubit-Shuttling\\experiments\\external\\qasmbench\\small\\basis_change_n3\\basis_change_n3.qasm",
+      "unitary_check": "passed_source_basis_and_bqskit",
+      "importer": "qiskit_to_bqskit_qasm2",
+      "terminal_measurements_removed": 3,
+      "barriers_removed": 0,
+      "original_gates": 36,
+      "normalized_gates": 53,
+      "normalized_qasm_sha256": "cf05f1e9f3badc8f5ebd1fe36d08d37fcf1c3ee2d96b1d1b1c67fc404da53991"
+    }
+  },
+  {
+    "id": "qasmbench_basis_change_n3_transpiled_6116d6ae",
+    "family": "basis_change",
+    "source": "qasmbench",
+    "sha256": "6116d6aed8a88484216b95220f140516bcfba76c48db6810db443eb74d3fd413",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: QASM parser rejected input: \"<input>:6,0: 'sx' is not defined in this scope\""
+  },
+  {
+    "id": "qasmbench_basis_test_n4_f9e93ed8",
+    "family": "basis_test",
+    "source": "qasmbench",
+    "sha256": "f9e93ed8ed21c22931bff55fbdd9abfb870a50b5456a1c7f6b31b568c5327ed4",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: QASM parser rejected input: \"<input>:118,0: 'swap' is not defined in this scope\""
+  },
+  {
+    "id": "qasmbench_basis_test_n4_transpiled_0dfd05e0",
+    "family": "basis_test",
+    "source": "qasmbench",
+    "sha256": "0dfd05e0ffc6fdc0b955d9b2a4d867ad088756ee6ff18a674e0765d33a3aafac",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: QASM parser rejected input: \"<input>:10,0: 'sx' is not defined in this scope\""
+  },
+  {
+    "id": "qasmbench_basis_trotter_n4_99031820",
+    "family": "basis_trotter",
+    "source": "qasmbench",
+    "sha256": "990318205aa37c9a2ca4b66ba6cb9ce71c6f1ab25a2b4a788e3bf71adabb98fc",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: QASM parser rejected input: \"<input>:146,0: 'swap' is not defined in this scope\""
+  },
+  {
+    "id": "qasmbench_basis_trotter_n4_transpiled_977dad68",
+    "family": "basis_trotter",
+    "source": "qasmbench",
+    "sha256": "977dad680a23e1ce139148706974dc5db952f380a2736a63634c70debd090dc1",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: QASM parser rejected input: \"<input>:10,0: 'sx' is not defined in this scope\""
+  },
+  {
+    "id": "qasmbench_bb84_n8_d0c90c2f",
+    "family": "bb84",
+    "source": "qasmbench",
+    "sha256": "d0c90c2f0435bffe7b47fe82a59db42fecc47dd85071fb40142ab119e9de4ba9",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: mid-circuit measurement or operation after measurement"
+  },
+  {
+    "id": "qasmbench_bb84_n8_transpiled_6fd3ca48",
+    "family": "bb84",
+    "source": "qasmbench",
+    "sha256": "6fd3ca486c0cb86affdfc3e3bd2174a44577ae057ca90343bf54f6f7f1c190fe",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: QASM parser rejected input: \"<input>:14,0: 'sx' is not defined in this scope\""
+  },
+  {
+    "id": "qasmbench_bell_n4_3fe56707",
+    "family": "bell",
+    "source": "qasmbench",
+    "sha256": "3fe567074b17abfce107fa769b76e98f123c4c170ca8ecb96a62867b38f3b441",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "supported",
+    "qubits": 4,
+    "gates": 33,
+    "audit": {
+      "source_sha256": "3fe567074b17abfce107fa769b76e98f123c4c170ca8ecb96a62867b38f3b441",
+      "source": "C:\\Users\\CHAITANYA\\Desktop\\qubooo\\elsem3\\Selective-QUBO-Optimization-for-Trapped-Ion-Qubit-Shuttling\\experiments\\external\\qasmbench\\small\\bell_n4\\bell_n4.qasm",
+      "unitary_check": "passed_source_basis_and_bqskit",
+      "importer": "qiskit_to_bqskit_qasm2",
+      "terminal_measurements_removed": 4,
+      "barriers_removed": 0,
+      "original_gates": 37,
+      "normalized_gates": 33,
+      "normalized_qasm_sha256": "c752ce6b6fd2036b56e0d428517372666a2971514ad72787c994e7f0393eb7cf"
+    }
+  },
+  {
+    "id": "qasmbench_bell_n4_transpiled_d5d16409",
+    "family": "bell",
+    "source": "qasmbench",
+    "sha256": "d5d16409f44a4830f8834744fbd98efc61817853a603cf230032dd7fe774af06",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: QASM parser rejected input: \"<input>:9,0: 'sx' is not defined in this scope\""
+  },
+  {
+    "id": "qasmbench_cat_state_n4_7131ebf5",
+    "family": "cat_state",
+    "source": "qasmbench",
+    "sha256": "7131ebf572d74a1d21468f13db5f06cb20bf6b46729ab082649335fed312cf4c",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "supported",
+    "qubits": 4,
+    "gates": 4,
+    "audit": {
+      "source_sha256": "7131ebf572d74a1d21468f13db5f06cb20bf6b46729ab082649335fed312cf4c",
+      "source": "C:\\Users\\CHAITANYA\\Desktop\\qubooo\\elsem3\\Selective-QUBO-Optimization-for-Trapped-Ion-Qubit-Shuttling\\experiments\\external\\qasmbench\\small\\cat_state_n4\\cat_state_n4.qasm",
+      "unitary_check": "passed_source_basis_and_bqskit",
+      "importer": "qiskit_to_bqskit_qasm2",
+      "terminal_measurements_removed": 4,
+      "barriers_removed": 0,
+      "original_gates": 8,
+      "normalized_gates": 4,
+      "normalized_qasm_sha256": "9d2763a2eba21251a71cc0d631075bd3c42789e35e2a9f30db3b01b7bcd24d9f"
+    }
+  },
+  {
+    "id": "qasmbench_cat_state_n4_transpiled_a7cfe83b",
+    "family": "cat_state",
+    "source": "qasmbench",
+    "sha256": "a7cfe83b39e8e4d1c1b3ac215c4013645373f5fefeef2ac97a77f81960238fb3",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: QASM parser rejected input: \"<input>:6,0: 'sx' is not defined in this scope\""
+  },
+  {
+    "id": "qasmbench_deutsch_n2_389740a9",
+    "family": "deutsch",
+    "source": "qasmbench",
+    "sha256": "389740a9910185dfeef88e82f1afdf324544b6766e7712df34dbf39d19eeff9c",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "supported",
+    "qubits": 2,
+    "gates": 5,
+    "audit": {
+      "source_sha256": "389740a9910185dfeef88e82f1afdf324544b6766e7712df34dbf39d19eeff9c",
+      "source": "C:\\Users\\CHAITANYA\\Desktop\\qubooo\\elsem3\\Selective-QUBO-Optimization-for-Trapped-Ion-Qubit-Shuttling\\experiments\\external\\qasmbench\\small\\deutsch_n2\\deutsch_n2.qasm",
+      "unitary_check": "passed_source_basis_and_bqskit",
+      "importer": "qiskit_to_bqskit_qasm2",
+      "terminal_measurements_removed": 2,
+      "barriers_removed": 0,
+      "original_gates": 7,
+      "normalized_gates": 5,
+      "normalized_qasm_sha256": "27d80adbc08f3dac5b0bfc0c1b4b5a52140af7e3cd20d45d174db2b135f1e818"
+    }
+  },
+  {
+    "id": "qasmbench_deutsch_n2_transpiled_5121dd45",
+    "family": "deutsch",
+    "source": "qasmbench",
+    "sha256": "5121dd45712b92b3a2df1956f0b16ef313df9e2aefedd76e4e1580f9baa77d2b",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: QASM parser rejected input: \"<input>:6,0: 'sx' is not defined in this scope\""
+  },
+  {
+    "id": "qasmbench_dnn_n2_fc67919b",
+    "family": "dnn",
+    "source": "qasmbench",
+    "sha256": "fc67919b399a0ece753cd5a09d73ca419acc5f51fb281be49740365147e019bf",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "supported",
+    "qubits": 2,
+    "gates": 226,
+    "audit": {
+      "source_sha256": "fc67919b399a0ece753cd5a09d73ca419acc5f51fb281be49740365147e019bf",
+      "source": "C:\\Users\\CHAITANYA\\Desktop\\qubooo\\elsem3\\Selective-QUBO-Optimization-for-Trapped-Ion-Qubit-Shuttling\\experiments\\external\\qasmbench\\small\\dnn_n2\\dnn_n2.qasm",
+      "unitary_check": "passed_source_basis_and_bqskit",
+      "importer": "qiskit_to_bqskit_qasm2",
+      "terminal_measurements_removed": 2,
+      "barriers_removed": 0,
+      "original_gates": 228,
+      "normalized_gates": 226,
+      "normalized_qasm_sha256": "5e3c1ab3aa551cb141b2afc18a1ed3b3a58dfee09e7d8d994023fd0235374564"
+    }
+  },
+  {
+    "id": "qasmbench_dnn_n2_transpiled_6635413a",
+    "family": "dnn",
+    "source": "qasmbench",
+    "sha256": "6635413a04e6bf31a53617d60a2ded8e85c676a019dcc771b7cc2f3e9eded651",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: QASM parser rejected input: \"<input>:6,0: 'sx' is not defined in this scope\""
+  },
+  {
+    "id": "qasmbench_dnn_n8_51e2ddb7",
+    "family": "dnn",
+    "source": "qasmbench",
+    "sha256": "51e2ddb79f7802b87a58f7614e44ed4d85b44f7bacdf3048d5aa66363d041d39",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "supported",
+    "qubits": 8,
+    "gates": 1008,
+    "audit": {
+      "source_sha256": "51e2ddb79f7802b87a58f7614e44ed4d85b44f7bacdf3048d5aa66363d041d39",
+      "source": "C:\\Users\\CHAITANYA\\Desktop\\qubooo\\elsem3\\Selective-QUBO-Optimization-for-Trapped-Ion-Qubit-Shuttling\\experiments\\external\\qasmbench\\small\\dnn_n8\\dnn_n8.qasm",
+      "unitary_check": "passed_source_basis_and_bqskit",
+      "importer": "qiskit_to_bqskit_qasm2",
+      "terminal_measurements_removed": 8,
+      "barriers_removed": 0,
+      "original_gates": 1016,
+      "normalized_gates": 1008,
+      "normalized_qasm_sha256": "40270d44e7620540048f467f9bf80543e46f156c5c768e6592bd825a765577ab"
+    }
+  },
+  {
+    "id": "qasmbench_dnn_n8_transpiled_b6e75e7a",
+    "family": "dnn",
+    "source": "qasmbench",
+    "sha256": "b6e75e7a4f9192e4d850888ee71784291993a2e193737007a197cfe45d63a0f1",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: QASM parser rejected input: \"<input>:6,0: 'sx' is not defined in this scope\""
+  },
+  {
+    "id": "qasmbench_error_correctiond3_n5_03c0bece",
+    "family": "error_correctiond3",
+    "source": "qasmbench",
+    "sha256": "03c0bece65196ee9f59983572442045ff54476a8c0d94ef72337c853458d41a8",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "supported",
+    "qubits": 5,
+    "gates": 114,
+    "audit": {
+      "source_sha256": "03c0bece65196ee9f59983572442045ff54476a8c0d94ef72337c853458d41a8",
+      "source": "C:\\Users\\CHAITANYA\\Desktop\\qubooo\\elsem3\\Selective-QUBO-Optimization-for-Trapped-Ion-Qubit-Shuttling\\experiments\\external\\qasmbench\\small\\error_correctiond3_n5\\error_correctiond3_n5.qasm",
+      "unitary_check": "passed_source_basis_and_bqskit",
+      "importer": "qiskit_to_bqskit_qasm2",
+      "terminal_measurements_removed": 5,
+      "barriers_removed": 0,
+      "original_gates": 119,
+      "normalized_gates": 114,
+      "normalized_qasm_sha256": "0e21d28af1652577d8dd28870759359a9f5e8b0b1a6a86e119bf65c86ed21cbf"
+    }
+  },
+  {
+    "id": "qasmbench_error_correctiond3_n5_transpiled_6b6b91de",
+    "family": "error_correctiond3",
+    "source": "qasmbench",
+    "sha256": "6b6b91dec04e048c84fa9a4e01e0f7afc44cd632a0d9f573f360c0a4ec4a4ad8",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: QASM parser rejected input: \"<input>:6,0: 'sx' is not defined in this scope\""
+  },
+  {
+    "id": "qasmbench_fredkin_n3_4fbb6bc1",
+    "family": "fredkin",
+    "source": "qasmbench",
+    "sha256": "4fbb6bc133363659a10fccfe404e8e9840aa77dc50ceb27ccc20433346753b1f",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "supported",
+    "qubits": 3,
+    "gates": 19,
+    "audit": {
+      "source_sha256": "4fbb6bc133363659a10fccfe404e8e9840aa77dc50ceb27ccc20433346753b1f",
+      "source": "C:\\Users\\CHAITANYA\\Desktop\\qubooo\\elsem3\\Selective-QUBO-Optimization-for-Trapped-Ion-Qubit-Shuttling\\experiments\\external\\qasmbench\\small\\fredkin_n3\\fredkin_n3.qasm",
+      "unitary_check": "passed_source_basis_and_bqskit",
+      "importer": "qiskit_to_bqskit_qasm2",
+      "terminal_measurements_removed": 3,
+      "barriers_removed": 0,
+      "original_gates": 22,
+      "normalized_gates": 19,
+      "normalized_qasm_sha256": "b98dea4f26e90c1ea1d95fce5b24b3ce1564754eb8342fd83de11261a10a3183"
+    }
+  },
+  {
+    "id": "qasmbench_fredkin_n3_transpiled_16b38182",
+    "family": "fredkin",
+    "source": "qasmbench",
+    "sha256": "16b3818211d4b533be4dab0e4d0966e6186722ba8547db37d3c91f4c334fcf66",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: QASM parser rejected input: \"<input>:12,0: 'sx' is not defined in this scope\""
+  },
+  {
+    "id": "qasmbench_grover_n2_4ad8b450",
+    "family": "grover",
+    "source": "qasmbench",
+    "sha256": "4ad8b450aef8d8476714fb6244cfc5675d9899d54ea078d3c34bfded8e8c86ed",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "supported",
+    "qubits": 2,
+    "gates": 16,
+    "audit": {
+      "source_sha256": "4ad8b450aef8d8476714fb6244cfc5675d9899d54ea078d3c34bfded8e8c86ed",
+      "source": "C:\\Users\\CHAITANYA\\Desktop\\qubooo\\elsem3\\Selective-QUBO-Optimization-for-Trapped-Ion-Qubit-Shuttling\\experiments\\external\\qasmbench\\small\\grover_n2\\grover_n2.qasm",
+      "unitary_check": "passed_source_basis_and_bqskit",
+      "importer": "qiskit_to_bqskit_qasm2",
+      "terminal_measurements_removed": 2,
+      "barriers_removed": 0,
+      "original_gates": 18,
+      "normalized_gates": 16,
+      "normalized_qasm_sha256": "076236e49d683017598168334a2c4078c1588ea41526730ee473eb07eda6c036"
+    }
+  },
+  {
+    "id": "qasmbench_grover_n2_transpiled_a91b553f",
+    "family": "grover",
+    "source": "qasmbench",
+    "sha256": "a91b553fb617dfebb6c9f7f26af23fbc261d9c4982a05e9ccbedea32d87bc567",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: QASM parser rejected input: \"<input>:6,0: 'sx' is not defined in this scope\""
+  },
+  {
+    "id": "qasmbench_hhl_n10_001f249d",
+    "family": "hhl",
+    "source": "qasmbench",
+    "sha256": "001f249da5452d3d549f2def5caa9ca52ac352eb7594fa4c015b87d0d503e71f",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: QASM parser rejected input: \"<input>:186801,8: 'q' is not defined in this scope\""
+  },
+  {
+    "id": "qasmbench_hhl_n10_transpiled_bea81d0e",
+    "family": "hhl",
+    "source": "qasmbench",
+    "sha256": "bea81d0ecbdd10aaa10ca940b06bd535547d3f19747fb49868979a004eb0a90a",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: QASM parser rejected input: \"<input>:8,0: 'sx' is not defined in this scope\""
+  },
+  {
+    "id": "qasmbench_hhl_n7_0656336a",
+    "family": "hhl",
+    "source": "qasmbench",
+    "sha256": "0656336a0b3bb3e1f69aa6f7f3abcb81babcbb0e17207da0018758650858def0",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "supported",
+    "qubits": 7,
+    "gates": 689,
+    "audit": {
+      "source_sha256": "0656336a0b3bb3e1f69aa6f7f3abcb81babcbb0e17207da0018758650858def0",
+      "source": "C:\\Users\\CHAITANYA\\Desktop\\qubooo\\elsem3\\Selective-QUBO-Optimization-for-Trapped-Ion-Qubit-Shuttling\\experiments\\external\\qasmbench\\small\\hhl_n7\\hhl_n7.qasm",
+      "unitary_check": "passed_source_basis_and_bqskit",
+      "importer": "qiskit_to_bqskit_qasm2",
+      "terminal_measurements_removed": 7,
+      "barriers_removed": 1,
+      "original_gates": 697,
+      "normalized_gates": 689,
+      "normalized_qasm_sha256": "1b0c04b8b1cbac5b6eba9f2e9dad77e7f892ac466dab0cae9ac66e9d9355dc87"
+    }
+  },
+  {
+    "id": "qasmbench_hhl_n7_transpiled_7a43abb1",
+    "family": "hhl",
+    "source": "qasmbench",
+    "sha256": "7a43abb1ac02634504f6d68311228dfd7a89f56cbaa693b5f50cd0d0ee5a0394",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: QASM parser rejected input: \"<input>:10,0: 'sx' is not defined in this scope\""
+  },
+  {
+    "id": "qasmbench_hs4_n4_21de2ee5",
+    "family": "hs4",
+    "source": "qasmbench",
+    "sha256": "21de2ee532f90a6cd134ac5ffe0854d99f9cf787a7148a1bb868ca0e883d5111",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "supported",
+    "qubits": 4,
+    "gates": 28,
+    "audit": {
+      "source_sha256": "21de2ee532f90a6cd134ac5ffe0854d99f9cf787a7148a1bb868ca0e883d5111",
+      "source": "C:\\Users\\CHAITANYA\\Desktop\\qubooo\\elsem3\\Selective-QUBO-Optimization-for-Trapped-Ion-Qubit-Shuttling\\experiments\\external\\qasmbench\\small\\hs4_n4\\hs4_n4.qasm",
+      "unitary_check": "passed_source_basis_and_bqskit",
+      "importer": "qiskit_to_bqskit_qasm2",
+      "terminal_measurements_removed": 4,
+      "barriers_removed": 0,
+      "original_gates": 32,
+      "normalized_gates": 28,
+      "normalized_qasm_sha256": "ec5f645b37f4ea39a37f8279e6273d14c8046b004a4f210cbd0d400135a3cbe3"
+    }
+  },
+  {
+    "id": "qasmbench_hs4_n4_transpiled_cc044e17",
+    "family": "hs4",
+    "source": "qasmbench",
+    "sha256": "cc044e17372fd97d5459a32d0788dd3f81e99613b819fdd1c09ff0eedab48b16",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: QASM parser rejected input: \"<input>:6,0: 'sx' is not defined in this scope\""
+  },
+  {
+    "id": "qasmbench_inverseqft_n4_2b950bb5",
+    "family": "inverseqft",
+    "source": "qasmbench",
+    "sha256": "2b950bb566ea547918adcea27b13defb3ad31fb10bf3b4ccb25d51e91b5527b1",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: mid-circuit measurement or operation after measurement"
+  },
+  {
+    "id": "qasmbench_inverseqft_n4_transpiled_3a7451ae",
+    "family": "inverseqft",
+    "source": "qasmbench",
+    "sha256": "3a7451ae6c2a93ea6e0b50c8f78dc004f01ba61076e77ae57c4e5de5c23e737e",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: QASM parser rejected input: \"<input>:9,0: 'sx' is not defined in this scope\""
+  },
+  {
+    "id": "qasmbench_ipea_n2_d5805200",
+    "family": "ipea",
+    "source": "qasmbench",
+    "sha256": "d5805200d069acef9a43497953ca0b00395ec33710132b01e27180ba31d1f8b9",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: mid-circuit measurement or operation after measurement"
+  },
+  {
+    "id": "qasmbench_ipea_n2_transpiled_d9e335f7",
+    "family": "ipea",
+    "source": "qasmbench",
+    "sha256": "d9e335f7c4980caf4719b3ed1d2a3926c108a9bbad6d4dc74fad67b4721856d7",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: QASM parser rejected input: \"<input>:6,0: 'sx' is not defined in this scope\""
+  },
+  {
+    "id": "qasmbench_ising_n10_9f4c7070",
+    "family": "ising",
+    "source": "qasmbench",
+    "sha256": "9f4c7070017b109b9a4dbe98e99dd3c38fb14a38d1ab6ba8a33d9fc7ebc90de1",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "supported",
+    "qubits": 10,
+    "gates": 480,
+    "audit": {
+      "source_sha256": "9f4c7070017b109b9a4dbe98e99dd3c38fb14a38d1ab6ba8a33d9fc7ebc90de1",
+      "source": "C:\\Users\\CHAITANYA\\Desktop\\qubooo\\elsem3\\Selective-QUBO-Optimization-for-Trapped-Ion-Qubit-Shuttling\\experiments\\external\\qasmbench\\small\\ising_n10\\ising_n10.qasm",
+      "importer": "qiskit_to_bqskit_qasm2",
+      "terminal_measurements_removed": 10,
+      "barriers_removed": 0,
+      "original_gates": 490,
+      "normalized_gates": 480,
+      "normalized_qasm_sha256": "4d0b52e66add20b60016bc4d604f4e422fa07caeef2ba013a9ec119f2ab915f2"
+    }
+  },
+  {
+    "id": "qasmbench_ising_n10_transpiled_2831b0a2",
+    "family": "ising",
+    "source": "qasmbench",
+    "sha256": "2831b0a200ea151517ff79f913864d35564d47d111993c3de907a59253f26155",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: QASM parser rejected input: \"<input>:6,0: 'sx' is not defined in this scope\""
+  },
+  {
+    "id": "qasmbench_iswap_n2_d7729ee3",
+    "family": "iswap",
+    "source": "qasmbench",
+    "sha256": "d7729ee341d3838459c9722090d38031dd114ef1322408d2dd487a57b6595772",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "supported",
+    "qubits": 2,
+    "gates": 9,
+    "audit": {
+      "source_sha256": "d7729ee341d3838459c9722090d38031dd114ef1322408d2dd487a57b6595772",
+      "source": "C:\\Users\\CHAITANYA\\Desktop\\qubooo\\elsem3\\Selective-QUBO-Optimization-for-Trapped-Ion-Qubit-Shuttling\\experiments\\external\\qasmbench\\small\\iswap_n2\\iswap_n2.qasm",
+      "unitary_check": "passed_source_basis_and_bqskit",
+      "importer": "qiskit_to_bqskit_qasm2",
+      "terminal_measurements_removed": 2,
+      "barriers_removed": 0,
+      "original_gates": 11,
+      "normalized_gates": 9,
+      "normalized_qasm_sha256": "f2e96592f463663d8b36d260cb6d8135f42f3d6228554d2deec856e0449a8e89"
+    }
+  },
+  {
+    "id": "qasmbench_iswap_n2_transpiled_a48f669f",
+    "family": "iswap",
+    "source": "qasmbench",
+    "sha256": "a48f669fced7d2b7a3e1b932473a44f3e6fdd19fa1c982a0d98ef6bdbb851f45",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: QASM parser rejected input: \"<input>:5,0: 'sx' is not defined in this scope\""
+  },
+  {
+    "id": "qasmbench_linearsolver_n3_4bbb7a53",
+    "family": "linearsolver",
+    "source": "qasmbench",
+    "sha256": "4bbb7a53c293a824be2441b314a01158a317b380fa60e29b1b3f9fb5d2d58200",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "supported",
+    "qubits": 3,
+    "gates": 19,
+    "audit": {
+      "source_sha256": "4bbb7a53c293a824be2441b314a01158a317b380fa60e29b1b3f9fb5d2d58200",
+      "source": "C:\\Users\\CHAITANYA\\Desktop\\qubooo\\elsem3\\Selective-QUBO-Optimization-for-Trapped-Ion-Qubit-Shuttling\\experiments\\external\\qasmbench\\small\\linearsolver_n3\\linearsolver_n3.qasm",
+      "unitary_check": "passed_source_basis_and_bqskit",
+      "importer": "qiskit_to_bqskit_qasm2",
+      "terminal_measurements_removed": 3,
+      "barriers_removed": 0,
+      "original_gates": 22,
+      "normalized_gates": 19,
+      "normalized_qasm_sha256": "9e16b473918f451392fb930e95e67fcd9d6cb600819f13f17af0ec5094ef2c50"
+    }
+  },
+  {
+    "id": "qasmbench_linearsolver_n3_transpiled_e5d8d6aa",
+    "family": "linearsolver",
+    "source": "qasmbench",
+    "sha256": "e5d8d6aad684168ac26533c86f7ac07081e337480145b88521daa8142a4e7d35",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: QASM parser rejected input: \"<input>:6,0: 'sx' is not defined in this scope\""
+  },
+  {
+    "id": "qasmbench_lpn_n5_1c8dbcf0",
+    "family": "lpn",
+    "source": "qasmbench",
+    "sha256": "1c8dbcf0c81c6da94ef9fed573abe131b960cfdf278e6845ff941c48282dd064",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "supported",
+    "qubits": 5,
+    "gates": 11,
+    "audit": {
+      "source_sha256": "1c8dbcf0c81c6da94ef9fed573abe131b960cfdf278e6845ff941c48282dd064",
+      "source": "C:\\Users\\CHAITANYA\\Desktop\\qubooo\\elsem3\\Selective-QUBO-Optimization-for-Trapped-Ion-Qubit-Shuttling\\experiments\\external\\qasmbench\\small\\lpn_n5\\lpn_n5.qasm",
+      "unitary_check": "passed_source_basis_and_bqskit",
+      "importer": "qiskit_to_bqskit_qasm2",
+      "terminal_measurements_removed": 5,
+      "barriers_removed": 0,
+      "original_gates": 16,
+      "normalized_gates": 11,
+      "normalized_qasm_sha256": "9365babb470f7c916e6f0ad8c959b4a5d0b5b97d706cc6f375cacd4f813ea87f"
+    }
+  },
+  {
+    "id": "qasmbench_lpn_n5_transpiled_bf81b23c",
+    "family": "lpn",
+    "source": "qasmbench",
+    "sha256": "bf81b23cdf9c36531aa6fb92ac943ae1336bb408685b1816029f9f5bdc30fd7d",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: QASM parser rejected input: \"<input>:6,0: 'sx' is not defined in this scope\""
+  },
+  {
+    "id": "qasmbench_pea_n5_160dcbcd",
+    "family": "pea",
+    "source": "qasmbench",
+    "sha256": "160dcbcd0028b409644c7a296fb06d7be19269e355afbaa5d0bed1ecfcc8ca64",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "supported",
+    "qubits": 5,
+    "gates": 98,
+    "audit": {
+      "source_sha256": "160dcbcd0028b409644c7a296fb06d7be19269e355afbaa5d0bed1ecfcc8ca64",
+      "source": "C:\\Users\\CHAITANYA\\Desktop\\qubooo\\elsem3\\Selective-QUBO-Optimization-for-Trapped-Ion-Qubit-Shuttling\\experiments\\external\\qasmbench\\small\\pea_n5\\pea_n5.qasm",
+      "unitary_check": "passed_source_basis_and_bqskit",
+      "importer": "qiskit_to_bqskit_qasm2",
+      "terminal_measurements_removed": 4,
+      "barriers_removed": 0,
+      "original_gates": 33,
+      "normalized_gates": 98,
+      "normalized_qasm_sha256": "bd93d97ed60031347a06018cd4b542b0b815a6eb10003fa217640a097a4fdd6b"
+    }
+  },
+  {
+    "id": "qasmbench_pea_n5_transpiled_383448f9",
+    "family": "pea",
+    "source": "qasmbench",
+    "sha256": "383448f97134ee6f2962216e63879402979cf4b2856abd1185a0cb4b2660bc78",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: QASM parser rejected input: \"<input>:6,0: 'sx' is not defined in this scope\""
+  },
+  {
+    "id": "qasmbench_qaoa_n3_0a06e02a",
+    "family": "qaoa",
+    "source": "qasmbench",
+    "sha256": "0a06e02a4e7740a2af377ec13dd403b5105438b76d293c3ae90ed6a17689c0fc",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: mid-circuit measurement or operation after measurement"
+  },
+  {
+    "id": "qasmbench_qaoa_n3_transpiled_a89f979f",
+    "family": "qaoa",
+    "source": "qasmbench",
+    "sha256": "a89f979f571dc9821366fe093510e847dfe1702257887f5a801aa3d8de883006",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: QASM parser rejected input: \"<input>:8,0: 'sx' is not defined in this scope\""
+  },
+  {
+    "id": "qasmbench_qaoa_n6_c411f5f8",
+    "family": "qaoa",
+    "source": "qasmbench",
+    "sha256": "c411f5f8f3a4f8c05cf54c8d42778881443135768952bf396eb3e81304ec0293",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "supported",
+    "qubits": 6,
+    "gates": 270,
+    "audit": {
+      "source_sha256": "c411f5f8f3a4f8c05cf54c8d42778881443135768952bf396eb3e81304ec0293",
+      "source": "C:\\Users\\CHAITANYA\\Desktop\\qubooo\\elsem3\\Selective-QUBO-Optimization-for-Trapped-Ion-Qubit-Shuttling\\experiments\\external\\qasmbench\\small\\qaoa_n6\\qaoa_n6.qasm",
+      "unitary_check": "passed_source_basis_and_bqskit",
+      "importer": "qiskit_to_bqskit_qasm2",
+      "terminal_measurements_removed": 6,
+      "barriers_removed": 0,
+      "original_gates": 276,
+      "normalized_gates": 270,
+      "normalized_qasm_sha256": "80e2a2ef9259b4ae0a906bc9bc036e1e42a7f66a1041cddc4196a750943f37af"
+    }
+  },
+  {
+    "id": "qasmbench_qaoa_n6_transpiled_57cca492",
+    "family": "qaoa",
+    "source": "qasmbench",
+    "sha256": "57cca492c581d0c3929dc9f173f2ffd6e611a1da29dc814792671200c9f41a83",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: QASM parser rejected input: \"<input>:6,0: 'sx' is not defined in this scope\""
+  },
+  {
+    "id": "qasmbench_qec_en_n5_84622b63",
+    "family": "qec_en",
+    "source": "qasmbench",
+    "sha256": "84622b6343ff343c7b33fc243c5fb8d6b71b8a7b6dfebc34123ab5bf1144fe09",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "supported",
+    "qubits": 5,
+    "gates": 25,
+    "audit": {
+      "source_sha256": "84622b6343ff343c7b33fc243c5fb8d6b71b8a7b6dfebc34123ab5bf1144fe09",
+      "source": "C:\\Users\\CHAITANYA\\Desktop\\qubooo\\elsem3\\Selective-QUBO-Optimization-for-Trapped-Ion-Qubit-Shuttling\\experiments\\external\\qasmbench\\small\\qec_en_n5\\qec_en_n5.qasm",
+      "unitary_check": "passed_source_basis_and_bqskit",
+      "importer": "qiskit_to_bqskit_qasm2",
+      "terminal_measurements_removed": 5,
+      "barriers_removed": 0,
+      "original_gates": 30,
+      "normalized_gates": 25,
+      "normalized_qasm_sha256": "e15d2690e44893435b33042ff210072590a0f33af4c7bff2ef50a884ace943e1"
+    }
+  },
+  {
+    "id": "qasmbench_qec_en_n5_transpiled_d4a6400f",
+    "family": "qec_en",
+    "source": "qasmbench",
+    "sha256": "d4a6400fbad00d9b921edf6decd36acff81887e47febc5135034ce0819f0638a",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: QASM parser rejected input: \"<input>:6,0: 'sx' is not defined in this scope\""
+  },
+  {
+    "id": "qasmbench_qec_sm_n5_dcf8d069",
+    "family": "qec_sm",
+    "source": "qasmbench",
+    "sha256": "dcf8d069188a5cf96a04aaaed23ff6f78e3663523c429609676e066a90332598",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: mid-circuit measurement or operation after measurement"
+  },
+  {
+    "id": "qasmbench_qec_sm_n5_transpiled_66018bc1",
+    "family": "qec_sm",
+    "source": "qasmbench",
+    "sha256": "66018bc1370378dd0967f7557353e6caaefbbacfc15846f1a5fefe75e20f6bda",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: mid-circuit measurement or operation after measurement"
+  },
+  {
+    "id": "qasmbench_qft_n4_62c6c8c7",
+    "family": "qft",
+    "source": "qasmbench",
+    "sha256": "62c6c8c7ddd95ac2b5367420b9925dbf82d6fb45725f089f01619a639621ad60",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "supported",
+    "qubits": 4,
+    "gates": 36,
+    "audit": {
+      "source_sha256": "62c6c8c7ddd95ac2b5367420b9925dbf82d6fb45725f089f01619a639621ad60",
+      "source": "C:\\Users\\CHAITANYA\\Desktop\\qubooo\\elsem3\\Selective-QUBO-Optimization-for-Trapped-Ion-Qubit-Shuttling\\experiments\\external\\qasmbench\\small\\qft_n4\\qft_n4.qasm",
+      "unitary_check": "passed_source_basis_and_bqskit",
+      "importer": "qiskit_to_bqskit_qasm2",
+      "terminal_measurements_removed": 4,
+      "barriers_removed": 1,
+      "original_gates": 17,
+      "normalized_gates": 36,
+      "normalized_qasm_sha256": "5c2537a166b6a705466fc48de2eaa2b513f093b623e2760344fd68b91ba41252"
+    }
+  },
+  {
+    "id": "qasmbench_qft_n4_transpiled_950b73e9",
+    "family": "qft",
+    "source": "qasmbench",
+    "sha256": "950b73e9917007fd7dff2b894d025ae3d6020aa92e0b452a91f86c6c7ba56042",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: QASM parser rejected input: \"<input>:9,0: 'sx' is not defined in this scope\""
+  },
+  {
+    "id": "qasmbench_qpe_n9_15305f52",
+    "family": "qpe",
+    "source": "qasmbench",
+    "sha256": "15305f52ff27e88c0b6927b0e99445bf52fed148a415dd1b4b08143259c91852",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: mid-circuit measurement or operation after measurement"
+  },
+  {
+    "id": "qasmbench_qpe_n9_transpiled_179df6dc",
+    "family": "qpe",
+    "source": "qasmbench",
+    "sha256": "179df6dccf788741076e738ca9ed250de87a70860bfcf93bee608c22ef708c38",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: QASM parser rejected input: \"<input>:6,0: 'sx' is not defined in this scope\""
+  },
+  {
+    "id": "qasmbench_qrng_n4_65d8178b",
+    "family": "qrng",
+    "source": "qasmbench",
+    "sha256": "65d8178b72564a9a270803f42991af10104c781600822407f5c6b73c8572b208",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "supported",
+    "qubits": 4,
+    "gates": 4,
+    "audit": {
+      "source_sha256": "65d8178b72564a9a270803f42991af10104c781600822407f5c6b73c8572b208",
+      "source": "C:\\Users\\CHAITANYA\\Desktop\\qubooo\\elsem3\\Selective-QUBO-Optimization-for-Trapped-Ion-Qubit-Shuttling\\experiments\\external\\qasmbench\\small\\qrng_n4\\qrng_n4.qasm",
+      "unitary_check": "passed_source_basis_and_bqskit",
+      "importer": "qiskit_to_bqskit_qasm2",
+      "terminal_measurements_removed": 4,
+      "barriers_removed": 0,
+      "original_gates": 8,
+      "normalized_gates": 4,
+      "normalized_qasm_sha256": "8d4387dbf7232f4a165b0e33c0026b792a4d6af941f330bab849e53fd413c732"
+    }
+  },
+  {
+    "id": "qasmbench_qrng_n4_transpiled_70e6977c",
+    "family": "qrng",
+    "source": "qasmbench",
+    "sha256": "70e6977ce44b31e3007bc08b92d47cd9c68ca9a7364c6e8cb75f95a14024d4ca",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: QASM parser rejected input: \"<input>:6,0: 'sx' is not defined in this scope\""
+  },
+  {
+    "id": "qasmbench_quantumwalks_n2_64812380",
+    "family": "quantumwalks",
+    "source": "qasmbench",
+    "sha256": "648123809b06efe5d76ea36e18840b9605aafc12981806939659f0fb693f9364",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "supported",
+    "qubits": 2,
+    "gates": 11,
+    "audit": {
+      "source_sha256": "648123809b06efe5d76ea36e18840b9605aafc12981806939659f0fb693f9364",
+      "source": "C:\\Users\\CHAITANYA\\Desktop\\qubooo\\elsem3\\Selective-QUBO-Optimization-for-Trapped-Ion-Qubit-Shuttling\\experiments\\external\\qasmbench\\small\\quantumwalks_n2\\quantumwalks_n2.qasm",
+      "unitary_check": "passed_source_basis_and_bqskit",
+      "importer": "qiskit_to_bqskit_qasm2",
+      "terminal_measurements_removed": 2,
+      "barriers_removed": 0,
+      "original_gates": 13,
+      "normalized_gates": 11,
+      "normalized_qasm_sha256": "9a6be11c6429af3b566a5e110763d91f2230dc04254acca7ac764cd1b56d248c"
+    }
+  },
+  {
+    "id": "qasmbench_quantumwalks_n2_transpiled_6768e4ec",
+    "family": "quantumwalks",
+    "source": "qasmbench",
+    "sha256": "6768e4ecee023b11841000c2277a1f7adeefa0e90a5cabcd7b974e2724906a75",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: QASM parser rejected input: \"<input>:6,0: 'sx' is not defined in this scope\""
+  },
+  {
+    "id": "qasmbench_sat_n7_1efd6495",
+    "family": "sat",
+    "source": "qasmbench",
+    "sha256": "1efd649555559ccf82b73e9b5165f4fdfa7433aaf7cbe64c2950abc5df257476",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "supported",
+    "qubits": 7,
+    "gates": 180,
+    "audit": {
+      "source_sha256": "1efd649555559ccf82b73e9b5165f4fdfa7433aaf7cbe64c2950abc5df257476",
+      "source": "C:\\Users\\CHAITANYA\\Desktop\\qubooo\\elsem3\\Selective-QUBO-Optimization-for-Trapped-Ion-Qubit-Shuttling\\experiments\\external\\qasmbench\\small\\sat_n7\\sat_n7.qasm",
+      "unitary_check": "passed_source_basis_and_bqskit",
+      "importer": "qiskit_to_bqskit_qasm2",
+      "terminal_measurements_removed": 2,
+      "barriers_removed": 0,
+      "original_gates": 42,
+      "normalized_gates": 180,
+      "normalized_qasm_sha256": "d632a5dfb207e2e088e2f5e1f7cadff37680cef8fd7492cc4d8a39b616082bb3"
+    }
+  },
+  {
+    "id": "qasmbench_shor_n5_72277b43",
+    "family": "shor",
+    "source": "qasmbench",
+    "sha256": "72277b43608be9778c2ff7aff65d99d15315aaf4ab16c5e5ba745193b2c88998",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: QASM parser rejected input: \"<input>:18,0: 'cswap' is not defined in this scope\""
+  },
+  {
+    "id": "qasmbench_shor_n5_transpiled_ed639a65",
+    "family": "shor",
+    "source": "qasmbench",
+    "sha256": "ed639a6539bdba1107ba86380507025e60314b5790f43e199208f638f3580a89",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: QASM parser rejected input: \"<input>:9,0: 'sx' is not defined in this scope\""
+  },
+  {
+    "id": "qasmbench_simon_n6_0b3de509",
+    "family": "simon",
+    "source": "qasmbench",
+    "sha256": "0b3de509cfed6a6f6c4917a2da3b1443b44ef9003cc224a6226df34af40c5483",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "supported",
+    "qubits": 6,
+    "gates": 44,
+    "audit": {
+      "source_sha256": "0b3de509cfed6a6f6c4917a2da3b1443b44ef9003cc224a6226df34af40c5483",
+      "source": "C:\\Users\\CHAITANYA\\Desktop\\qubooo\\elsem3\\Selective-QUBO-Optimization-for-Trapped-Ion-Qubit-Shuttling\\experiments\\external\\qasmbench\\small\\simon_n6\\simon_n6.qasm",
+      "unitary_check": "passed_source_basis_and_bqskit",
+      "importer": "qiskit_to_bqskit_qasm2",
+      "terminal_measurements_removed": 6,
+      "barriers_removed": 2,
+      "original_gates": 24,
+      "normalized_gates": 44,
+      "normalized_qasm_sha256": "33dd07a83e700ad0a284b565ac55ab21022d43cb0c9ec2ea32e1d96af474f0d9"
+    }
+  },
+  {
+    "id": "qasmbench_simon_n6_transpiled_bc2e43b9",
+    "family": "simon",
+    "source": "qasmbench",
+    "sha256": "bc2e43b9226b879e94bc642ce91615d585351dfa5c292fbf9b83e123c7d088ba",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: QASM parser rejected input: \"<input>:6,0: 'sx' is not defined in this scope\""
+  },
+  {
+    "id": "qasmbench_teleportation_n3_fa47de72",
+    "family": "teleportation",
+    "source": "qasmbench",
+    "sha256": "fa47de721b5944c8f8cb76d79a0feb0a1e137f6d7dc55d7fe4323f71835f05ae",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "supported",
+    "qubits": 3,
+    "gates": 8,
+    "audit": {
+      "source_sha256": "fa47de721b5944c8f8cb76d79a0feb0a1e137f6d7dc55d7fe4323f71835f05ae",
+      "source": "C:\\Users\\CHAITANYA\\Desktop\\qubooo\\elsem3\\Selective-QUBO-Optimization-for-Trapped-Ion-Qubit-Shuttling\\experiments\\external\\qasmbench\\small\\teleportation_n3\\teleportation_n3.qasm",
+      "unitary_check": "passed_source_basis_and_bqskit",
+      "importer": "qiskit_to_bqskit_qasm2",
+      "terminal_measurements_removed": 3,
+      "barriers_removed": 0,
+      "original_gates": 11,
+      "normalized_gates": 8,
+      "normalized_qasm_sha256": "ba247158f71e2c9eaf1eefe538b71a3d2f9cf0c815e444859a408b7425101005"
+    }
+  },
+  {
+    "id": "qasmbench_teleportation_n3_transpiled_2349820c",
+    "family": "teleportation",
+    "source": "qasmbench",
+    "sha256": "2349820cbe91c5537f0567ce84e4b6cb5631e290b0bb6e8b6595616fca278a0d",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: QASM parser rejected input: \"<input>:6,0: 'sx' is not defined in this scope\""
+  },
+  {
+    "id": "qasmbench_toffoli_n3_1cb23fe5",
+    "family": "toffoli",
+    "source": "qasmbench",
+    "sha256": "1cb23fe5f44fe81bf73dc30267b271bcf518db9e4bfb9a3d9eb05d957658b69d",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "supported",
+    "qubits": 3,
+    "gates": 18,
+    "audit": {
+      "source_sha256": "1cb23fe5f44fe81bf73dc30267b271bcf518db9e4bfb9a3d9eb05d957658b69d",
+      "source": "C:\\Users\\CHAITANYA\\Desktop\\qubooo\\elsem3\\Selective-QUBO-Optimization-for-Trapped-Ion-Qubit-Shuttling\\experiments\\external\\qasmbench\\small\\toffoli_n3\\toffoli_n3.qasm",
+      "unitary_check": "passed_source_basis_and_bqskit",
+      "importer": "qiskit_to_bqskit_qasm2",
+      "terminal_measurements_removed": 3,
+      "barriers_removed": 0,
+      "original_gates": 21,
+      "normalized_gates": 18,
+      "normalized_qasm_sha256": "3875c6fe15568c4bf06723ccd734f9bb01e1edd6fcb3c4e59e706a398e15c07c"
+    }
+  },
+  {
+    "id": "qasmbench_toffoli_n3_transpiled_fd7f7cf5",
+    "family": "toffoli",
+    "source": "qasmbench",
+    "sha256": "fd7f7cf5f0504061bfde69e93890f81aeb6dc1e52119065a20d1ee4ac367ebfe",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: QASM parser rejected input: \"<input>:8,0: 'sx' is not defined in this scope\""
+  },
+  {
+    "id": "qasmbench_variational_n4_2f3ba109",
+    "family": "variational",
+    "source": "qasmbench",
+    "sha256": "2f3ba109daf5615824f33f286e2d82ca4e9ca7ee644090f501ef065654b82e16",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "supported",
+    "qubits": 4,
+    "gates": 54,
+    "audit": {
+      "source_sha256": "2f3ba109daf5615824f33f286e2d82ca4e9ca7ee644090f501ef065654b82e16",
+      "source": "C:\\Users\\CHAITANYA\\Desktop\\qubooo\\elsem3\\Selective-QUBO-Optimization-for-Trapped-Ion-Qubit-Shuttling\\experiments\\external\\qasmbench\\small\\variational_n4\\variational_n4.qasm",
+      "unitary_check": "passed_source_basis_and_bqskit",
+      "importer": "qiskit_to_bqskit_qasm2",
+      "terminal_measurements_removed": 4,
+      "barriers_removed": 0,
+      "original_gates": 58,
+      "normalized_gates": 54,
+      "normalized_qasm_sha256": "35a216307cc3ebffc3586aa9ef9438ba62626dca5945a9169a609dac55d0bedf"
+    }
+  },
+  {
+    "id": "qasmbench_variational_n4_transpiled_21ee90d6",
+    "family": "variational",
+    "source": "qasmbench",
+    "sha256": "21ee90d6e001bf9463e576367b76d749435927e829815afe35d6f14aa7a23aed",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: QASM parser rejected input: \"<input>:12,0: 'sx' is not defined in this scope\""
+  },
+  {
+    "id": "qasmbench_vqe_n4_f6777e4f",
+    "family": "vqe",
+    "source": "qasmbench",
+    "sha256": "f6777e4fdd8eadcbc8a85a5135e797a96d3b91b3f494593a5b8c9fdcd37530c6",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: QASM parser rejected input: \"<input>:5,0: 'sx' is not defined in this scope\""
+  },
+  {
+    "id": "qasmbench_vqe_n4_transpiled_de32ddeb",
+    "family": "vqe",
+    "source": "qasmbench",
+    "sha256": "de32ddebe84e98d1f19334f92b1229f09fc4a0b90016c9b74d5ef07148eebd85",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: QASM parser rejected input: \"<input>:5,0: 'sx' is not defined in this scope\""
+  },
+  {
+    "id": "qasmbench_vqe_uccsd_n4_1af94f1f",
+    "family": "vqe_uccsd",
+    "source": "qasmbench",
+    "sha256": "1af94f1faf20a312c326740cee0044a2b7d2e208bcd55cd08fb4fcc12eac195d",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: QASM parser rejected input: \"<input>:225,8: 'q' is not defined in this scope\""
+  },
+  {
+    "id": "qasmbench_vqe_uccsd_n4_transpiled_7fea7463",
+    "family": "vqe_uccsd",
+    "source": "qasmbench",
+    "sha256": "7fea74634b31f0fb78ea46590fb83b85e755af799149fb0d40d3a1120228da68",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: QASM parser rejected input: \"<input>:5,0: 'sx' is not defined in this scope\""
+  },
+  {
+    "id": "qasmbench_vqe_uccsd_n6_d1381958",
+    "family": "vqe_uccsd",
+    "source": "qasmbench",
+    "sha256": "d13819582907d6f5ac2fe169153bae2eb71953513f09401c66a555f8c731bd9b",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: QASM parser rejected input: \"<input>:2286,8: 'q' is not defined in this scope\""
+  },
+  {
+    "id": "qasmbench_vqe_uccsd_n6_transpiled_de16185f",
+    "family": "vqe_uccsd",
+    "source": "qasmbench",
+    "sha256": "de16185f5ef2f77a23972ad92e88d7dbf85bc31431a728550c5855ef2299112e",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: QASM parser rejected input: \"<input>:5,0: 'sx' is not defined in this scope\""
+  },
+  {
+    "id": "qasmbench_vqe_uccsd_n8_d36eab01",
+    "family": "vqe_uccsd",
+    "source": "qasmbench",
+    "sha256": "d36eab010e994441c4d724ca63ec28ed7962589c704eaa924af15f4988dbd92e",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: QASM parser rejected input: \"<input>:10813,8: 'q' is not defined in this scope\""
+  },
+  {
+    "id": "qasmbench_vqe_uccsd_n8_transpiled_1186d15e",
+    "family": "vqe_uccsd",
+    "source": "qasmbench",
+    "sha256": "1186d15ed8a3a3b1becd7a27c4b2a86b465a64c936709c5990fe978b80c2b4b5",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: QASM parser rejected input: \"<input>:5,0: 'sx' is not defined in this scope\""
+  },
+  {
+    "id": "qasmbench_wstate_n3_424d6c57",
+    "family": "wstate",
+    "source": "qasmbench",
+    "sha256": "424d6c57f3cbb8ec1430fd26f531a09d490fad068f28c4d2b8d02e5e8c1c9a7f",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "supported",
+    "qubits": 3,
+    "gates": 30,
+    "audit": {
+      "source_sha256": "424d6c57f3cbb8ec1430fd26f531a09d490fad068f28c4d2b8d02e5e8c1c9a7f",
+      "source": "C:\\Users\\CHAITANYA\\Desktop\\qubooo\\elsem3\\Selective-QUBO-Optimization-for-Trapped-Ion-Qubit-Shuttling\\experiments\\external\\qasmbench\\small\\wstate_n3\\wstate_n3.qasm",
+      "unitary_check": "passed_source_basis_and_bqskit",
+      "importer": "qiskit_to_bqskit_qasm2",
+      "terminal_measurements_removed": 3,
+      "barriers_removed": 0,
+      "original_gates": 9,
+      "normalized_gates": 30,
+      "normalized_qasm_sha256": "89e4a10dc68f73612b6e9c9a515e3378bfaa1e2def82bf1b4bfafaeba4dd5769"
+    }
+  },
+  {
+    "id": "qasmbench_wstate_n3_transpiled_97b9e9ee",
+    "family": "wstate",
+    "source": "qasmbench",
+    "sha256": "97b9e9ee0f5611a44b38ba0764304948df4a25055237c7fc194e26b8c4f18c10",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "status": "excluded",
+    "reason": "UnsupportedCircuit: QASM parser rejected input: \"<input>:6,0: 'sx' is not defined in this scope\""
+  }
+]

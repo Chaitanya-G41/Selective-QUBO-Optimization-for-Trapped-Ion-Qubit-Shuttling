@@ -1,0 +1,380 @@
+[
+  {
+    "id": "mqt_qft_4q",
+    "family": "qft",
+    "source": "mqt",
+    "sha256": "60d7fb40a95eed4a79e5a1c245b7b2735a10306393fdc33d7b20c72c57a1f059",
+    "source_revision": "2.2.3",
+    "status": "supported",
+    "qubits": 4,
+    "gates": 34,
+    "audit": {
+      "source_sha256": "60d7fb40a95eed4a79e5a1c245b7b2735a10306393fdc33d7b20c72c57a1f059",
+      "source": "C:\\Users\\CHAITANYA\\Desktop\\qubooo\\elsem3\\Selective-QUBO-Optimization-for-Trapped-Ion-Qubit-Shuttling\\experiments\\external\\mqt_2_2_3\\qft_4q.qasm",
+      "unitary_check": "passed_source_basis_and_bqskit",
+      "importer": "qiskit_to_bqskit_qasm2",
+      "terminal_measurements_removed": 4,
+      "barriers_removed": 1,
+      "original_gates": 39,
+      "normalized_gates": 34,
+      "normalized_qasm_sha256": "0d27c88ade4491ca1d4a05fa2a49584f1c685d966808885c14a781688fe60263"
+    }
+  },
+  {
+    "id": "mqt_qft_6q",
+    "family": "qft",
+    "source": "mqt",
+    "sha256": "57a9a4dcc80be6de78d9a07bade96c0c5dbb06c2fe971f9694b4afaed8aed96e",
+    "source_revision": "2.2.3",
+    "status": "supported",
+    "qubits": 6,
+    "gates": 81,
+    "audit": {
+      "source_sha256": "57a9a4dcc80be6de78d9a07bade96c0c5dbb06c2fe971f9694b4afaed8aed96e",
+      "source": "C:\\Users\\CHAITANYA\\Desktop\\qubooo\\elsem3\\Selective-QUBO-Optimization-for-Trapped-Ion-Qubit-Shuttling\\experiments\\external\\mqt_2_2_3\\qft_6q.qasm",
+      "unitary_check": "passed_source_basis_and_bqskit",
+      "importer": "qiskit_to_bqskit_qasm2",
+      "terminal_measurements_removed": 6,
+      "barriers_removed": 1,
+      "original_gates": 88,
+      "normalized_gates": 81,
+      "normalized_qasm_sha256": "787b9c91e3e2b8db74d947ab9a8d6c8b0079fa3f1e715ec53b0848b78c51e303"
+    }
+  },
+  {
+    "id": "mqt_qft_8q",
+    "family": "qft",
+    "source": "mqt",
+    "sha256": "86a79d6e9cef932f537bd58915d1368c8b3c127e96243179c7abe8a1a8343a7a",
+    "source_revision": "2.2.3",
+    "status": "supported",
+    "qubits": 8,
+    "gates": 148,
+    "audit": {
+      "source_sha256": "86a79d6e9cef932f537bd58915d1368c8b3c127e96243179c7abe8a1a8343a7a",
+      "source": "C:\\Users\\CHAITANYA\\Desktop\\qubooo\\elsem3\\Selective-QUBO-Optimization-for-Trapped-Ion-Qubit-Shuttling\\experiments\\external\\mqt_2_2_3\\qft_8q.qasm",
+      "unitary_check": "passed_source_basis_and_bqskit",
+      "importer": "qiskit_to_bqskit_qasm2",
+      "terminal_measurements_removed": 8,
+      "barriers_removed": 1,
+      "original_gates": 157,
+      "normalized_gates": 148,
+      "normalized_qasm_sha256": "7a85f1dbc7e96ef34b5c90bbb503c907931d2269527a8eb2c70906bbb7d29775"
+    }
+  },
+  {
+    "id": "mqt_qaoa_4q",
+    "family": "qaoa",
+    "source": "mqt",
+    "sha256": "0019f5a72187241ebeed0a34c5d14c720e2ea23cbf412c148ae21cef9e36bf71",
+    "source_revision": "2.2.3",
+    "status": "supported",
+    "qubits": 4,
+    "gates": 22,
+    "audit": {
+      "source_sha256": "0019f5a72187241ebeed0a34c5d14c720e2ea23cbf412c148ae21cef9e36bf71",
+      "source": "C:\\Users\\CHAITANYA\\Desktop\\qubooo\\elsem3\\Selective-QUBO-Optimization-for-Trapped-Ion-Qubit-Shuttling\\experiments\\external\\mqt_2_2_3\\qaoa_4q.qasm",
+      "unitary_check": "passed_source_basis_and_bqskit",
+      "importer": "qiskit_to_bqskit_qasm2",
+      "terminal_measurements_removed": 0,
+      "barriers_removed": 0,
+      "original_gates": 22,
+      "normalized_gates": 22,
+      "normalized_qasm_sha256": "3486449773a8cff0c0e8b2bbe3a743f1e632cf30eef3886e76b0beeeae0a5c8a"
+    }
+  },
+  {
+    "id": "mqt_qaoa_6q",
+    "family": "qaoa",
+    "source": "mqt",
+    "sha256": "40c97c488324159e832bdffe84a15c7595545f72667391551f041c615e7261ea",
+    "source_revision": "2.2.3",
+    "status": "supported",
+    "qubits": 6,
+    "gates": 60,
+    "audit": {
+      "source_sha256": "40c97c488324159e832bdffe84a15c7595545f72667391551f041c615e7261ea",
+      "source": "C:\\Users\\CHAITANYA\\Desktop\\qubooo\\elsem3\\Selective-QUBO-Optimization-for-Trapped-Ion-Qubit-Shuttling\\experiments\\external\\mqt_2_2_3\\qaoa_6q.qasm",
+      "unitary_check": "passed_source_basis_and_bqskit",
+      "importer": "qiskit_to_bqskit_qasm2",
+      "terminal_measurements_removed": 0,
+      "barriers_removed": 0,
+      "original_gates": 60,
+      "normalized_gates": 60,
+      "normalized_qasm_sha256": "985b45aa9a9262ed053e7f34057b70c816abe0fef0a25e218922dc54f563e576"
+    }
+  },
+  {
+    "id": "mqt_qaoa_8q",
+    "family": "qaoa",
+    "source": "mqt",
+    "sha256": "a32089523e24610feed1b291a90cf79694877c5c657122c8807781eb2278cf1a",
+    "source_revision": "2.2.3",
+    "status": "supported",
+    "qubits": 8,
+    "gates": 108,
+    "audit": {
+      "source_sha256": "a32089523e24610feed1b291a90cf79694877c5c657122c8807781eb2278cf1a",
+      "source": "C:\\Users\\CHAITANYA\\Desktop\\qubooo\\elsem3\\Selective-QUBO-Optimization-for-Trapped-Ion-Qubit-Shuttling\\experiments\\external\\mqt_2_2_3\\qaoa_8q.qasm",
+      "unitary_check": "passed_source_basis_and_bqskit",
+      "importer": "qiskit_to_bqskit_qasm2",
+      "terminal_measurements_removed": 0,
+      "barriers_removed": 0,
+      "original_gates": 108,
+      "normalized_gates": 108,
+      "normalized_qasm_sha256": "12abdd3905a70a4a11eac84432630b9174a0a68bb400b0d84f45063bdd9761a6"
+    }
+  },
+  {
+    "id": "mqt_grover_4q",
+    "family": "grover",
+    "source": "mqt",
+    "sha256": "8ed8f40271f408865b3a834edf90efcd36f3976e0cd508a4bfe07c935c258592",
+    "source_revision": "2.2.3",
+    "status": "supported",
+    "qubits": 4,
+    "gates": 160,
+    "audit": {
+      "source_sha256": "8ed8f40271f408865b3a834edf90efcd36f3976e0cd508a4bfe07c935c258592",
+      "source": "C:\\Users\\CHAITANYA\\Desktop\\qubooo\\elsem3\\Selective-QUBO-Optimization-for-Trapped-Ion-Qubit-Shuttling\\experiments\\external\\mqt_2_2_3\\grover_4q.qasm",
+      "unitary_check": "passed_source_basis_and_bqskit",
+      "importer": "qiskit_to_bqskit_qasm2",
+      "terminal_measurements_removed": 4,
+      "barriers_removed": 1,
+      "original_gates": 165,
+      "normalized_gates": 160,
+      "normalized_qasm_sha256": "9955b7604556d9787dced5c1cd90f2b220fbb70f6c8e589a195249c1563a5e1d"
+    }
+  },
+  {
+    "id": "mqt_grover_6q",
+    "family": "grover",
+    "source": "mqt",
+    "sha256": "011b6c2182be754fee620892564805a99c5bd213961ece52f6025f4f44fb78a4",
+    "source_revision": "2.2.3",
+    "status": "supported",
+    "qubits": 6,
+    "gates": 1130,
+    "audit": {
+      "source_sha256": "011b6c2182be754fee620892564805a99c5bd213961ece52f6025f4f44fb78a4",
+      "source": "C:\\Users\\CHAITANYA\\Desktop\\qubooo\\elsem3\\Selective-QUBO-Optimization-for-Trapped-Ion-Qubit-Shuttling\\experiments\\external\\mqt_2_2_3\\grover_6q.qasm",
+      "unitary_check": "passed_source_basis_and_bqskit",
+      "importer": "qiskit_to_bqskit_qasm2",
+      "terminal_measurements_removed": 6,
+      "barriers_removed": 1,
+      "original_gates": 1137,
+      "normalized_gates": 1130,
+      "normalized_qasm_sha256": "66db82b30d37aff60c8327947cc028324f6ccb83116493f0dd889b2b915a8a76"
+    }
+  },
+  {
+    "id": "mqt_grover_8q",
+    "family": "grover",
+    "source": "mqt",
+    "sha256": "5c7ca8c8ec273ee9468a110d167a6a0b9fcd8d38d0ec7a7c37b313b1c0c01109",
+    "source_revision": "2.2.3",
+    "status": "supported",
+    "qubits": 8,
+    "gates": 4992,
+    "audit": {
+      "source_sha256": "5c7ca8c8ec273ee9468a110d167a6a0b9fcd8d38d0ec7a7c37b313b1c0c01109",
+      "source": "C:\\Users\\CHAITANYA\\Desktop\\qubooo\\elsem3\\Selective-QUBO-Optimization-for-Trapped-Ion-Qubit-Shuttling\\experiments\\external\\mqt_2_2_3\\grover_8q.qasm",
+      "unitary_check": "passed_source_basis_and_bqskit",
+      "importer": "qiskit_to_bqskit_qasm2",
+      "terminal_measurements_removed": 8,
+      "barriers_removed": 1,
+      "original_gates": 5001,
+      "normalized_gates": 4992,
+      "normalized_qasm_sha256": "a977f14a4fb8753b0211f09a25509731cd7a44a3a3a0781e725574fe9390c393"
+    }
+  },
+  {
+    "id": "mqt_graphstate_4q",
+    "family": "graphstate",
+    "source": "mqt",
+    "sha256": "5a27b48389101bb9a64c14e7ebc84f13c8c6bb0aabb97dbfbf8d019317a09c1e",
+    "source_revision": "2.2.3",
+    "status": "supported",
+    "qubits": 4,
+    "gates": 16,
+    "audit": {
+      "source_sha256": "5a27b48389101bb9a64c14e7ebc84f13c8c6bb0aabb97dbfbf8d019317a09c1e",
+      "source": "C:\\Users\\CHAITANYA\\Desktop\\qubooo\\elsem3\\Selective-QUBO-Optimization-for-Trapped-Ion-Qubit-Shuttling\\experiments\\external\\mqt_2_2_3\\graphstate_4q.qasm",
+      "unitary_check": "passed_source_basis_and_bqskit",
+      "importer": "qiskit_to_bqskit_qasm2",
+      "terminal_measurements_removed": 4,
+      "barriers_removed": 1,
+      "original_gates": 21,
+      "normalized_gates": 16,
+      "normalized_qasm_sha256": "2795557678250f234bbf5685544f4b944cb721f611a47a024092a9815030d911"
+    }
+  },
+  {
+    "id": "mqt_graphstate_6q",
+    "family": "graphstate",
+    "source": "mqt",
+    "sha256": "4976812d05c1721217a2893e4075c59145522434e88b7c936787c9cb0ebfa0bb",
+    "source_revision": "2.2.3",
+    "status": "supported",
+    "qubits": 6,
+    "gates": 24,
+    "audit": {
+      "source_sha256": "4976812d05c1721217a2893e4075c59145522434e88b7c936787c9cb0ebfa0bb",
+      "source": "C:\\Users\\CHAITANYA\\Desktop\\qubooo\\elsem3\\Selective-QUBO-Optimization-for-Trapped-Ion-Qubit-Shuttling\\experiments\\external\\mqt_2_2_3\\graphstate_6q.qasm",
+      "unitary_check": "passed_source_basis_and_bqskit",
+      "importer": "qiskit_to_bqskit_qasm2",
+      "terminal_measurements_removed": 6,
+      "barriers_removed": 1,
+      "original_gates": 31,
+      "normalized_gates": 24,
+      "normalized_qasm_sha256": "d3c08eb512f6a19cbfa6e2a6371ea1b1fc77fa8b3dbbea6caff5dddd62c29c4b"
+    }
+  },
+  {
+    "id": "mqt_graphstate_8q",
+    "family": "graphstate",
+    "source": "mqt",
+    "sha256": "5f499212b5f7316f39e96af2a4385900adccd32da22a55d38b121245fa5b3fcc",
+    "source_revision": "2.2.3",
+    "status": "supported",
+    "qubits": 8,
+    "gates": 32,
+    "audit": {
+      "source_sha256": "5f499212b5f7316f39e96af2a4385900adccd32da22a55d38b121245fa5b3fcc",
+      "source": "C:\\Users\\CHAITANYA\\Desktop\\qubooo\\elsem3\\Selective-QUBO-Optimization-for-Trapped-Ion-Qubit-Shuttling\\experiments\\external\\mqt_2_2_3\\graphstate_8q.qasm",
+      "unitary_check": "passed_source_basis_and_bqskit",
+      "importer": "qiskit_to_bqskit_qasm2",
+      "terminal_measurements_removed": 8,
+      "barriers_removed": 1,
+      "original_gates": 41,
+      "normalized_gates": 32,
+      "normalized_qasm_sha256": "e1105fe97abe915b7b75c757ad6c877436658ff3a4f7a316f5ff3c275b4d0429"
+    }
+  },
+  {
+    "id": "mqt_ghz_4q",
+    "family": "ghz",
+    "source": "mqt",
+    "sha256": "d903f1c7d4561473dcb95a3d97d25182ae96b49556845b9fa7234249938b4ebd",
+    "source_revision": "2.2.3",
+    "status": "supported",
+    "qubits": 4,
+    "gates": 4,
+    "audit": {
+      "source_sha256": "d903f1c7d4561473dcb95a3d97d25182ae96b49556845b9fa7234249938b4ebd",
+      "source": "C:\\Users\\CHAITANYA\\Desktop\\qubooo\\elsem3\\Selective-QUBO-Optimization-for-Trapped-Ion-Qubit-Shuttling\\experiments\\external\\mqt_2_2_3\\ghz_4q.qasm",
+      "unitary_check": "passed_source_basis_and_bqskit",
+      "importer": "qiskit_to_bqskit_qasm2",
+      "terminal_measurements_removed": 4,
+      "barriers_removed": 1,
+      "original_gates": 9,
+      "normalized_gates": 4,
+      "normalized_qasm_sha256": "b271adfcfa98557a6c26468a2cc64e0c17ca710f846d80b37bcc907cbcc29636"
+    }
+  },
+  {
+    "id": "mqt_ghz_6q",
+    "family": "ghz",
+    "source": "mqt",
+    "sha256": "7aa1f10174d44d40e16b47fc05660a0e8d5059895dfb1afc86350bc04119a145",
+    "source_revision": "2.2.3",
+    "status": "supported",
+    "qubits": 6,
+    "gates": 6,
+    "audit": {
+      "source_sha256": "7aa1f10174d44d40e16b47fc05660a0e8d5059895dfb1afc86350bc04119a145",
+      "source": "C:\\Users\\CHAITANYA\\Desktop\\qubooo\\elsem3\\Selective-QUBO-Optimization-for-Trapped-Ion-Qubit-Shuttling\\experiments\\external\\mqt_2_2_3\\ghz_6q.qasm",
+      "unitary_check": "passed_source_basis_and_bqskit",
+      "importer": "qiskit_to_bqskit_qasm2",
+      "terminal_measurements_removed": 6,
+      "barriers_removed": 1,
+      "original_gates": 13,
+      "normalized_gates": 6,
+      "normalized_qasm_sha256": "ba8f6bacedaadfcc895d2889543d32e78f9fce5cfba5b0270f7992c9c13b5f17"
+    }
+  },
+  {
+    "id": "mqt_ghz_8q",
+    "family": "ghz",
+    "source": "mqt",
+    "sha256": "95f5fe6d05598b76aa14d5fc1c6bd261419d23eddf33d97a01a4411b46e1ef42",
+    "source_revision": "2.2.3",
+    "status": "supported",
+    "qubits": 8,
+    "gates": 8,
+    "audit": {
+      "source_sha256": "95f5fe6d05598b76aa14d5fc1c6bd261419d23eddf33d97a01a4411b46e1ef42",
+      "source": "C:\\Users\\CHAITANYA\\Desktop\\qubooo\\elsem3\\Selective-QUBO-Optimization-for-Trapped-Ion-Qubit-Shuttling\\experiments\\external\\mqt_2_2_3\\ghz_8q.qasm",
+      "unitary_check": "passed_source_basis_and_bqskit",
+      "importer": "qiskit_to_bqskit_qasm2",
+      "terminal_measurements_removed": 8,
+      "barriers_removed": 1,
+      "original_gates": 17,
+      "normalized_gates": 8,
+      "normalized_qasm_sha256": "630096228c1381b097c168e2c04364dc9c7ef036c3cf97b6fdcee514b2a440d2"
+    }
+  },
+  {
+    "id": "mqt_cdkm_ripple_carry_adder_4q",
+    "family": "cdkm_ripple_carry_adder",
+    "source": "mqt",
+    "sha256": "1469afa11e7d24cd954327233bd9db1eed8a36aba2ae6910fb271c633aba1499",
+    "source_revision": "2.2.3",
+    "status": "supported",
+    "qubits": 4,
+    "gates": 35,
+    "audit": {
+      "source_sha256": "1469afa11e7d24cd954327233bd9db1eed8a36aba2ae6910fb271c633aba1499",
+      "source": "C:\\Users\\CHAITANYA\\Desktop\\qubooo\\elsem3\\Selective-QUBO-Optimization-for-Trapped-Ion-Qubit-Shuttling\\experiments\\external\\mqt_2_2_3\\cdkm_ripple_carry_adder_4q.qasm",
+      "unitary_check": "passed_source_basis_and_bqskit",
+      "importer": "qiskit_to_bqskit_qasm2",
+      "terminal_measurements_removed": 4,
+      "barriers_removed": 1,
+      "original_gates": 40,
+      "normalized_gates": 35,
+      "normalized_qasm_sha256": "ba6c63243d15e9aa4204e36dbbf0d259c633fa0075fe476082d6934bc526bec4"
+    }
+  },
+  {
+    "id": "mqt_cdkm_ripple_carry_adder_6q",
+    "family": "cdkm_ripple_carry_adder",
+    "source": "mqt",
+    "sha256": "91bc91818f2c84d8ae5158cb2962114e4d99b4b3bf644a1df212872713f9f4ec",
+    "source_revision": "2.2.3",
+    "status": "supported",
+    "qubits": 6,
+    "gates": 69,
+    "audit": {
+      "source_sha256": "91bc91818f2c84d8ae5158cb2962114e4d99b4b3bf644a1df212872713f9f4ec",
+      "source": "C:\\Users\\CHAITANYA\\Desktop\\qubooo\\elsem3\\Selective-QUBO-Optimization-for-Trapped-Ion-Qubit-Shuttling\\experiments\\external\\mqt_2_2_3\\cdkm_ripple_carry_adder_6q.qasm",
+      "unitary_check": "passed_source_basis_and_bqskit",
+      "importer": "qiskit_to_bqskit_qasm2",
+      "terminal_measurements_removed": 6,
+      "barriers_removed": 1,
+      "original_gates": 76,
+      "normalized_gates": 69,
+      "normalized_qasm_sha256": "009c3f88f33a832961058187abae126b11776330e81994baa6724f99f13a6451"
+    }
+  },
+  {
+    "id": "mqt_cdkm_ripple_carry_adder_8q",
+    "family": "cdkm_ripple_carry_adder",
+    "source": "mqt",
+    "sha256": "00323d555b0b443fa7118ef7eeef0350a179594fbab2acd722ea1a9544eee59d",
+    "source_revision": "2.2.3",
+    "status": "supported",
+    "qubits": 8,
+    "gates": 103,
+    "audit": {
+      "source_sha256": "00323d555b0b443fa7118ef7eeef0350a179594fbab2acd722ea1a9544eee59d",
+      "source": "C:\\Users\\CHAITANYA\\Desktop\\qubooo\\elsem3\\Selective-QUBO-Optimization-for-Trapped-Ion-Qubit-Shuttling\\experiments\\external\\mqt_2_2_3\\cdkm_ripple_carry_adder_8q.qasm",
+      "unitary_check": "passed_source_basis_and_bqskit",
+      "importer": "qiskit_to_bqskit_qasm2",
+      "terminal_measurements_removed": 8,
+      "barriers_removed": 1,
+      "original_gates": 112,
+      "normalized_gates": 103,
+      "normalized_qasm_sha256": "0dc05e70e1ed85c48b108a6db1049e39561453bcf662aaf35241c736e288b24a"
+    }
+  }
+]

@@ -1,0 +1,682 @@
+[
+  {
+    "id": "qasmbench_adder_n10_89af9756",
+    "family": "adder",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\adder_n10\\adder_n10.qasm",
+    "expected_sha256": "89af975627593648e7aca6ac6cb936d2c872093c1eedcaa1b2ab4fa14b602624"
+  },
+  {
+    "id": "qasmbench_adder_n10_transpiled_71966e34",
+    "family": "adder",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\adder_n10\\adder_n10_transpiled.qasm",
+    "expected_sha256": "71966e34dd691f5e2a158a699aa0092c94bcdbd3cc82b4e47352dd2857b1749d"
+  },
+  {
+    "id": "qasmbench_adder_n4_450503f2",
+    "family": "adder",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\adder_n4\\adder_n4.qasm",
+    "expected_sha256": "450503f2f95890338b17957793bde1e4b4683d16b68e9a96be81933e46216da2"
+  },
+  {
+    "id": "qasmbench_adder_n4_transpiled_4b27b79b",
+    "family": "adder",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\adder_n4\\adder_n4_transpiled.qasm",
+    "expected_sha256": "4b27b79b6898bf88a78d6c77cb778e0e2d7e81a67013f4858e80fd001589ee5a"
+  },
+  {
+    "id": "qasmbench_basis_change_n3_b0a1aeed",
+    "family": "basis_change",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\basis_change_n3\\basis_change_n3.qasm",
+    "expected_sha256": "b0a1aeed1f17f346de8795a5cf25a7b620e4a31dc36d1d57c575bffefc0e4250"
+  },
+  {
+    "id": "qasmbench_basis_change_n3_transpiled_6116d6ae",
+    "family": "basis_change",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\basis_change_n3\\basis_change_n3_transpiled.qasm",
+    "expected_sha256": "6116d6aed8a88484216b95220f140516bcfba76c48db6810db443eb74d3fd413"
+  },
+  {
+    "id": "qasmbench_basis_test_n4_f9e93ed8",
+    "family": "basis_test",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\basis_trotter_n4\\basis_test_n4.qasm",
+    "expected_sha256": "f9e93ed8ed21c22931bff55fbdd9abfb870a50b5456a1c7f6b31b568c5327ed4"
+  },
+  {
+    "id": "qasmbench_basis_test_n4_transpiled_0dfd05e0",
+    "family": "basis_test",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\basis_trotter_n4\\basis_test_n4_transpiled.qasm",
+    "expected_sha256": "0dfd05e0ffc6fdc0b955d9b2a4d867ad088756ee6ff18a674e0765d33a3aafac"
+  },
+  {
+    "id": "qasmbench_basis_trotter_n4_99031820",
+    "family": "basis_trotter",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\basis_trotter_n4\\basis_trotter_n4.qasm",
+    "expected_sha256": "990318205aa37c9a2ca4b66ba6cb9ce71c6f1ab25a2b4a788e3bf71adabb98fc"
+  },
+  {
+    "id": "qasmbench_basis_trotter_n4_transpiled_977dad68",
+    "family": "basis_trotter",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\basis_trotter_n4\\basis_trotter_n4_transpiled.qasm",
+    "expected_sha256": "977dad680a23e1ce139148706974dc5db952f380a2736a63634c70debd090dc1"
+  },
+  {
+    "id": "qasmbench_bb84_n8_d0c90c2f",
+    "family": "bb84",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\bb84_n8\\bb84_n8.qasm",
+    "expected_sha256": "d0c90c2f0435bffe7b47fe82a59db42fecc47dd85071fb40142ab119e9de4ba9"
+  },
+  {
+    "id": "qasmbench_bb84_n8_transpiled_6fd3ca48",
+    "family": "bb84",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\bb84_n8\\bb84_n8_transpiled.qasm",
+    "expected_sha256": "6fd3ca486c0cb86affdfc3e3bd2174a44577ae057ca90343bf54f6f7f1c190fe"
+  },
+  {
+    "id": "qasmbench_bell_n4_3fe56707",
+    "family": "bell",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\bell_n4\\bell_n4.qasm",
+    "expected_sha256": "3fe567074b17abfce107fa769b76e98f123c4c170ca8ecb96a62867b38f3b441"
+  },
+  {
+    "id": "qasmbench_bell_n4_transpiled_d5d16409",
+    "family": "bell",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\bell_n4\\bell_n4_transpiled.qasm",
+    "expected_sha256": "d5d16409f44a4830f8834744fbd98efc61817853a603cf230032dd7fe774af06"
+  },
+  {
+    "id": "qasmbench_cat_state_n4_7131ebf5",
+    "family": "cat_state",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\cat_state_n4\\cat_state_n4.qasm",
+    "expected_sha256": "7131ebf572d74a1d21468f13db5f06cb20bf6b46729ab082649335fed312cf4c"
+  },
+  {
+    "id": "qasmbench_cat_state_n4_transpiled_a7cfe83b",
+    "family": "cat_state",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\cat_state_n4\\cat_state_n4_transpiled.qasm",
+    "expected_sha256": "a7cfe83b39e8e4d1c1b3ac215c4013645373f5fefeef2ac97a77f81960238fb3"
+  },
+  {
+    "id": "qasmbench_deutsch_n2_389740a9",
+    "family": "deutsch",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\deutsch_n2\\deutsch_n2.qasm",
+    "expected_sha256": "389740a9910185dfeef88e82f1afdf324544b6766e7712df34dbf39d19eeff9c"
+  },
+  {
+    "id": "qasmbench_deutsch_n2_transpiled_5121dd45",
+    "family": "deutsch",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\deutsch_n2\\deutsch_n2_transpiled.qasm",
+    "expected_sha256": "5121dd45712b92b3a2df1956f0b16ef313df9e2aefedd76e4e1580f9baa77d2b"
+  },
+  {
+    "id": "qasmbench_dnn_n2_fc67919b",
+    "family": "dnn",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\dnn_n2\\dnn_n2.qasm",
+    "expected_sha256": "fc67919b399a0ece753cd5a09d73ca419acc5f51fb281be49740365147e019bf"
+  },
+  {
+    "id": "qasmbench_dnn_n2_transpiled_6635413a",
+    "family": "dnn",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\dnn_n2\\dnn_n2_transpiled.qasm",
+    "expected_sha256": "6635413a04e6bf31a53617d60a2ded8e85c676a019dcc771b7cc2f3e9eded651"
+  },
+  {
+    "id": "qasmbench_dnn_n8_51e2ddb7",
+    "family": "dnn",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\dnn_n8\\dnn_n8.qasm",
+    "expected_sha256": "51e2ddb79f7802b87a58f7614e44ed4d85b44f7bacdf3048d5aa66363d041d39"
+  },
+  {
+    "id": "qasmbench_dnn_n8_transpiled_b6e75e7a",
+    "family": "dnn",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\dnn_n8\\dnn_n8_transpiled.qasm",
+    "expected_sha256": "b6e75e7a4f9192e4d850888ee71784291993a2e193737007a197cfe45d63a0f1"
+  },
+  {
+    "id": "qasmbench_error_correctiond3_n5_03c0bece",
+    "family": "error_correctiond3",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\error_correctiond3_n5\\error_correctiond3_n5.qasm",
+    "expected_sha256": "03c0bece65196ee9f59983572442045ff54476a8c0d94ef72337c853458d41a8"
+  },
+  {
+    "id": "qasmbench_error_correctiond3_n5_transpiled_6b6b91de",
+    "family": "error_correctiond3",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\error_correctiond3_n5\\error_correctiond3_n5_transpiled.qasm",
+    "expected_sha256": "6b6b91dec04e048c84fa9a4e01e0f7afc44cd632a0d9f573f360c0a4ec4a4ad8"
+  },
+  {
+    "id": "qasmbench_fredkin_n3_4fbb6bc1",
+    "family": "fredkin",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\fredkin_n3\\fredkin_n3.qasm",
+    "expected_sha256": "4fbb6bc133363659a10fccfe404e8e9840aa77dc50ceb27ccc20433346753b1f"
+  },
+  {
+    "id": "qasmbench_fredkin_n3_transpiled_16b38182",
+    "family": "fredkin",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\fredkin_n3\\fredkin_n3_transpiled.qasm",
+    "expected_sha256": "16b3818211d4b533be4dab0e4d0966e6186722ba8547db37d3c91f4c334fcf66"
+  },
+  {
+    "id": "qasmbench_grover_n2_4ad8b450",
+    "family": "grover",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\grover_n2\\grover_n2.qasm",
+    "expected_sha256": "4ad8b450aef8d8476714fb6244cfc5675d9899d54ea078d3c34bfded8e8c86ed"
+  },
+  {
+    "id": "qasmbench_grover_n2_transpiled_a91b553f",
+    "family": "grover",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\grover_n2\\grover_n2_transpiled.qasm",
+    "expected_sha256": "a91b553fb617dfebb6c9f7f26af23fbc261d9c4982a05e9ccbedea32d87bc567"
+  },
+  {
+    "id": "qasmbench_hhl_n10_001f249d",
+    "family": "hhl",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\hhl_n10\\hhl_n10.qasm",
+    "expected_sha256": "001f249da5452d3d549f2def5caa9ca52ac352eb7594fa4c015b87d0d503e71f"
+  },
+  {
+    "id": "qasmbench_hhl_n10_transpiled_bea81d0e",
+    "family": "hhl",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\hhl_n10\\hhl_n10_transpiled.qasm",
+    "expected_sha256": "bea81d0ecbdd10aaa10ca940b06bd535547d3f19747fb49868979a004eb0a90a"
+  },
+  {
+    "id": "qasmbench_hhl_n7_0656336a",
+    "family": "hhl",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\hhl_n7\\hhl_n7.qasm",
+    "expected_sha256": "0656336a0b3bb3e1f69aa6f7f3abcb81babcbb0e17207da0018758650858def0"
+  },
+  {
+    "id": "qasmbench_hhl_n7_transpiled_7a43abb1",
+    "family": "hhl",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\hhl_n7\\hhl_n7_transpiled.qasm",
+    "expected_sha256": "7a43abb1ac02634504f6d68311228dfd7a89f56cbaa693b5f50cd0d0ee5a0394"
+  },
+  {
+    "id": "qasmbench_hs4_n4_21de2ee5",
+    "family": "hs4",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\hs4_n4\\hs4_n4.qasm",
+    "expected_sha256": "21de2ee532f90a6cd134ac5ffe0854d99f9cf787a7148a1bb868ca0e883d5111"
+  },
+  {
+    "id": "qasmbench_hs4_n4_transpiled_cc044e17",
+    "family": "hs4",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\hs4_n4\\hs4_n4_transpiled.qasm",
+    "expected_sha256": "cc044e17372fd97d5459a32d0788dd3f81e99613b819fdd1c09ff0eedab48b16"
+  },
+  {
+    "id": "qasmbench_inverseqft_n4_2b950bb5",
+    "family": "inverseqft",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\inverseqft_n4\\inverseqft_n4.qasm",
+    "expected_sha256": "2b950bb566ea547918adcea27b13defb3ad31fb10bf3b4ccb25d51e91b5527b1"
+  },
+  {
+    "id": "qasmbench_inverseqft_n4_transpiled_3a7451ae",
+    "family": "inverseqft",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\inverseqft_n4\\inverseqft_n4_transpiled.qasm",
+    "expected_sha256": "3a7451ae6c2a93ea6e0b50c8f78dc004f01ba61076e77ae57c4e5de5c23e737e"
+  },
+  {
+    "id": "qasmbench_ipea_n2_d5805200",
+    "family": "ipea",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\ipea_n2\\ipea_n2.qasm",
+    "expected_sha256": "d5805200d069acef9a43497953ca0b00395ec33710132b01e27180ba31d1f8b9"
+  },
+  {
+    "id": "qasmbench_ipea_n2_transpiled_d9e335f7",
+    "family": "ipea",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\ipea_n2\\ipea_n2_transpiled.qasm",
+    "expected_sha256": "d9e335f7c4980caf4719b3ed1d2a3926c108a9bbad6d4dc74fad67b4721856d7"
+  },
+  {
+    "id": "qasmbench_ising_n10_9f4c7070",
+    "family": "ising",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\ising_n10\\ising_n10.qasm",
+    "expected_sha256": "9f4c7070017b109b9a4dbe98e99dd3c38fb14a38d1ab6ba8a33d9fc7ebc90de1"
+  },
+  {
+    "id": "qasmbench_ising_n10_transpiled_2831b0a2",
+    "family": "ising",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\ising_n10\\ising_n10_transpiled.qasm",
+    "expected_sha256": "2831b0a200ea151517ff79f913864d35564d47d111993c3de907a59253f26155"
+  },
+  {
+    "id": "qasmbench_iswap_n2_d7729ee3",
+    "family": "iswap",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\iswap_n2\\iswap_n2.qasm",
+    "expected_sha256": "d7729ee341d3838459c9722090d38031dd114ef1322408d2dd487a57b6595772"
+  },
+  {
+    "id": "qasmbench_iswap_n2_transpiled_a48f669f",
+    "family": "iswap",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\iswap_n2\\iswap_n2_transpiled.qasm",
+    "expected_sha256": "a48f669fced7d2b7a3e1b932473a44f3e6fdd19fa1c982a0d98ef6bdbb851f45"
+  },
+  {
+    "id": "qasmbench_linearsolver_n3_4bbb7a53",
+    "family": "linearsolver",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\linearsolver_n3\\linearsolver_n3.qasm",
+    "expected_sha256": "4bbb7a53c293a824be2441b314a01158a317b380fa60e29b1b3f9fb5d2d58200"
+  },
+  {
+    "id": "qasmbench_linearsolver_n3_transpiled_e5d8d6aa",
+    "family": "linearsolver",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\linearsolver_n3\\linearsolver_n3_transpiled.qasm",
+    "expected_sha256": "e5d8d6aad684168ac26533c86f7ac07081e337480145b88521daa8142a4e7d35"
+  },
+  {
+    "id": "qasmbench_lpn_n5_1c8dbcf0",
+    "family": "lpn",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\lpn_n5\\lpn_n5.qasm",
+    "expected_sha256": "1c8dbcf0c81c6da94ef9fed573abe131b960cfdf278e6845ff941c48282dd064"
+  },
+  {
+    "id": "qasmbench_lpn_n5_transpiled_bf81b23c",
+    "family": "lpn",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\lpn_n5\\lpn_n5_transpiled.qasm",
+    "expected_sha256": "bf81b23cdf9c36531aa6fb92ac943ae1336bb408685b1816029f9f5bdc30fd7d"
+  },
+  {
+    "id": "qasmbench_pea_n5_160dcbcd",
+    "family": "pea",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\pea_n5\\pea_n5.qasm",
+    "expected_sha256": "160dcbcd0028b409644c7a296fb06d7be19269e355afbaa5d0bed1ecfcc8ca64"
+  },
+  {
+    "id": "qasmbench_pea_n5_transpiled_383448f9",
+    "family": "pea",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\pea_n5\\pea_n5_transpiled.qasm",
+    "expected_sha256": "383448f97134ee6f2962216e63879402979cf4b2856abd1185a0cb4b2660bc78"
+  },
+  {
+    "id": "qasmbench_qaoa_n3_0a06e02a",
+    "family": "qaoa",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\qaoa_n3\\qaoa_n3.qasm",
+    "expected_sha256": "0a06e02a4e7740a2af377ec13dd403b5105438b76d293c3ae90ed6a17689c0fc"
+  },
+  {
+    "id": "qasmbench_qaoa_n3_transpiled_a89f979f",
+    "family": "qaoa",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\qaoa_n3\\qaoa_n3_transpiled.qasm",
+    "expected_sha256": "a89f979f571dc9821366fe093510e847dfe1702257887f5a801aa3d8de883006"
+  },
+  {
+    "id": "qasmbench_qaoa_n6_c411f5f8",
+    "family": "qaoa",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\qaoa_n6\\qaoa_n6.qasm",
+    "expected_sha256": "c411f5f8f3a4f8c05cf54c8d42778881443135768952bf396eb3e81304ec0293"
+  },
+  {
+    "id": "qasmbench_qaoa_n6_transpiled_57cca492",
+    "family": "qaoa",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\qaoa_n6\\qaoa_n6_transpiled.qasm",
+    "expected_sha256": "57cca492c581d0c3929dc9f173f2ffd6e611a1da29dc814792671200c9f41a83"
+  },
+  {
+    "id": "qasmbench_qec_en_n5_84622b63",
+    "family": "qec_en",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\qec_en_n5\\qec_en_n5.qasm",
+    "expected_sha256": "84622b6343ff343c7b33fc243c5fb8d6b71b8a7b6dfebc34123ab5bf1144fe09"
+  },
+  {
+    "id": "qasmbench_qec_en_n5_transpiled_d4a6400f",
+    "family": "qec_en",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\qec_en_n5\\qec_en_n5_transpiled.qasm",
+    "expected_sha256": "d4a6400fbad00d9b921edf6decd36acff81887e47febc5135034ce0819f0638a"
+  },
+  {
+    "id": "qasmbench_qec_sm_n5_dcf8d069",
+    "family": "qec_sm",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\qec_sm_n5\\qec_sm_n5.qasm",
+    "expected_sha256": "dcf8d069188a5cf96a04aaaed23ff6f78e3663523c429609676e066a90332598"
+  },
+  {
+    "id": "qasmbench_qec_sm_n5_transpiled_66018bc1",
+    "family": "qec_sm",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\qec_sm_n5\\qec_sm_n5_transpiled.qasm",
+    "expected_sha256": "66018bc1370378dd0967f7557353e6caaefbbacfc15846f1a5fefe75e20f6bda"
+  },
+  {
+    "id": "qasmbench_qft_n4_62c6c8c7",
+    "family": "qft",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\qft_n4\\qft_n4.qasm",
+    "expected_sha256": "62c6c8c7ddd95ac2b5367420b9925dbf82d6fb45725f089f01619a639621ad60"
+  },
+  {
+    "id": "qasmbench_qft_n4_transpiled_950b73e9",
+    "family": "qft",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\qft_n4\\qft_n4_transpiled.qasm",
+    "expected_sha256": "950b73e9917007fd7dff2b894d025ae3d6020aa92e0b452a91f86c6c7ba56042"
+  },
+  {
+    "id": "qasmbench_qpe_n9_15305f52",
+    "family": "qpe",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\qpe_n9\\qpe_n9.qasm",
+    "expected_sha256": "15305f52ff27e88c0b6927b0e99445bf52fed148a415dd1b4b08143259c91852"
+  },
+  {
+    "id": "qasmbench_qpe_n9_transpiled_179df6dc",
+    "family": "qpe",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\qpe_n9\\qpe_n9_transpiled.qasm",
+    "expected_sha256": "179df6dccf788741076e738ca9ed250de87a70860bfcf93bee608c22ef708c38"
+  },
+  {
+    "id": "qasmbench_qrng_n4_65d8178b",
+    "family": "qrng",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\qrng_n4\\qrng_n4.qasm",
+    "expected_sha256": "65d8178b72564a9a270803f42991af10104c781600822407f5c6b73c8572b208"
+  },
+  {
+    "id": "qasmbench_qrng_n4_transpiled_70e6977c",
+    "family": "qrng",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\qrng_n4\\qrng_n4_transpiled.qasm",
+    "expected_sha256": "70e6977ce44b31e3007bc08b92d47cd9c68ca9a7364c6e8cb75f95a14024d4ca"
+  },
+  {
+    "id": "qasmbench_quantumwalks_n2_64812380",
+    "family": "quantumwalks",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\quantumwalks_n2\\quantumwalks_n2.qasm",
+    "expected_sha256": "648123809b06efe5d76ea36e18840b9605aafc12981806939659f0fb693f9364"
+  },
+  {
+    "id": "qasmbench_quantumwalks_n2_transpiled_6768e4ec",
+    "family": "quantumwalks",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\quantumwalks_n2\\quantumwalks_n2_transpiled.qasm",
+    "expected_sha256": "6768e4ecee023b11841000c2277a1f7adeefa0e90a5cabcd7b974e2724906a75"
+  },
+  {
+    "id": "qasmbench_sat_n7_1efd6495",
+    "family": "sat",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\sat_n7\\sat_n7.qasm",
+    "expected_sha256": "1efd649555559ccf82b73e9b5165f4fdfa7433aaf7cbe64c2950abc5df257476"
+  },
+  {
+    "id": "qasmbench_shor_n5_72277b43",
+    "family": "shor",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\shor_n5\\shor_n5.qasm",
+    "expected_sha256": "72277b43608be9778c2ff7aff65d99d15315aaf4ab16c5e5ba745193b2c88998"
+  },
+  {
+    "id": "qasmbench_shor_n5_transpiled_ed639a65",
+    "family": "shor",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\shor_n5\\shor_n5_transpiled.qasm",
+    "expected_sha256": "ed639a6539bdba1107ba86380507025e60314b5790f43e199208f638f3580a89"
+  },
+  {
+    "id": "qasmbench_simon_n6_0b3de509",
+    "family": "simon",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\simon_n6\\simon_n6.qasm",
+    "expected_sha256": "0b3de509cfed6a6f6c4917a2da3b1443b44ef9003cc224a6226df34af40c5483"
+  },
+  {
+    "id": "qasmbench_simon_n6_transpiled_bc2e43b9",
+    "family": "simon",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\simon_n6\\simon_n6_transpiled.qasm",
+    "expected_sha256": "bc2e43b9226b879e94bc642ce91615d585351dfa5c292fbf9b83e123c7d088ba"
+  },
+  {
+    "id": "qasmbench_teleportation_n3_fa47de72",
+    "family": "teleportation",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\teleportation_n3\\teleportation_n3.qasm",
+    "expected_sha256": "fa47de721b5944c8f8cb76d79a0feb0a1e137f6d7dc55d7fe4323f71835f05ae"
+  },
+  {
+    "id": "qasmbench_teleportation_n3_transpiled_2349820c",
+    "family": "teleportation",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\teleportation_n3\\teleportation_n3_transpiled.qasm",
+    "expected_sha256": "2349820cbe91c5537f0567ce84e4b6cb5631e290b0bb6e8b6595616fca278a0d"
+  },
+  {
+    "id": "qasmbench_toffoli_n3_1cb23fe5",
+    "family": "toffoli",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\toffoli_n3\\toffoli_n3.qasm",
+    "expected_sha256": "1cb23fe5f44fe81bf73dc30267b271bcf518db9e4bfb9a3d9eb05d957658b69d"
+  },
+  {
+    "id": "qasmbench_toffoli_n3_transpiled_fd7f7cf5",
+    "family": "toffoli",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\toffoli_n3\\toffoli_n3_transpiled.qasm",
+    "expected_sha256": "fd7f7cf5f0504061bfde69e93890f81aeb6dc1e52119065a20d1ee4ac367ebfe"
+  },
+  {
+    "id": "qasmbench_variational_n4_2f3ba109",
+    "family": "variational",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\variational_n4\\variational_n4.qasm",
+    "expected_sha256": "2f3ba109daf5615824f33f286e2d82ca4e9ca7ee644090f501ef065654b82e16"
+  },
+  {
+    "id": "qasmbench_variational_n4_transpiled_21ee90d6",
+    "family": "variational",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\variational_n4\\variational_n4_transpiled.qasm",
+    "expected_sha256": "21ee90d6e001bf9463e576367b76d749435927e829815afe35d6f14aa7a23aed"
+  },
+  {
+    "id": "qasmbench_vqe_n4_f6777e4f",
+    "family": "vqe",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\vqe_n4\\vqe_n4.qasm",
+    "expected_sha256": "f6777e4fdd8eadcbc8a85a5135e797a96d3b91b3f494593a5b8c9fdcd37530c6"
+  },
+  {
+    "id": "qasmbench_vqe_n4_transpiled_de32ddeb",
+    "family": "vqe",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\vqe_n4\\vqe_n4_transpiled.qasm",
+    "expected_sha256": "de32ddebe84e98d1f19334f92b1229f09fc4a0b90016c9b74d5ef07148eebd85"
+  },
+  {
+    "id": "qasmbench_vqe_uccsd_n4_1af94f1f",
+    "family": "vqe_uccsd",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\vqe_uccsd_n4\\vqe_uccsd_n4.qasm",
+    "expected_sha256": "1af94f1faf20a312c326740cee0044a2b7d2e208bcd55cd08fb4fcc12eac195d"
+  },
+  {
+    "id": "qasmbench_vqe_uccsd_n4_transpiled_7fea7463",
+    "family": "vqe_uccsd",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\vqe_uccsd_n4\\vqe_uccsd_n4_transpiled.qasm",
+    "expected_sha256": "7fea74634b31f0fb78ea46590fb83b85e755af799149fb0d40d3a1120228da68"
+  },
+  {
+    "id": "qasmbench_vqe_uccsd_n6_d1381958",
+    "family": "vqe_uccsd",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\vqe_uccsd_n6\\vqe_uccsd_n6.qasm",
+    "expected_sha256": "d13819582907d6f5ac2fe169153bae2eb71953513f09401c66a555f8c731bd9b"
+  },
+  {
+    "id": "qasmbench_vqe_uccsd_n6_transpiled_de16185f",
+    "family": "vqe_uccsd",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\vqe_uccsd_n6\\vqe_uccsd_n6_transpiled.qasm",
+    "expected_sha256": "de16185f5ef2f77a23972ad92e88d7dbf85bc31431a728550c5855ef2299112e"
+  },
+  {
+    "id": "qasmbench_vqe_uccsd_n8_d36eab01",
+    "family": "vqe_uccsd",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\vqe_uccsd_n8\\vqe_uccsd_n8.qasm",
+    "expected_sha256": "d36eab010e994441c4d724ca63ec28ed7962589c704eaa924af15f4988dbd92e"
+  },
+  {
+    "id": "qasmbench_vqe_uccsd_n8_transpiled_1186d15e",
+    "family": "vqe_uccsd",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\vqe_uccsd_n8\\vqe_uccsd_n8_transpiled.qasm",
+    "expected_sha256": "1186d15ed8a3a3b1becd7a27c4b2a86b465a64c936709c5990fe978b80c2b4b5"
+  },
+  {
+    "id": "qasmbench_wstate_n3_424d6c57",
+    "family": "wstate",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\wstate_n3\\wstate_n3.qasm",
+    "expected_sha256": "424d6c57f3cbb8ec1430fd26f531a09d490fad068f28c4d2b8d02e5e8c1c9a7f"
+  },
+  {
+    "id": "qasmbench_wstate_n3_transpiled_97b9e9ee",
+    "family": "wstate",
+    "source": "qasmbench",
+    "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+    "path": "..\\external\\qasmbench\\small\\wstate_n3\\wstate_n3_transpiled.qasm",
+    "expected_sha256": "97b9e9ee0f5611a44b38ba0764304948df4a25055237c7fc194e26b8c4f18c10"
+  }
+]

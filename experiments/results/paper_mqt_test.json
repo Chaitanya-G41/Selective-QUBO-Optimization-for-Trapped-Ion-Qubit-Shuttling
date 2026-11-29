@@ -1,0 +1,122 @@
+[
+  {
+    "id": "mqt_cdkm_ripple_carry_adder_4q",
+    "family": "cdkm_ripple_carry_adder",
+    "source": "mqt",
+    "source_revision": "2.2.3",
+    "level": "target_independent",
+    "seed": 17,
+    "path": "..\\external\\mqt_2_2_3\\cdkm_ripple_carry_adder_4q.qasm",
+    "expected_sha256": "1469afa11e7d24cd954327233bd9db1eed8a36aba2ae6910fb271c633aba1499"
+  },
+  {
+    "id": "mqt_cdkm_ripple_carry_adder_8q",
+    "family": "cdkm_ripple_carry_adder",
+    "source": "mqt",
+    "source_revision": "2.2.3",
+    "level": "target_independent",
+    "seed": 17,
+    "path": "..\\external\\mqt_2_2_3\\cdkm_ripple_carry_adder_8q.qasm",
+    "expected_sha256": "00323d555b0b443fa7118ef7eeef0350a179594fbab2acd722ea1a9544eee59d"
+  },
+  {
+    "id": "mqt_ghz_6q",
+    "family": "ghz",
+    "source": "mqt",
+    "source_revision": "2.2.3",
+    "level": "target_independent",
+    "seed": 17,
+    "path": "..\\external\\mqt_2_2_3\\ghz_6q.qasm",
+    "expected_sha256": "7aa1f10174d44d40e16b47fc05660a0e8d5059895dfb1afc86350bc04119a145"
+  },
+  {
+    "id": "mqt_ghz_8q",
+    "family": "ghz",
+    "source": "mqt",
+    "source_revision": "2.2.3",
+    "level": "target_independent",
+    "seed": 17,
+    "path": "..\\external\\mqt_2_2_3\\ghz_8q.qasm",
+    "expected_sha256": "95f5fe6d05598b76aa14d5fc1c6bd261419d23eddf33d97a01a4411b46e1ef42"
+  },
+  {
+    "id": "mqt_graphstate_4q",
+    "family": "graphstate",
+    "source": "mqt",
+    "source_revision": "2.2.3",
+    "level": "target_independent",
+    "seed": 17,
+    "path": "..\\external\\mqt_2_2_3\\graphstate_4q.qasm",
+    "expected_sha256": "5a27b48389101bb9a64c14e7ebc84f13c8c6bb0aabb97dbfbf8d019317a09c1e"
+  },
+  {
+    "id": "mqt_graphstate_6q",
+    "family": "graphstate",
+    "source": "mqt",
+    "source_revision": "2.2.3",
+    "level": "target_independent",
+    "seed": 17,
+    "path": "..\\external\\mqt_2_2_3\\graphstate_6q.qasm",
+    "expected_sha256": "4976812d05c1721217a2893e4075c59145522434e88b7c936787c9cb0ebfa0bb"
+  },
+  {
+    "id": "mqt_grover_6q",
+    "family": "grover",
+    "source": "mqt",
+    "source_revision": "2.2.3",
+    "level": "target_independent",
+    "seed": 17,
+    "path": "..\\external\\mqt_2_2_3\\grover_6q.qasm",
+    "expected_sha256": "011b6c2182be754fee620892564805a99c5bd213961ece52f6025f4f44fb78a4"
+  },
+  {
+    "id": "mqt_grover_8q",
+    "family": "grover",
+    "source": "mqt",
+    "source_revision": "2.2.3",
+    "level": "target_independent",
+    "seed": 17,
+    "path": "..\\external\\mqt_2_2_3\\grover_8q.qasm",
+    "expected_sha256": "5c7ca8c8ec273ee9468a110d167a6a0b9fcd8d38d0ec7a7c37b313b1c0c01109"
+  },
+  {
+    "id": "mqt_qaoa_4q",
+    "family": "qaoa",
+    "source": "mqt",
+    "source_revision": "2.2.3",
+    "level": "target_independent",
+    "seed": 17,
+    "path": "..\\external\\mqt_2_2_3\\qaoa_4q.qasm",
+    "expected_sha256": "0019f5a72187241ebeed0a34c5d14c720e2ea23cbf412c148ae21cef9e36bf71"
+  },
+  {
+    "id": "mqt_qaoa_6q",
+    "family": "qaoa",
+    "source": "mqt",
+    "source_revision": "2.2.3",
+    "level": "target_independent",
+    "seed": 17,
+    "path": "..\\external\\mqt_2_2_3\\qaoa_6q.qasm",
+    "expected_sha256": "40c97c488324159e832bdffe84a15c7595545f72667391551f041c615e7261ea"
+  },
+  {
+    "id": "mqt_qft_4q",
+    "family": "qft",
+    "source": "mqt",
+    "source_revision": "2.2.3",
+    "level": "target_independent",
+    "seed": 17,
+    "path": "..\\external\\mqt_2_2_3\\qft_4q.qasm",
+    "expected_sha256": "60d7fb40a95eed4a79e5a1c245b7b2735a10306393fdc33d7b20c72c57a1f059"
+  },
+  {
+    "id": "mqt_qft_8q",
+    "family": "qft",
+    "source": "mqt",
+    "source_revision": "2.2.3",
+    "level": "target_independent",
+    "seed": 17,
+    "path": "..\\external\\mqt_2_2_3\\qft_8q.qasm",
+    "expected_sha256": "86a79d6e9cef932f537bd58915d1368c8b3c127e96243179c7abe8a1a8343a7a"
+  }
+]
