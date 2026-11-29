@@ -112,6 +112,7 @@ class CongestionHandler:
         max_time_horizon: int = 24,
         planning_mode: str = "qubo",
         record_events: bool = False,
+        skip_lower_bound: bool = True,
     ) -> None:
         if planning_mode not in ("qubo", "incumbent"):
             raise ValueError("planning_mode must be qubo or incumbent")
@@ -140,6 +141,7 @@ class CongestionHandler:
         self.max_bqm_variables = max_bqm_variables
         self.max_time_horizon = max_time_horizon
         self.record_events = record_events
+        self.skip_lower_bound = skip_lower_bound
         self._solve_counter = 0
         self.stats: Dict[str, Any] = {
             "total_calls": 0,
@@ -295,7 +297,7 @@ class CongestionHandler:
         goal = goal_slots(pg, path[-1])
         greedy_cost = walk_cost(pg, placement, greedy_path, mover, self.costs)
         lower_bound = self._lower_bound(pg, path[0], goal)
-        if greedy_cost - lower_bound < self.min_saving:
+        if self.skip_lower_bound and greedy_cost - lower_bound < self.min_saving:
             skips["greedy_optimal"] += 1
             return None
 
@@ -445,7 +447,7 @@ class CongestionHandler:
             stages.insert(0, {**options, "tabu_effort": self.staged_effort, "num_reads": 1})
         record = {"variables": variables, "couplings": len(problem.bqm.quadratic),
                   "horizon": problem.time_horizon, "build_s": build_elapsed,
-                  "solve_s": 0.0, "decode_s": 0.0, "stages": 0,
+                  "solve_s": 0.0, "decode_s": 0.0, "stages": 0, "valid_candidates": 0,
                   "greedy_cost": greedy_cost, "lower_bound": lower_bound}
         for stage in stages:
             solution = QUBOSolver(**stage).solve(problem, initial_state=initial)
@@ -453,6 +455,7 @@ class CongestionHandler:
             record["solve_s"] += solution.solve_time_s
             decode_started = time.perf_counter()
             plans = SolutionDecoder().valid_plans(solution)
+            record["valid_candidates"] += len(plans)
             for candidate in plans:
                 try:
                     price = ops_cost(pg, board, candidate.ops, self.costs)

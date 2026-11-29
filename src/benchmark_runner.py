@@ -20,6 +20,7 @@ from __future__ import annotations
 import argparse
 import asyncio
 import csv
+import json
 import logging
 import math
 import re
@@ -80,6 +81,11 @@ class RunMetrics:
     planning_mode: str = "qubo"
     qubo_solved: int = 0
     incumbent_plans: int = 0
+    qubo_windows: int = 0
+    max_qubo_variables: int = 0
+    qubo_skips: str = ""
+    window_improved: int = 0
+    valid_qubo_candidates: int = 0
 
     @property
     def total_ops(self) -> int:
@@ -220,7 +226,8 @@ class BenchmarkRunner:
                 **self.handler_options,
             )
         else:
-            handler = CongestionHandler(qubo_enabled=False)
+            handler = CongestionHandler(qubo_enabled=False,
+                                        cost_model=self.handler_options.get("cost_model"))
         machine = make_machine(self.architecture, circuit.num_qudits)
         pg, placement = machine if machine else (None, None)
         shaw = ShawRoutingPass(position_graph=pg, placement=placement, congestion_handler=handler,
@@ -267,6 +274,12 @@ class BenchmarkRunner:
             qubo_solved=stats["qubo_solved"],
             incumbent_plans=stats["incumbent_plans"],
             selected_route=shaw.portfolio_stats.get("selected", "hybrid" if hybrid else "baseline"),
+            qubo_windows=len(stats["window_records"]),
+            max_qubo_variables=max((r["variables"] for r in stats["window_records"]), default=0),
+            qubo_skips=json.dumps(dict(stats["qubo_skips"]), sort_keys=True),
+            window_improved=sum(r.get("chosen_cost", r["greedy_cost"]) < r["greedy_cost"] - 1e-9
+                                for r in stats["window_records"]),
+            valid_qubo_candidates=sum(r.get("valid_candidates", 0) for r in stats["window_records"]),
         )
 
     def run_baseline(self, circuit_name: str, circuit: Circuit) -> RunMetrics:
