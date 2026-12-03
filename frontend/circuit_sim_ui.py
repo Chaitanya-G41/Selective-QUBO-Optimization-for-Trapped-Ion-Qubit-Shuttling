@@ -8,7 +8,7 @@ from __future__ import annotations
 
 from typing import Any, Dict, List, Optional, Tuple
 import streamlit as st
-import streamlit.components.v1 as components
+import base64
 
 from data_loader import load_benchmark_csv
 from exact_sim import EXACT_SIM_HEIGHT, ops_from_plan, render_exact_sim
@@ -256,7 +256,10 @@ def render_circuit_simulation_and_verdict(
             theme=theme_name,
             autoplay=autoplay,
         )
-        components.html(html, height=EXACT_SIM_HEIGHT, scrolling=True)
+        st.iframe(
+            "data:text/html;base64," + base64.b64encode(html.encode()).decode(),
+            height=EXACT_SIM_HEIGHT,
+        )
 
         # Data-only verdict under the animation
         g_cnt, g_us = ev["greedy_count"], ev["greedy_us"]
@@ -308,7 +311,10 @@ def render_circuit_simulation_and_verdict(
             theme=theme_name,
             autoplay=autoplay,
         )
-        components.html(html, height=EXACT_SIM_HEIGHT, scrolling=True)
+        st.iframe(
+            "data:text/html;base64," + base64.b64encode(html.encode()).decode(),
+            height=EXACT_SIM_HEIGHT,
+        )
 
         g_cnt, g_us = res["base_total_ops"], res["base_time_us"]
         q_cnt, q_us = res["hyb_total_ops"], res["hyb_time_us"]

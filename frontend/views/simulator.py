@@ -7,7 +7,7 @@ exact_sim animation, and 3 collapsed detail expanders.
 from pathlib import Path
 from typing import Any, Dict, List
 import streamlit as st
-import streamlit.components.v1 as components
+import base64
 
 from circuit_sim_ui import CURATED_CIRCUITS, build_csv_strip, compile_or_get_cached, costs_for_ops
 from exact_sim import EXACT_SIM_HEIGHT, ops_from_plan, render_exact_sim
@@ -184,7 +184,10 @@ def render_simulator_tab(
             autoplay=True,
         )
 
-    components.html(html, height=EXACT_SIM_HEIGHT, scrolling=True)
+    st.iframe(
+        "data:text/html;base64," + base64.b64encode(html.encode()).decode(),
+        height=EXACT_SIM_HEIGHT,
+    )
 
     # Three collapsed expanders under the animation
     with st.expander("Event details", expanded=False):
