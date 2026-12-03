@@ -67,9 +67,9 @@ with st.sidebar:
         st.session_state["architecture"] = architecture
         col_t1, col_t2 = st.columns(2)
         with col_t1:
-            num_traps = st.slider("Traps", min_value=2, max_value=12, value=4, step=1)
+            num_traps = st.slider("Traps", min_value=2, max_value=12, value=4, step=1, help="Hardware tab only. The Simulator sizes the machine from the circuit.")
         with col_t2:
-            trap_capacity = st.selectbox("Ions / Trap", options=[1, 2, 3], index=1)
+            trap_capacity = st.selectbox("Ions / Trap", options=[1, 2, 3], index=1, help="Hardware tab only.")
 
     with st.expander("Congestion & Escalation", expanded=False):
         kappa_th = st.slider("Contention κ threshold", 0.0, 1.0, 0.0, 0.05)
