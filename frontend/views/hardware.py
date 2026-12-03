@@ -65,7 +65,7 @@ def render_hardware_tab(architecture: str, num_traps: int, trap_capacity: int) -
         for col_idx in range(2):
             arch, desc = MACHINE_SPECS[row_idx * 2 + col_idx]
             pg, pl = machines[arch]
-            num_t = len(getattr(pg, "_trap_slots", {}))
+            num_t = len(getattr(pg, "_trap_slots", {})) or len({d.get("trap_id") for _, d in pg.graph.nodes(data=True) if d.get("trap_id") is not None})
             num_v = pg.graph.number_of_nodes()
             num_e = pg.graph.number_of_edges()
 
