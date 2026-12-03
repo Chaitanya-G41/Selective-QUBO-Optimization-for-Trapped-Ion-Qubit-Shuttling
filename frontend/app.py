@@ -67,9 +67,9 @@ with st.sidebar:
         st.session_state["architecture"] = architecture
         col_t1, col_t2 = st.columns(2)
         with col_t1:
-            num_traps = st.slider("Traps", min_value=2, max_value=12, value=4, step=1, help="Hardware tab only. The Simulator sizes the machine from the circuit.")
+            num_traps = st.slider("Traps", min_value=2, max_value=12, value=4, step=1, help="Linear machine only on the Simulator. Needs traps x ions per trap above the circuit qubit count, otherwise the default is used.")
         with col_t2:
-            trap_capacity = st.selectbox("Ions / Trap", options=[1, 2, 3], index=1, help="Hardware tab only.")
+            trap_capacity = st.selectbox("Ions / Trap", options=[1, 2, 3], index=1, help="Linear machine only on the Simulator.")
 
     with st.expander("Congestion & Escalation", expanded=False):
         kappa_th = st.slider("Contention κ threshold", 0.0, 1.0, 0.0, 0.05)
@@ -130,6 +130,8 @@ with tab_sim:
         objective=objective,
         baseline_guard=baseline_guard,
         fast_trigger=fast_trigger,
+        num_traps=num_traps,
+        trap_capacity=trap_capacity,
     )
 
 with tab_hw:

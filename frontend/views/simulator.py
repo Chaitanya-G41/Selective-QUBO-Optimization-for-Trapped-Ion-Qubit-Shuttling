@@ -29,6 +29,8 @@ def render_simulator_tab(
     objective: str,
     baseline_guard: bool,
     fast_trigger: bool,
+    num_traps: int = 0,
+    trap_capacity: int = 0,
 ) -> None:
     all_circuits = get_available_circuits()
     if not all_circuits:
@@ -87,6 +89,8 @@ def render_simulator_tab(
             objective=objective,
             baseline_guard=baseline_guard,
             fast_trigger=fast_trigger,
+            num_traps=num_traps if architecture == "linear" else 0,
+            trap_capacity=trap_capacity if architecture == "linear" else 0,
         )
 
     events: List[Dict[str, Any]] = res.get("event_records", [])

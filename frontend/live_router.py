@@ -54,6 +54,8 @@ def run_live_compilation(
     objective: str = "Operations (unit count)",
     baseline_guard: bool = True,
     fast_trigger: bool = False,
+    num_traps: int = 0,
+    trap_capacity: int = 0,
 ) -> Dict[str, Any]:
     """
     Compile circuit with both baseline and selective QUBO, extracting full movement traces.
@@ -67,10 +69,16 @@ def run_live_compilation(
     # Machine setup
     machine = make_machine(architecture, circuit.num_qudits)
     if machine is None:
-        base_pg = build_linear_qccd(circuit.num_qudits, trap_capacity=2)
-        base_pl = Placement(base_pg)
-        for q in range(circuit.num_qudits):
-            base_pl.place(q, base_pg.slots_of(f"t{q}")[0])
+        if num_traps > 0 and trap_capacity > 0 and num_traps * trap_capacity > circuit.num_qudits:
+            base_pg = build_linear_qccd(num_traps, trap_capacity)
+            base_pl = Placement(base_pg)
+            for q in range(circuit.num_qudits):
+                base_pl.place(q, base_pg.slots_of(f"t{q // trap_capacity}")[q % trap_capacity])
+        else:
+            base_pg = build_linear_qccd(circuit.num_qudits, trap_capacity=2)
+            base_pl = Placement(base_pg)
+            for q in range(circuit.num_qudits):
+                base_pl.place(q, base_pg.slots_of(f"t{q}")[0])
     else:
         base_pg, base_pl = machine
 

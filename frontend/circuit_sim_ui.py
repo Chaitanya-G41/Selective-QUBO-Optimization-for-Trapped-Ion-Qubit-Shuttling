@@ -137,6 +137,8 @@ def compile_or_get_cached(
     objective: str = "Operations (unit count)",
     baseline_guard: bool = True,
     fast_trigger: bool = False,
+    num_traps: int = 0,
+    trap_capacity: int = 0,
 ) -> Dict[str, Any]:
     """Compile the circuit with real SHAW greedy + selective QUBO and cache in session_state."""
     cache_key = (
@@ -152,6 +154,8 @@ def compile_or_get_cached(
         objective,
         baseline_guard,
         fast_trigger,
+        num_traps,
+        trap_capacity,
     )
     cache = st.session_state.setdefault("_live_compile_cache", {})
     if cache_key not in cache:
@@ -168,6 +172,8 @@ def compile_or_get_cached(
             objective=objective,
             baseline_guard=baseline_guard,
             fast_trigger=fast_trigger,
+            num_traps=num_traps,
+            trap_capacity=trap_capacity,
         )
     return cache[cache_key]
 
