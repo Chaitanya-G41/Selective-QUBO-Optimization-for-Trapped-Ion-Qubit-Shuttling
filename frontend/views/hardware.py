@@ -6,7 +6,7 @@ plus collapsed trap/slot and initial placement tables.
 
 from typing import Any, Dict, List, Tuple
 import streamlit as st
-import streamlit.components.v1 as components
+import base64
 
 from benchmark_runner import make_machine
 from exact_sim import EXACT_SIM_COMPACT_HEIGHT, render_exact_sim
@@ -91,7 +91,10 @@ def render_hardware_tab(architecture: str, num_traps: int, trap_capacity: int) -
                         autoplay=len(demo_ops) > 0,
                         compact=True,
                     )
-                    components.html(html, height=EXACT_SIM_COMPACT_HEIGHT, scrolling=False)
+                    st.iframe(
+                        "data:text/html;base64," + base64.b64encode(html.encode()).decode(),
+                        height=EXACT_SIM_COMPACT_HEIGHT,
+                    )
 
     # Collapsed original tables with small machine selector
     with st.expander("Trap & slot configuration and initial qubit placements", expanded=False):
