@@ -67,7 +67,7 @@ def run_live_compilation(
     costs = TIME_COSTS_US if "Time" in objective else UNIT_COSTS
 
     # Machine setup
-    machine = make_machine(architecture, circuit.num_qudits)
+    machine = make_machine(architecture, circuit.num_qudits, min_traps=num_traps if num_traps > 4 else 0)
     if machine is None:
         if num_traps > 0 and trap_capacity > 0 and num_traps * trap_capacity > circuit.num_qudits:
             base_pg = build_linear_qccd(num_traps, trap_capacity)

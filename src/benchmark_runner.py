@@ -139,7 +139,7 @@ def load_qasm_circuit(path: Path) -> Circuit:
     return circuit
 
 
-def make_machine(architecture: str, num_qudits: int) -> Optional[Tuple[Any, Any]]:
+def make_machine(architecture: str, num_qudits: int, min_traps: int = 0) -> Optional[Tuple[Any, Any]]:
     """
     (position_graph, placement) for `architecture`, one home ion per trap.
     None for "linear": ShawRoutingPass builds its default linear chain.
@@ -149,14 +149,18 @@ def make_machine(architecture: str, num_qudits: int) -> Optional[Tuple[Any, Any]
     row and junctions between rows), capacity 2 per trap.
     "grid_dense" packs two home ions into each capacity-3 trap, so ions
     passing through a trap genuinely collide.
+
+    min_traps (default 0 = off) asks for a machine with at least that many
+    traps, so the machine can be larger than the circuit needs. Extra traps
+    stay empty. The default keeps benchmark behaviour unchanged.
     """
     if architecture == "linear":
         return None
     if architecture == "junction_grid":
         from position_graph import Placement, build_junction_grid_qccd
 
-        side = 2  # smallest square junction grid with >= num_qudits traps
-        while 2 * side * (side - 1) < num_qudits:
+        side = 2  # smallest square junction grid with >= max(num_qudits, min_traps) traps
+        while 2 * side * (side - 1) < max(num_qudits, min_traps):
             side += 1
         pg = build_junction_grid_qccd(side, side, trap_capacity=2)
         placement = Placement(pg)
@@ -169,7 +173,7 @@ def make_machine(architecture: str, num_qudits: int) -> Optional[Tuple[Any, Any]
         from qccd_adapter import build_from_qccd
 
         per_trap, capacity = (2, 3) if architecture == "grid_dense" else (1, 2)
-        traps = math.ceil(num_qudits / per_trap)
+        traps = max(math.ceil(num_qudits / per_trap), min_traps)
         rows = math.ceil(math.sqrt(traps))
         cols = math.ceil(traps / rows)
         pg, placement = build_from_qccd(GridArchitecture.build(rows, cols, trap_capacity=capacity))

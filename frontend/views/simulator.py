@@ -89,10 +89,12 @@ def render_simulator_tab(
             objective=objective,
             baseline_guard=baseline_guard,
             fast_trigger=fast_trigger,
-            num_traps=num_traps if architecture == "linear" else 0,
-            trap_capacity=trap_capacity if architecture == "linear" else 0,
+            num_traps=num_traps,
+            trap_capacity=trap_capacity,
         )
 
+    if architecture == "linear" and num_traps * trap_capacity <= res["num_qudits"]:
+        st.caption(f"Traps slider not applied: {num_traps} traps x {trap_capacity} ions = {num_traps * trap_capacity} slots, but this circuit has {res['num_qudits']} qubits. Needs more slots than qubits, so the default machine is used.")
     events: List[Dict[str, Any]] = res.get("event_records", [])
     ev_idx = 0
     with c_evt:
