@@ -50,8 +50,10 @@ def build_csv_strip(architecture: str) -> List[Dict[str, str]]:
             raise ValueError("empty benchmark CSV")
         b_ops = int(df["baseline_total_ops"].sum())
         h_ops = int(df["hybrid_total_ops"].sum())
-        pct = (h_ops - b_ops) / b_ops * 100 if b_ops else 0.0
-        pct_str = f"{pct:+.1f}%"
+        # Positive = QUBO used fewer operations than greedy
+        pct = (b_ops - h_ops) / b_ops * 100 if b_ops else 0.0
+        pct_str = f"{abs(pct):.1f}%"
+        ops_word = "fewer" if pct >= 0 else "more"
         n = len(df)
         improved = int((df["hybrid_total_ops"] < df["baseline_total_ops"]).sum())
         improved_str = f"{improved} of {n}"
@@ -59,12 +61,13 @@ def build_csv_strip(architecture: str) -> List[Dict[str, str]]:
         machine_label = architecture.replace("_", " ")
     except Exception:
         pct_str = "—"
+        ops_word = "fewer"
         improved_str = "—"
         count_text = "the benchmark circuits"
         machine_label = architecture
 
     return [
-        {"value": pct_str, "label": f"operations over {count_text}, {machine_label}"},
+        {"value": pct_str, "label": f"{ops_word} operations over {count_text}, {machine_label}"},
         {"value": improved_str, "label": "circuits improved by QUBO"},
     ]
 

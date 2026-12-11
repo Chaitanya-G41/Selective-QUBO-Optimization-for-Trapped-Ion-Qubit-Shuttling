@@ -67,7 +67,7 @@ with st.sidebar:
         st.session_state["architecture"] = architecture
         col_t1, col_t2 = st.columns(2)
         with col_t1:
-            num_traps = st.slider("Traps", min_value=2, max_value=12, value=4, step=1, help="Linear machine only on the Simulator. Needs traps x ions per trap above the circuit qubit count, otherwise the default is used.")
+            num_traps = st.slider("Traps", min_value=2, max_value=24, value=4, step=1, help="Linear: chain length (needs traps x ions > circuit qubits). Grid architectures: minimum number of traps.")
         with col_t2:
             trap_capacity = st.selectbox("Ions / Trap", options=[1, 2, 3], index=1, help="Linear machine only on the Simulator.")
 

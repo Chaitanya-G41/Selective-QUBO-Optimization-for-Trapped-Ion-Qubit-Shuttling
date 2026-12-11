@@ -29,7 +29,7 @@ def _build_machine(arch: str, num_traps: int, trap_capacity: int):
         for q in range(min(num_qudits, num_traps)):
             pl.place(q, pg.slots_of(f"t{q}")[0])
         return pg, pl
-    machine = make_machine(arch, num_qudits)
+    machine = make_machine(arch, 5, min_traps=num_traps)
     if machine is not None:
         return machine
     pg = build_linear_qccd(num_traps=num_traps, trap_capacity=trap_capacity)
@@ -65,7 +65,7 @@ def render_hardware_tab(architecture: str, num_traps: int, trap_capacity: int) -
         for col_idx in range(2):
             arch, desc = MACHINE_SPECS[row_idx * 2 + col_idx]
             pg, pl = machines[arch]
-            num_t = len(getattr(pg, "_trap_slots", {}))
+            num_t = len(getattr(pg, "_trap_slots", {})) or len({d.get("trap_id") for _, d in pg.graph.nodes(data=True) if d.get("trap_id") is not None})
             num_v = pg.graph.number_of_nodes()
             num_e = pg.graph.number_of_edges()
 
@@ -95,6 +95,8 @@ def render_hardware_tab(architecture: str, num_traps: int, trap_capacity: int) -
                         "data:text/html;base64," + base64.b64encode(html.encode()).decode(),
                         height=EXACT_SIM_COMPACT_HEIGHT,
                     )
+
+    st.caption("Grid layouts only exist at certain sizes, so trap counts round up to the nearest valid size (junction_grid: 4, 12, 24, 40; grid: rows x cols).")
 
     # Collapsed original tables with small machine selector
     with st.expander("Trap & slot configuration and initial qubit placements", expanded=False):
